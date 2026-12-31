@@ -1,0 +1,119 @@
+﻿split,group,task,metric,n,value
+train,drooping,ear_shape,count,104,104.0
+train,upright,ear_shape,count,125,125.0
+train,unclear,ear_shape,count,30,30.0
+train,known,ear_shape,display_rate,3113,0.775458
+train,clear,ear_shape,uncertain_rate,229,0.0131
+train,clear,ear_shape,macro_f1,229,1.0
+train,breed_baseline,ear_shape,macro_f1,229,0.982322
+train,within_breed,ear_shape,macro_f1,17,1.0
+train,within_breed_baseline,ear_shape,macro_f1,17,0.433333
+train,displayed,ear_shape,macro_f1,181,1.0
+train,short,coat_length,count,123,123.0
+train,long,coat_length,count,107,107.0
+train,unclear,coat_length,count,29,29.0
+train,known,coat_length,display_rate,3113,0.80212
+train,clear,coat_length,uncertain_rate,230,0.0
+train,clear,coat_length,macro_f1,230,1.0
+train,breed_baseline,coat_length,macro_f1,230,0.978191
+train,within_breed,coat_length,macro_f1,25,1.0
+train,within_breed_baseline,coat_length,macro_f1,25,0.777184
+train,displayed,coat_length,macro_f1,180,1.0
+train,no,white_patch,count,116,116.0
+train,yes,white_patch,count,99,99.0
+train,unclear,white_patch,count,44,44.0
+train,known,white_patch,display_rate,3113,0.621587
+train,clear,white_patch,uncertain_rate,215,0.130233
+train,clear,white_patch,macro_f1,215,0.976498
+train,breed_baseline,white_patch,macro_f1,215,0.863114
+train,within_breed,white_patch,macro_f1,105,0.952312
+train,within_breed_baseline,white_patch,macro_f1,105,0.722197
+train,displayed,white_patch,macro_f1,148,1.0
+val,known,gate,accept_rate,213,0.755869
+val,known,softmax,accept_rate,213,0.751174
+val,mixed,gate,reject_rate,4,1.0
+val,mixed,softmax,reject_rate,4,1.0
+val,non_pet,gate,reject_rate,9,1.0
+val,non_pet,softmax,reject_rate,9,1.0
+val,unknown_breed,gate,reject_rate,87,0.908046
+val,unknown_breed,softmax,reject_rate,87,0.908046
+val,Oxford-IIIT Pet,gate,accept_rate,213,0.755869
+val,Oxford-IIIT Pet,breed,top1_before_gate,213,0.957746
+val,Oxford-IIIT Pet,breed,top1_all,213,0.746479
+val,Oxford-IIIT Pet,breed,top1_accepted,161,0.987578
+val,drooping,ear_shape,count,28,28.0
+val,upright,ear_shape,count,38,38.0
+val,unclear,ear_shape,count,8,8.0
+val,known,ear_shape,display_rate,546,0.723443
+val,clear,ear_shape,uncertain_rate,66,0.045455
+val,clear,ear_shape,macro_f1,66,0.984561
+val,breed_baseline,ear_shape,macro_f1,66,0.93797
+val,within_breed,ear_shape,macro_f1,4,0.733333
+val,within_breed_baseline,ear_shape,macro_f1,4,0.5
+val,displayed,ear_shape,macro_f1,52,1.0
+val,short,coat_length,count,35,35.0
+val,long,coat_length,count,32,32.0
+val,unclear,coat_length,count,7,7.0
+val,known,coat_length,display_rate,546,0.752747
+val,clear,coat_length,uncertain_rate,67,0.014925
+val,clear,coat_length,macro_f1,67,0.985061
+val,breed_baseline,coat_length,macro_f1,67,0.970143
+val,within_breed,coat_length,macro_f1,4,0.733333
+val,within_breed_baseline,coat_length,macro_f1,4,0.733333
+val,displayed,coat_length,macro_f1,52,0.980705
+val,no,white_patch,count,35,35.0
+val,yes,white_patch,count,31,31.0
+val,unclear,white_patch,count,8,8.0
+val,known,white_patch,display_rate,546,0.542125
+val,clear,white_patch,uncertain_rate,66,0.19697
+val,clear,white_patch,macro_f1,66,0.877778
+val,breed_baseline,white_patch,macro_f1,66,0.801893
+val,within_breed,white_patch,macro_f1,12,0.58042
+val,within_breed_baseline,white_patch,macro_f1,12,0.485714
+val,displayed,white_patch,macro_f1,40,0.949495
+test,known,gate,accept_rate,3702,0.707996
+test,known,softmax,accept_rate,3702,0.706645
+test,mixed,gate,reject_rate,9,0.888889
+test,mixed,softmax,reject_rate,9,0.777778
+test,non_pet,gate,reject_rate,13,1.0
+test,non_pet,softmax,reject_rate,13,1.0
+test,unknown_breed,gate,reject_rate,95,0.926316
+test,unknown_breed,softmax,reject_rate,95,0.957895
+test,Oxford-IIIT Pet,gate,accept_rate,3669,0.70973
+test,Oxford-IIIT Pet,breed,top1_before_gate,3669,0.931316
+test,Oxford-IIIT Pet,breed,top1_all,3669,0.698828
+test,Oxford-IIIT Pet,breed,top1_accepted,2604,0.984639
+test,Wikimedia Commons,gate,accept_rate,33,0.515152
+test,Wikimedia Commons,breed,top1_before_gate,33,0.818182
+test,Wikimedia Commons,breed,top1_all,33,0.484848
+test,Wikimedia Commons,breed,top1_accepted,17,0.941176
+test,drooping,ear_shape,count,31,31.0
+test,upright,ear_shape,count,38,38.0
+test,unclear,ear_shape,count,5,5.0
+test,known,ear_shape,display_rate,3702,0.686656
+test,clear,ear_shape,uncertain_rate,69,0.043478
+test,clear,ear_shape,macro_f1,69,1.0
+test,breed_baseline,ear_shape,macro_f1,69,0.98531
+test,within_breed,ear_shape,macro_f1,2,1.0
+test,within_breed_baseline,ear_shape,macro_f1,2,0.333333
+test,displayed,ear_shape,macro_f1,50,1.0
+test,short,coat_length,count,34,34.0
+test,long,coat_length,count,32,32.0
+test,unclear,coat_length,count,8,8.0
+test,known,coat_length,display_rate,3702,0.707455
+test,clear,coat_length,uncertain_rate,66,0.0
+test,clear,coat_length,macro_f1,66,1.0
+test,breed_baseline,coat_length,macro_f1,66,1.0
+test,within_breed,coat_length,macro_f1,2,1.0
+test,within_breed_baseline,coat_length,macro_f1,2,1.0
+test,displayed,coat_length,macro_f1,52,1.0
+test,no,white_patch,count,36,36.0
+test,yes,white_patch,count,29,29.0
+test,unclear,white_patch,count,9,9.0
+test,known,white_patch,display_rate,3702,0.528363
+test,clear,white_patch,uncertain_rate,65,0.215385
+test,clear,white_patch,macro_f1,65,0.905888
+test,breed_baseline,white_patch,macro_f1,65,0.905888
+test,within_breed,white_patch,macro_f1,8,0.619048
+test,within_breed_baseline,white_patch,macro_f1,8,0.466667
+test,displayed,white_patch,macro_f1,38,0.946023

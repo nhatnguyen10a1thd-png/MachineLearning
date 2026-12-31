@@ -1,0 +1,40 @@
+{
+  "selected_on": "validation",
+  "encoder": "clean.pt",
+  "pooling": "global_average",
+  "image_size": 256,
+  "padding": [
+    124,
+    116,
+    104
+  ],
+  "breed_C": 1000,
+  "breed_log_loss": 0.12364120781421661,
+  "traits": {
+    "ear_shape": {
+      "threshold": 0.75,
+      "train": 229,
+      "validation": 66
+    },
+    "coat_length": {
+      "threshold": 0.55,
+      "train": 230,
+      "validation": 67
+    },
+    "white_patch": {
+      "threshold": 0.7,
+      "train": 215,
+      "validation": 66
+    }
+  },
+  "gate": {
+    "threshold": 0.794324154254866,
+    "known_accept": 0.755868544600939,
+    "unknown_reject": 0.9080459770114943
+  },
+  "softmax": {
+    "threshold": 0.9988658428192139,
+    "known_accept": 0.7511737089201878,
+    "unknown_reject": 0.9080459770114943
+  }
+}
