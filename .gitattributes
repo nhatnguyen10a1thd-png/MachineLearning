@@ -1,1 +1,6 @@
 models/*.pt filter=lfs diff=lfs merge=lfs -text
+runs/*/models/*.pt filter=lfs diff=lfs merge=lfs -text
+runs/*/*.zip filter=lfs diff=lfs merge=lfs -text
+# Preserve the exact bytes checked by lock.json.
+runs/**/*.csv -text
+runs/**/*.json -text

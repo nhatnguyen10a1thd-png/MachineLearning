@@ -1,0 +1,9 @@
+﻿Hạng mục chất lượng,Số ảnh,Ghi chú / Phạm vi
+Ảnh lỗi không đọc được,0,5.130 ảnh đọc JPG/PNG thành công
+Lệch kích thước ảnh JPG – trimap PNG,0,"So sánh (width, height)"
+Chế độ màu gốc khác RGB,1,"Chi tiết orig_mode: {'RGB': 5129, 'RGBA': 1}"
+Mặt nạ rỗng (0 pixel nhãn 1 thú cưng),11,Thiếu số đo pet_ratio; vẫn giữ cho bài toán giống
+Chưa gán nhãn ngoại hình,4845,"Chỉ có nhãn giống, không thuộc 407 ảnh đã gán"
+Nhãn ear_shape = unclear,29,Trên 285 ảnh có nhãn
+Nhãn coat_length = unclear,33,Trên 285 ảnh có nhãn
+Nhãn white_patch = unclear,46,Trên 285 ảnh có nhãn

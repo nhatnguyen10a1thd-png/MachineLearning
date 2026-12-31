@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cuda": "13.0",
+  "sklearn": "1.6.1",
+  "pillow": "13.0.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "seed": 42
+}

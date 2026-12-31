@@ -1,0 +1,74 @@
+{
+  "selected_on": "validation",
+  "mode": "official_gpu",
+  "split_scheme": "oxford_70_15_15_plus_wikimedia_100_100_150",
+  "encoder": "ResNet50 ImageNet V2",
+  "epochs": 8,
+  "batch_size": 48,
+  "best_epoch": 4,
+  "input_size": 256,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "pad": [
+    124,
+    116,
+    104
+  ],
+  "optimizer": "AdamW",
+  "max_lr": [
+    5e-05,
+    0.0001,
+    0.003
+  ],
+  "gate_C": 1,
+  "trait_C": 10,
+  "seed": 42,
+  "breed_C": 10,
+  "breed_log_loss": 0.1822224779320269,
+  "traits": {
+    "ear_shape": {
+      "threshold": 0.55,
+      "coverage": 1.0,
+      "train": 256,
+      "validation": 55
+    },
+    "coat_length": {
+      "threshold": 0.55,
+      "coverage": 0.9642857142857143,
+      "train": 252,
+      "validation": 56
+    },
+    "white_patch": {
+      "threshold": 0.65,
+      "coverage": 0.8627450980392157,
+      "train": 239,
+      "validation": 51
+    }
+  },
+  "gate": {
+    "threshold": 0.8265300389328543,
+    "known_accept": 0.7652582159624414,
+    "unknown_reject": 0.9080459770114943,
+    "meets_90_known": false,
+    "meets_90_unknown": true
+  },
+  "softmax": {
+    "threshold": 0.972263695558272,
+    "known_accept": 0.6666666666666666,
+    "unknown_reject": 0.9080459770114943,
+    "meets_90_known": false,
+    "meets_90_unknown": true
+  },
+  "run": "gpu_70_15_15_20261231_083006_36f643",
+  "majority": "Havanese",
+  "split_sha256": "ee95292353bbe5b9732881373464b27eff8a181372e788a1ce7aabf82b45f87f",
+  "device": "Tesla T4"
+}

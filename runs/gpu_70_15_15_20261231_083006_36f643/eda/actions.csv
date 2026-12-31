@@ -1,0 +1,7 @@
+﻿Vấn đề,Bằng chứng,Quyết định xử lý,Số mẫu trước → sau,Cách xác minh
+Ảnh trùng/nhóm đôi,18 cặp gần trùng và hai nhóm đã khai báo,"7 lần đổi, 0 xung đột",7.328 → 7.328,assert group_id rời nhau
+Mặt nạ rỗng (trimap),11 ảnh Oxford train có p1=0,Đặt pet_ratio=NaN cho EDA; giữ cho bài toán giống,5130 → 5130,Không loại ảnh khỏi train_model
+Tỷ lệ khung hình lệch,"AR rộng từ <0,7 đến >2,0",Letterbox padding 256×256 + EXIF transpose,5.130 → 5.130,Unit test EXIF & hình 6.1
+Ngoại lệ IQR kích thước/sáng,1283 ảnh duy nhất bị cờ,Giữ toàn bộ ảnh thật; augment độ sáng khi train,5.130 → 5.130,Xem ảnh cực trị mục 4.3d
+Nhãn đặc điểm unclear,Có mặt ở cả 3 đặc điểm,Loại riêng theo từng đặc điểm khi train/chấm,285 → 256 / 252 / 239,usable_tbl
+"Đa cộng tuyến R,G,B (EDA)",VIF kênh G cao trong bảng mô tả,Dùng brightness tóm tắt EDA; GIỮ 3 kênh RGB cho CNN,—,"Kiểm chứng input shape (B,3,256,256)"
