@@ -1,0 +1,338 @@
+[
+  {
+    "id": "american_bulldog_104",
+    "category": "standard_accepted",
+    "label_vi": "Chó Oxford chuẩn (american_bulldog_104)",
+    "expected_note": "Nhận đúng giống & đủ 3 đặc điểm rõ",
+    "raw_path": "data/oxford-iiit-pet/images/american_bulldog_104.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "drooping",
+        "white_patch": "yes"
+      },
+      "milliseconds": 742,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "American Bulldog",
+          "score": 0.7522948151709578
+        },
+        {
+          "name": "Boxer",
+          "score": 0.0954450527813545
+        },
+        {
+          "name": "Staffordshire Bull Terrier",
+          "score": 0.07012569975234063
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/american_bulldog_104.jpg"
+  },
+  {
+    "id": "Abyssinian_133",
+    "category": "standard_accepted",
+    "label_vi": "Mèo Oxford chuẩn (Abyssinian_133)",
+    "expected_note": "Nhận đúng giống qua nhánh mèo V3 & đủ 3 đặc điểm rõ",
+    "raw_path": "data/oxford-iiit-pet/images/Abyssinian_133.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "upright",
+        "white_patch": "no"
+      },
+      "milliseconds": 1759,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "Abyssinian",
+          "score": 0.9815119562528358
+        },
+        {
+          "name": "Russian Blue",
+          "score": 0.007294282844339849
+        },
+        {
+          "name": "Shiba Inu",
+          "score": 0.004210211074725541
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/Abyssinian_133.jpg"
+  },
+  {
+    "id": "american_pit_bull_terrier_143",
+    "category": "standard_accepted",
+    "label_vi": "Chó Oxford chuẩn #2 (american_pit_bull_terrier_143)",
+    "expected_note": "Nhận đúng giống & đủ 3 đặc điểm rõ",
+    "raw_path": "data/oxford-iiit-pet/images/american_pit_bull_terrier_143.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "drooping",
+        "white_patch": "yes"
+      },
+      "milliseconds": 826,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "American Pit Bull Terrier",
+          "score": 0.998849185122638
+        },
+        {
+          "name": "Staffordshire Bull Terrier",
+          "score": 0.0006157306267623612
+        },
+        {
+          "name": "Boxer",
+          "score": 6.477104124168504e-05
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/american_pit_bull_terrier_143.jpg"
+  },
+  {
+    "id": "Bengal_149",
+    "category": "unclear_warning",
+    "label_vi": "Cảnh báo chưa chắc #1 (Bengal_149)",
+    "expected_note": "Nhận đúng nhưng có ít nhất 1 đặc điểm 'Chưa đủ chắc'",
+    "raw_path": "data/oxford-iiit-pet/images/Bengal_149.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "upright",
+        "white_patch": "unclear"
+      },
+      "milliseconds": 1568,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "Bengal",
+          "score": 0.9793608312194102
+        },
+        {
+          "name": "Maine Coon",
+          "score": 0.008900777464079378
+        },
+        {
+          "name": "Abyssinian",
+          "score": 0.005405431770751813
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/Bengal_149.jpg"
+  },
+  {
+    "id": "Birman_176",
+    "category": "unclear_warning",
+    "label_vi": "Cảnh báo chưa chắc #2 (Birman_176)",
+    "expected_note": "Nhận đúng nhưng có ít nhất 1 đặc điểm 'Chưa đủ chắc'",
+    "raw_path": "data/oxford-iiit-pet/images/Birman_176.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "long",
+        "ear_shape": "upright",
+        "white_patch": "unclear"
+      },
+      "milliseconds": 2320,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "Birman",
+          "score": 0.7329417327312774
+        },
+        {
+          "name": "Ragdoll",
+          "score": 0.15417908877417044
+        },
+        {
+          "name": "Siamese",
+          "score": 0.09974205605073967
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/Birman_176.jpg"
+  },
+  {
+    "id": "commons_10109216",
+    "category": "correct_rejection",
+    "label_vi": "Chó giống lạ (commons_10109216)",
+    "expected_note": "Từ chối đúng bởi cổng ResNet+CLIP",
+    "raw_path": "data/appearance/external/commons_10109216.jpg",
+    "http_status": 200,
+    "response": {
+      "message": "PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.",
+      "milliseconds": 595,
+      "status": "rejected"
+    },
+    "demo_image": "runs/demo_pack/images/commons_10109216.jpg"
+  },
+  {
+    "id": "commons_116576661",
+    "category": "correct_rejection",
+    "label_vi": "Mèo giống lạ chưa gặp (commons_116576661)",
+    "expected_note": "Từ chối đúng bởi nhánh mèo V3",
+    "raw_path": "data/independent_cats/commons_116576661.jpg",
+    "http_status": 200,
+    "response": {
+      "message": "PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.",
+      "milliseconds": 1622,
+      "status": "rejected"
+    },
+    "demo_image": "runs/demo_pack/images/commons_116576661.jpg"
+  },
+  {
+    "id": "commons_127085654",
+    "category": "correct_rejection",
+    "label_vi": "Chó lai (commons_127085654)",
+    "expected_note": "Từ chối đúng nhóm mixed",
+    "raw_path": "data/appearance/external/commons_127085654.jpg",
+    "http_status": 200,
+    "response": {
+      "message": "PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.",
+      "milliseconds": 569,
+      "status": "rejected"
+    },
+    "demo_image": "runs/demo_pack/images/commons_127085654.jpg"
+  },
+  {
+    "id": "commons_101576343",
+    "category": "correct_rejection",
+    "label_vi": "Không phải chó/mèo (commons_101576343)",
+    "expected_note": "Từ chối đúng nhóm non_pet",
+    "raw_path": "data/appearance/external/commons_101576343.jpg",
+    "http_status": 200,
+    "response": {
+      "message": "PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.",
+      "milliseconds": 530,
+      "status": "rejected"
+    },
+    "demo_image": "runs/demo_pack/images/commons_101576343.jpg"
+  },
+  {
+    "id": "commons_102987755",
+    "category": "counterexample",
+    "label_vi": "Phản ví dụ: Giống lạ lọt cổng (commons_102987755)",
+    "expected_note": "False Acceptance — hạn chế cần nêu trung thực",
+    "raw_path": "data/appearance/external/commons_102987755.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "drooping",
+        "white_patch": "yes"
+      },
+      "milliseconds": 731,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "Boxer",
+          "score": 0.9467398611374076
+        },
+        {
+          "name": "Saint Bernard",
+          "score": 0.010966173578822555
+        },
+        {
+          "name": "American Bulldog",
+          "score": 0.00933842550748257
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/commons_102987755.jpg"
+  },
+  {
+    "id": "american_pit_bull_terrier_184",
+    "category": "counterexample",
+    "label_vi": "Phản ví dụ: Giống quen sát ngưỡng bị loại (american_pit_bull_terrier_184)",
+    "expected_note": "False Rejection — chi phí của ngưỡng khắt khe",
+    "raw_path": "data/oxford-iiit-pet/images/american_pit_bull_terrier_184.jpg",
+    "http_status": 200,
+    "response": {
+      "message": "PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.",
+      "milliseconds": 645,
+      "status": "rejected"
+    },
+    "demo_image": "runs/demo_pack/images/american_pit_bull_terrier_184.jpg"
+  },
+  {
+    "id": "boxer_59",
+    "category": "counterexample",
+    "label_vi": "Phản ví dụ: Nhận nhưng sai giống (boxer_59)",
+    "expected_note": "In-scope Misclassification — đúng phạm vi nhưng nhầm giống",
+    "raw_path": "data/oxford-iiit-pet/images/boxer_59.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "drooping",
+        "white_patch": "unclear"
+      },
+      "milliseconds": 629,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "American Bulldog",
+          "score": 0.9902747066139201
+        },
+        {
+          "name": "Boxer",
+          "score": 0.006624845204846777
+        },
+        {
+          "name": "Saint Bernard",
+          "score": 0.000536773698348051
+        }
+      ]
+    },
+    "demo_image": "runs/demo_pack/images/boxer_59.jpg"
+  },
+  {
+    "id": "corrupted_bytes",
+    "category": "counterexample",
+    "label_vi": "Tệp hỏng (bytes rác)",
+    "expected_note": "Trả HTTP 400 kèm thông báo lỗi thân thiện",
+    "raw_path": "",
+    "http_status": 400,
+    "response": {
+      "error": "Không đọc được ảnh. Hãy thử JPG, PNG hoặc WebP."
+    }
+  },
+  {
+    "id": "exif_rotated_sample",
+    "category": "counterexample",
+    "label_vi": "Ảnh xoay EXIF (Tag 274=6 từ american_bulldog_104)",
+    "expected_note": "Tự xoay lại theo EXIF và giữ nguyên dự đoán giống",
+    "raw_path": "runs/demo_pack/images/exif_rotated_sample.jpg",
+    "http_status": 200,
+    "response": {
+      "attributes": {
+        "coat_length": "short",
+        "ear_shape": "drooping",
+        "white_patch": "yes"
+      },
+      "milliseconds": 610,
+      "status": "accepted",
+      "top": [
+        {
+          "name": "American Bulldog",
+          "score": 0.7535691427803258
+        },
+        {
+          "name": "Boxer",
+          "score": 0.10138751636206367
+        },
+        {
+          "name": "American Pit Bull Terrier",
+          "score": 0.07103828447524052
+        }
+      ]
+    }
+  }
+]

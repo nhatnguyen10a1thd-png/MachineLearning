@@ -1,6 +1,7 @@
 ﻿id,actual,predicted,confidence,iou,pet_area
-Bengal_192,Bengal,Bengal,0.98542655,0.98891336,0.21335
-samoyed_191,Samoyed,Samoyed,0.998225,0.94088984,0.07126
-pug_193,Pug,Pug,0.9999504,0.98932505,0.3988
-boxer_59,Boxer,American Bulldog,0.99997044,0.9990984,0.49046
-Maine_Coon_268,Maine Coon,Maine Coon,0.5230604,0.0,0.18802
+american_bulldog_104,American Bulldog,American Bulldog,0.752295,0.0,0.0
+Abyssinian_133,Abyssinian,Abyssinian,0.981512,0.0,0.0
+Bengal_149,Bengal,Bengal,0.979361,0.0,0.0
+boxer_59,Boxer,American Bulldog,0.990275,0.0,0.0
+commons_116576661,Lykoi,rejected,-1.960341,0.0,0.0
+commons_101576343,non_pet,rejected,-0.588134,0.0,0.0

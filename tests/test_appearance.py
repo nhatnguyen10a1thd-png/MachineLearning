@@ -45,20 +45,70 @@ class Appearance(unittest.TestCase):
         self.assertEqual(client.post("/predict").status_code, 400)
         bad = client.post("/predict", data={"image": (io.BytesIO(b"bad"), "x.jpg")})
         self.assertEqual(bad.status_code, 400)
+
+        def post_blank():
+            stream = io.BytesIO()
+            Image.new("RGB", (30, 30)).save(stream, format="PNG")
+            stream.seek(0)
+            return client.post("/predict", data={"image": (stream, "a.png")})
+
         with np.load(MODELS / "heads.npz") as checkpoint:
-            feature = checkpoint["centers"][:1]
-        with patch("petlens.app.encode", return_value=feature):
-            for threshold, expected in [(0.0, "accepted"), (1.0, "rejected")]:
-                stream = io.BytesIO()
-                Image.new("RGB", (30, 30)).save(stream, format="PNG")
-                stream.seek(0)
-                with patch.dict(weights, gate_threshold=threshold):
-                    result = client.post("/predict", data={"image": (stream, "a.png")})
+            data = dict(checkpoint)
+        if "clip_text" in data and "cat_threshold" in data:
+            cat_labels = data["cat_labels"]
+            n_breeds = len(data["names"])
+            dog_idx = int(np.flatnonzero(~cat_labels[:n_breeds])[0])
+            cat_idx = int(np.flatnonzero(cat_labels[:n_breeds])[0])
+            # Nhánh chó: không đi vào nhánh mèo SigLIP2.
+            dog_feat = data["centers"][dog_idx:dog_idx + 1]
+            dog_clip = data["clip_text"][dog_idx:dog_idx + 1]
+            with patch("petlens.app.encode", return_value=dog_feat), \
+                 patch("petlens.app.encode_clip", return_value=dog_clip), \
+                 patch("petlens.app.encode_cat", side_effect=AssertionError("Không được gọi SigLIP2 cho chó")):
+                for thr, expected in [(-1e6, "accepted"), (1e6, "rejected")]:
+                    with patch.dict(weights, clip_thresholds=np.full(n_breeds, thr)):
+                        result = post_blank()
+                    self.assertEqual(result.status_code, 200)
+                    body = result.get_json()
+                    self.assertEqual(body["status"], expected)
+                    if expected == "accepted":
+                        self.assertEqual(len(body["top"]), 3)
+                        self.assertEqual(set(body["attributes"]), set(TRAITS))
+                    else:
+                        self.assertEqual(set(body), {"status", "message", "milliseconds"})
+            # Nhánh mèo: ResNet và CLIP cùng dự đoán mèo -> gọi SigLIP2 và dùng cat_threshold.
+            cat_feat = data["centers"][cat_idx:cat_idx + 1]
+            cat_clip = data["clip_text"][cat_idx:cat_idx + 1]
+            cat_sig = data["cat_text"][:1]
+            with patch("petlens.app.encode", return_value=cat_feat), \
+                 patch("petlens.app.encode_clip", return_value=cat_clip), \
+                 patch("petlens.app.encode_cat", return_value=cat_sig) as mock_cat:
+                with patch.dict(weights, cat_threshold=-1e6, white_patch_threshold=1.01):
+                    result = post_blank()
                 self.assertEqual(result.status_code, 200)
                 body = result.get_json()
-                self.assertEqual(body["status"], expected)
-                if expected == "accepted":
-                    self.assertEqual(len(body["top"]), 3)
-                    self.assertEqual(set(body["attributes"]), set(TRAITS))
-                else:
-                    self.assertEqual(set(body), {"status", "message", "milliseconds"})
+                self.assertEqual(body["status"], "accepted")
+                self.assertEqual(len(body["top"]), 3)
+                self.assertEqual(set(body["attributes"]), set(TRAITS))
+                self.assertEqual(body["attributes"]["white_patch"], "unclear")
+                mock_cat.assert_called_once()
+                with patch.dict(weights, cat_threshold=1e6):
+                    result = post_blank()
+                self.assertEqual(result.status_code, 200)
+                body = result.get_json()
+                self.assertEqual(body["status"], "rejected")
+                self.assertEqual(set(body), {"status", "message", "milliseconds"})
+        else:
+            feature = data["centers"][:1]
+            with patch("petlens.app.encode", return_value=feature):
+                for threshold, expected in [(0.0, "accepted"), (1.0, "rejected")]:
+                    with patch.dict(weights, gate_threshold=threshold):
+                        result = post_blank()
+                    self.assertEqual(result.status_code, 200)
+                    body = result.get_json()
+                    self.assertEqual(body["status"], expected)
+                    if expected == "accepted":
+                        self.assertEqual(len(body["top"]), 3)
+                        self.assertEqual(set(body["attributes"]), set(TRAITS))
+                    else:
+                        self.assertEqual(set(body), {"status", "message", "milliseconds"})

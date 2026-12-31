@@ -24,10 +24,22 @@ if weights["names"].tolist() != breeds:
     raise ValueError("Sai thứ tự giống giữa hai tệp trọng số.")
 if "clip_text" in weights:
     from .clip_gate import load_clip, encode_clip
-    clip, transform = load_clip()
+    try:
+        clip, transform = load_clip()
+    except (FileNotFoundError, OSError) as exc:
+        raise RuntimeError(
+            "Thiếu trọng số CLIP cho bộ lọc V3. Đặt biến PETLENS_CLIP trỏ tới open_clip_model.safetensors "
+            "hoặc xem hướng dẫn trong README.md."
+        ) from exc
 if "cat_threshold" in weights:
     from .cat_gate import encode_cat, load_siglip, prepare_cat, route
-    siglip = load_siglip()
+    try:
+        siglip = load_siglip()
+    except (FileNotFoundError, OSError) as exc:
+        raise RuntimeError(
+            "Thiếu trọng số SigLIP2 cho nhánh mèo V3. Đặt biến PETLENS_SIGLIP trỏ tới thư mục siglip2 "
+            "hoặc xem hướng dẫn trong README.md."
+        ) from exc
 with (RESULTS_DIR / "examples.csv").open(encoding="utf-8-sig") as file:
     examples = list(csv.DictReader(file))
 
