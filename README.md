@@ -1,136 +1,116 @@
 # PetLens
 
-PetLens dự đoán 37 giống chó mèo, dáng tai, độ dài lông và mảng lông trắng. Mô hình học từ ảnh Oxford-IIIT Pet và dùng thêm ảnh Wikimedia Commons để học cách từ chối ảnh ngoài phạm vi.
+PetLens dự đoán **37 giống chó mèo**, **3 đặc điểm ngoại hình** (`ear_shape`, `coat_length`, `white_patch`) kèm cảnh báo **“Chưa đủ chắc”**, và có **bộ kiểm tra phạm vi (Rejection Gate)** để phát hiện ảnh giống lạ, chó lai và ảnh không có chó mèo.
 
-Ảnh qua bước kiểm tra phạm vi sẽ có ba dự đoán giống. Mỗi đặc điểm có thể hiện “Chưa đủ chắc”. Nếu PetLens từ chối ảnh, ứng dụng chỉ hiện thông báo. [Kết quả đo](results/appearance/metrics.csv) · [Dữ liệu và cách đánh giá](docs/KE_HOACH_NHAN_DIEN_DAC_DIEM.md)
+- [Notebook chính, 5 giai đoạn và 14 bước](notebooks/PetLens_Training.ipynb) · [Báo cáo 7 chương](docs/BAO_CAO.md)
+- [Gói mô hình T4 và kết quả](runs/gpu_70_15_15_20261231_083006_36f643/petlens_gpu_70_15_15_20261231_083006_36f643.zip) · [Chỉ số test](runs/gpu_70_15_15_20261231_083006_36f643/results/metrics.csv) · [Kiểm thử Flask](runs/gpu_70_15_15_20261231_083006_36f643/verification.json)
+- [Kế hoạch của bản demo](docs/KE_HOACH_NHAN_DIEN_DAC_DIEM.md) · [Yêu cầu ban đầu](docs/PROMPT_ANTIGRAVITY_PETLENS.md)
 
-## Chạy demo trên Windows
+**Kết quả T4 trên phép chia mới 70/15/15.** Đã chạy 8 epoch, chọn epoch 4 (loss validation 0,2199) và Softmax C = 10. Trên Oxford test, đúng 1.048/1.099 ảnh trước lọc (95,36%), 849/860 ảnh được nhận (98,72%) và 849/1.099 ảnh tính cả từ chối (77,25%). Bộ lọc từ chối 91/95 ảnh giống lạ và nhận 878/1.132 ảnh quen. Chưa đạt mục tiêu nhận 90% ảnh quen.
 
-Demo dùng `models/clean.pt` (ResNet-50, Git LFS) và `models/appearance/heads.npz` (các bộ phân loại và ngưỡng). Khi lấy dự án từ GitHub, cài Git LFS trước khi clone hoặc chạy `git lfs pull` trong thư mục đã clone.
+**Phiên bản triển khai.** Gói T4 nằm riêng trong `runs/gpu_70_15_15_20261231_083006_36f643/`. Chạy `python app.py` vẫn dùng bản demo gốc. Khi thử bản mới, dùng một bản sao ứng dụng và thay cả hai tệp trong thư mục `models/` của bản sao bằng cặp từ cùng ZIP.
 
-Tại thư mục dự án, chạy lệnh dưới đây nếu Python hiện tại đã có các gói trong [requirements.txt](requirements.txt).
+---
+
+### Bộ lọc riêng cho mèo
+
+[Báo cáo mục 5.9](docs/BAO_CAO.md) · [83 ảnh bổ sung và nguồn](runs/gate_cat_36f643/extra.csv) · [So sánh](runs/gate_cat_36f643/comparison.csv) · [Quyết định từng ảnh](runs/gate_cat_36f643/test.csv)
+
+Trên test hiện có, bản này nhận **1.042/1.132 ảnh quen (92,05%)** và từ chối **92/95 ảnh giống lạ (96,84%)**. Cả 836 ảnh chó giữ nguyên quyết định của T4 + CLIP. Riêng mèo nhận 333/371 ảnh quen, trong đó chỉ 4/16 ảnh quen Wikimedia. Cần xác minh trên ảnh mới từ cùng nguồn trước khi triển khai rộng.
+
+Thử nghiệm chạy CPU với CLIP như bên dưới, thêm `transformers==4.57.6`, `sentencepiece` và [SigLIP2 Base](https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2). Máy thử đã có trọng số và tokenizer trong `data/cat_extra/siglip2/`. Thư mục này và ảnh gốc tại `data/cat_extra/commons/` nằm ngoài Git. Chạy bản thử trong PowerShell bằng lệnh sau.
+
+```powershell
+$env:PETLENS_MODELS = 'runs/gate_cat_36f643/models'
+try { python app.py } finally { Remove-Item Env:PETLENS_MODELS }
+```
+
+Để học lại nhánh mèo từ dữ liệu hiện có, chỉ định một thư mục đầu ra mới. Lệnh kiểm tra mã SHA-256 của ảnh bổ sung và dùng đúng các vai trò trong `splits.csv`. Lệnh này không chấm lại test.
+
+```powershell
+python -m petlens.cat_gate runs/gpu_70_15_15_20261231_083006_36f643 runs/gate_clip_36f643 runs/gate_cat_36f643/extra.csv runs/gate_cat_recheck
+```
+
+### Thử nghiệm sau T4 với CLIP
+
+[Báo cáo mục 5.8](docs/BAO_CAO.md) · [So sánh theo loài](runs/gate_clip_36f643/comparison.csv) · [Hiệu chỉnh](runs/gate_clip_36f643/gate_calibration.csv) · [Test](runs/gate_clip_36f643/test.csv)
+
+Bản thử nhận 1.000/1.132 ảnh quen (88,34%) và từ chối 84/95 ảnh giống lạ (88,42%). Chưa đạt hai mục tiêu trên test. Cả hai bản dùng CLIP cần thêm `open_clip_torch==3.3.0` và tệp `open_clip_model.safetensors` của `laion/CLIP-ViT-B-32-laion2B-s34B-b79K`. Máy thử đã có tệp trong bộ nhớ đệm. Nếu tệp nằm nơi khác, đặt biến `PETLENS_CLIP` trỏ tới tệp. Mã kiểm tra SHA-256 trước khi nạp.
+
+Chạy riêng bản thử trong PowerShell. Khi dừng Flask, lệnh cuối bỏ lựa chọn mô hình trong phiên này.
+
+```powershell
+$env:PETLENS_MODELS = 'runs/gate_clip_36f643/models'
+try { python app.py } finally { Remove-Item Env:PETLENS_MODELS }
+```
+
+Để tái lập từ gói T4, dùng thư mục đầu ra mới, ảnh gốc và cùng trọng số CLIP. Bước này chạy trên CPU và giữ nguyên notebook T4.
+
+```powershell
+python -m petlens.clip_gate runs/gpu_70_15_15_20261231_083006_36f643 runs/gate_clip_recheck
+```
+
+## 1. Chạy demo web hiện hành trên Windows (Flask CPU)
+
+Demo hiện hành sử dụng `models/clean.pt` (Git LFS) và `models/appearance/heads.npz`.
 
 ```powershell
 python app.py
 ```
 
-Các lệnh dưới đây tạo môi trường riêng cho PetLens bằng Python đang dùng trên máy.
+Mở [PetLens trên máy](http://127.0.0.1:5000). Tải ảnh JPG, PNG hoặc WebP dưới 12 MB và tối đa 25 megapixel. Dùng `Ctrl+C` để dừng.
 
-```powershell
-python -m venv .venv-petlens
-.\.venv-petlens\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv-petlens\Scripts\python.exe app.py
-```
+---
 
-Mở [PetLens trên máy](http://127.0.0.1:5000). Chọn ảnh mẫu hoặc tải ảnh JPG, PNG, WebP dưới 12 MB và tối đa 25 megapixel. Ảnh được xử lý trong bộ nhớ trên máy. Dùng Ctrl+C để dừng máy chủ.
+## 2. Huấn luyện trên Google Colab T4
 
-Khi chuyển demo sang máy khác, mang theo [app.py](app.py), [petlens/](petlens), [requirements.txt](requirements.txt), hai tệp trọng số trên, [danh sách mẫu](results/examples.csv) và [ảnh mẫu](results/examples).
+1. Mở [PetLens_Training.ipynb](notebooks/PetLens_Training.ipynb) trên [Colab](https://colab.research.google.com/) và chọn GPU T4.
+2. Trong ngăn **Tệp**, chọn **Tải lên bộ nhớ phiên** và đưa `data/petlens-colab.zip` vào `/content/`. Đợi quá trình tải hoàn tất. Nếu chưa có tệp trong phiên, ô thứ hai cũng cho phép chọn ZIP.
+3. Bấm **Chạy tất cả**. Notebook xác minh SHA-256 của gói, tự tải Oxford-IIIT Pet và trọng số ImageNet V2. Không cần kết nối Drive hay khóa truy cập.
+4. Cuối lượt chạy, lưu gói `petlens_gpu_70_15_15_<ngày>_<giờ>_<mã>.zip` và giải nén vào thư mục riêng trong `runs/`. Xem `verification.json` trước khi dùng. Cần kiểm tra kết quả Flask vì notebook vẫn cho tải gói để chẩn đoán nếu bước xác minh gặp lỗi.
 
-## Dữ liệu và huấn luyện bản ngoại hình
+**Gói đầu vào** đi kèm bản bàn giao cục bộ, gồm 350 ảnh Wikimedia, hai bảng CSV, danh sách giống và mã kiểm thử Flask. Gói có 25.904.704 byte, SHA-256 `36cde95d6d161453564c4d9338cb3d1113bc52c5a3c826192427cacbb35c260d`. Tệp ZIP trong `data/` bị loại khỏi Git, cần gửi cùng notebook khi chuyển máy.
 
-1. Kiểm tra [ảnh đầu vào](data/appearance/images.csv) và [nhãn theo từng ảnh](data/appearance/attributes.csv). Chọn một `image_id` để truy vết ảnh qua từng bước.
-2. Chạy các lệnh sau trong thư mục dự án. Lệnh đầu tải các ảnh còn thiếu. Lệnh thứ hai dùng GPU nếu có, hoặc chạy trên CPU. Lệnh cuối huấn luyện lại, ghi trọng số và các bảng kết quả.
+### Phép chia và đường đi của mô hình
 
-```powershell
-python -m petlens.prepare_appearance --download
-python -m petlens.prepare_appearance
-python -m petlens.train_appearance
-```
+- Oxford có 5.130 ảnh train (4.945 học giống, 185 học bộ lọc), 1.099 ảnh validation (886 chọn mô hình, 213 hiệu chỉnh bộ lọc) và 1.099 ảnh test. Wikimedia có 100 / 100 / 150 ảnh riêng cho bộ lọc và đánh giá.
+- Kiểm tra trùng ảnh trên cả kho trước khi chia. Sau đó EDA chỉ dùng Oxford train. Trimap dùng để đo tỷ lệ chủ thể và kiểm tra chất lượng ảnh. Ứng dụng chỉ nhận ảnh màu.
+- Tinh chỉnh ResNet-50 trong 8 epoch với batch 48. Dùng checkpoint có loss validation thấp nhất để tạo đặc trưng 2.048 chiều. Học Softmax giống, ba Logistic đặc điểm và một Logistic kiểm tra phạm vi. Khóa cấu hình rồi mới đánh giá 1.249 ảnh test.
+- Notebook xuất `models/clean.pt` và `models/appearance/heads.npz` vào cùng gói. Flask nạp hai tệp cùng phiên để suy luận độc lập. Bản demo ở thư mục gốc được giữ nguyên. Khi chạy thử trên CPU, notebook dùng tập phát triển nhỏ, khởi tạo ngẫu nhiên và không chấm test chính thức.
 
-3. Mở [bảng đối soát](data/appearance/processed/manifest.csv) để lấy đường dẫn PNG 256 × 256, thông tin ảnh gốc và lỗi. Các tệp `data/appearance/features/{train,val,test}.npz` chứa ID, ma trận `X` và điểm `max_breed_score` sau bước huấn luyện. [Cấu hình đã chọn](results/appearance/selection.json) · [Dự đoán từng ảnh](results/appearance/predictions.csv)
+---
 
-Để chạy trên Colab, mở [PetLens_Appearance.ipynb](notebooks/PetLens_Appearance.ipynb), chọn GPU T4 và tải lên `data/petlens-input.zip` khi được hỏi. Có thể tạo lại gói từ thư mục dự án với lệnh dưới đây.
-
-```powershell
-python -m petlens.prepare_appearance --pack
-```
-
-## Cấu trúc dự án
+## 3. Cấu trúc dự án
 
 | Vị trí | Nội dung |
 | --- | --- |
-| [app.py](app.py), [petlens/](petlens) | Điểm chạy demo, mã huấn luyện và đánh giá, giao diện Flask trong petlens/templates và petlens/static |
-| [notebooks/](notebooks) | Notebook ngoại hình và ba notebook thí nghiệm trước đây |
-| [docs/](docs) | [Báo cáo](docs/BAO_CAO.md), [rubric](docs/RUBRIC_CHAM_DIEM.md) và [quy trình](docs/Quy_trinh_thuc_hien_de_tai_hoc_may.md). Tài liệu học tập được lưu cục bộ trong `docs/Tailieu/`. |
-| [data/](data) | Nhãn gốc và dữ liệu Oxford-IIIT Pet tải về khi huấn luyện |
-| [models/](models) | Checkpoint dùng cho demo và trọng số đối chiếu Logistic/Softmax |
-| [results/](results) | Kết quả đa nhiệm, [EDA](results/eda), [đối chiếu](results/compare), [danh sách chia tập](results/splits) và [ảnh mẫu](results/examples) |
-| [results/archives/](results/archives) | Các bản ZIP xuất từ Colab gồm [Bước 0](results/archives/Buoc0_Pet37.zip), [Bước 0 trước đó](results/archives/step0.zip) và [đối chiếu Buổi 7–8](results/archives/buoi7_8.zip) |
-| [tests/](tests) | Kiểm thử quy trình lựa chọn mô hình và chia tập |
+| [notebooks/PetLens_Training.ipynb](notebooks/PetLens_Training.ipynb) | **Notebook chính duy nhất** (độc lập, Colab T4 GPU, 5 giai đoạn / 14 bước) |
+| [notebooks/archive/](notebooks/archive) | 4 notebook tư liệu trước đây: [Buoc0_Pet37.ipynb](notebooks/archive/Buoc0_Pet37.ipynb), [Buoi7_8_DoiChieu.ipynb](notebooks/archive/Buoi7_8_DoiChieu.ipynb), [Pet37_Colab.ipynb](notebooks/archive/Pet37_Colab.ipynb), [PetLens_Appearance.ipynb](notebooks/archive/PetLens_Appearance.ipynb) |
+| [app.py](app.py), [petlens/](petlens) | Mã chạy demo Flask, xử lý ảnh, trích đặc trưng và huấn luyện cũ (giữ nguyên) |
+| [docs/](docs) | [Báo cáo 7 chương](docs/BAO_CAO.md), [đặc tả](docs/PROMPT_ANTIGRAVITY_PETLENS.md), [kế hoạch ngoại hình](docs/KE_HOACH_NHAN_DIEN_DAC_DIEM.md), [rubric](docs/RUBRIC_CHAM_DIEM.md), [quy trình 14 bước](docs/Quy_trinh_thuc_hien_de_tai_hoc_may.md) |
+| [data/](data) | Dữ liệu gốc `oxford-iiit-pet/`, `appearance/images.csv`, `appearance/attributes.csv`, cache cũ |
+| [models/](models), [results/](results) | Trọng số và kết quả của **bản demo hiện hành** (không bị ghi đè) |
+| `runs/` | Thư mục riêng theo từng lượt chạy. Xem `train_history.csv`, `results/selection.json`, `results/metrics.csv`, `results/predictions.csv` và `verification.json`. |
+| [tests/](tests) | Kiểm thử tự động cho pipeline ngoại hình, API Flask và ranh giới chia tập |
 
-## Chạy riêng Bước 0 theo Buổi 2
+---
 
-Mở [Buoc0_Pet37.ipynb](notebooks/Buoc0_Pet37.ipynb) trong Google Colab, chọn **CPU** và bấm **Run all**. Notebook dừng sau khi lưu bảng, biểu đồ và danh sách chia tập. Có thể đọc trực tiếp các kết quả đã chạy dưới từng ô lệnh.
+## 4. Kết quả tham chiếu bản demo hiện hành (`results/appearance/metrics.csv`)
 
-- **0.1–0.2** kiểm tra cấu trúc dữ liệu, cặp JPG–PNG, nhãn thiếu và ảnh trùng.
-- **0.3–0.5** xem phân bố, ngoại lệ, quan hệ giữa các biến và VIF trên train.
-- **0.6–0.7** đối chiếu nhãn gốc, kiểm tra cách mã hóa, chuẩn hóa và xác định đầu vào từng nhiệm vụ.
+*Thuộc phép chia Oxford cũ để đối chiếu — không so trực tiếp với phép chia mới 70/15/15.*
 
-[Bài gốc Buổi 2](<docs/Tailieu/Học tập trên lớp và BTVN/Buoi2/24110288_Buoi2.ipynb>) · [Tổng kết xử lý](results/eda/summary.csv) · [Bảy trường hợp có mặt nạ toàn nền](results/eda/empty_masks.png) · [Tệp ZIP Bước 0](results/archives/Buoc0_Pet37.zip)
+| Hạng mục | Kết quả |
+| --- | ---: |
+| Gate · Từ chối giống lạ (`unknown_breed`, n = 95) / chó lai (`mixed`, n = 9) / `non_pet` (n = 13) | **92,63%** / **88,89%** / **100,00%** |
+| Gate · Chấp nhận ảnh 37 giống (`known`, n = 3.702) | **70,80%** |
+| Giống (Oxford) · Top-1 trước lọc (n = 3.669) / được chấp nhận (n = 2.604) | **93,13%** / **98,46%** |
+| Đặc điểm (`clear`) · `ear_shape` (n = 69) / `coat_length` (n = 66) / `white_patch` (n = 65) | **100,00%** / **100,00%** / **90,59%** |
 
-## Notebook đầy đủ của đồ án
+---
 
-Mở [Buoi7_8_DoiChieu.ipynb](notebooks/Buoi7_8_DoiChieu.ipynb) để xem công thức và kết quả đã chạy trên Colab. Khi thực hành, chọn T4 và chạy lần lượt từ mục 0. Mục lục Colab cho phép chuyển nhanh tới từng phần. [Pet37_Colab.ipynb](notebooks/Pet37_Colab.ipynb) dùng cùng thứ tự, thêm các mục 1.5, 2.5 và 3.3 cho ResNet đa nhiệm.
-
-| Mục | Việc thực hiện | Kết quả có thể kiểm tra |
-|---|---|---|
-| 0.1–0.2 · Hiểu và kiểm tra dữ liệu | Chia 3.680 ảnh theo giống, kiểm tra tệp thiếu, trùng ảnh và nhãn gốc | [Train](results/splits/train.csv) · [Validation](results/splits/validation.csv) · [Chất lượng](results/eda/quality.csv) |
-| 0.3–0.5 · Phân tích trên train | Xem phân bố, ngoại lệ, quan hệ giữa các biến và đa cộng tuyến | [IQR](results/eda/iqr.csv) · [Ảnh cực trị](results/eda/extremes.png) · [Pearson và Spearman](results/eda/correlations.csv) · [VIF](results/eda/vif.csv) |
-| 0.6–0.7 · Tiền xử lý và chọn đặc trưng | Xử lý mặt nạ rỗng, mã hóa, chuẩn hóa và xác định đầu vào từng nhiệm vụ | [Ảnh và nhãn](results/eda/mask_audit.png) · [Trước và sau resize](results/eda/resize.png) · [Điểm học Logistic](results/eda/points.csv) · [Bảng train](results/eda/train_descriptors.csv) |
-| 1.2–1.4 · Train | Học trung bình đặc trưng, W và b từ 3.128 ảnh, thử η = 0,1 và 5,0 | [Ba bước Logistic](results/compare/logistic_trace.csv) · [Ba bước Softmax](results/compare/softmax_trace.csv) |
-| 2.1 · Validation | Trên 552 ảnh, tìm cặp tốc độ học và epoch có loss nhỏ nhất | [Bảng Logistic](results/compare/logistic_search.csv) · [Bảng Softmax](results/compare/softmax_search.csv) |
-| 2.3–2.4 · Chốt cấu hình | Chọn T để hiệu chỉnh xác suất của Softmax sklearn rồi ghi quyết định | [Thử T](results/compare/temperature_search.csv) · [Cấu hình đã chốt](results/compare/selection.json) |
-| 3 · Test | Kiểm tra cấu hình, mở 3.669 ảnh test, dự đoán và phân tích lỗi | [Test](results/splits/test.csv) · [Điểm](results/compare/test.csv) · [10 ảnh đầu](results/compare/first10.csv) |
-
-Trong vòng lặp train, gradient thay đổi W và b. Validation chỉ so sánh các bộ trọng số đã lưu. Với Softmax sklearn, T thay đổi mức tự tin mà vẫn giữ nguyên thứ tự các giống. Test dùng cấu hình đã chốt. Nếu đổi siêu tham số, chạy lại từ train và ghi rõ lần đánh giá mới dùng lại cùng test.
-
-| Mô hình | Tự viết | Scikit-learn |
-|---|---:|---:|
-| Buổi 7 · Logistic Regression, IoU vùng thú cưng | 92,06% | 92,88% |
-| Buổi 8 · Softmax Regression, Accuracy giống | 92,61% | 92,40% |
-
-Hai bản dùng chung ResNet-50 cố định để trích đặc trưng. Phần tự viết gồm xác suất, hàm mất mát, gradient, cập nhật W và b, chọn epoch và dự đoán. Phần thư viện dùng `LogisticRegression.fit` với L-BFGS. Mạng đa nhiệm của thí nghiệm phân đoạn được huấn luyện riêng bằng PyTorch.
-
-Ô **Xem dữ liệu huấn luyện Logistic và Softmax** hiển thị ID ảnh, các cột đặc trưng và nhãn thật. Em có thể đổi dòng hoặc cột trong ô để xem thêm dữ liệu. Phần học trên ảnh dùng CuPy và CUDA có sẵn trong phiên Colab T4 đã thử. Scikit-learn chạy trên CPU của Colab.
-
-[Bảng đối chiếu](results/compare/test.csv) · [Từng ảnh](results/compare/predictions.csv) · [Đường loss](results/compare/learning.png) · [Ví dụ tách nền](results/compare/examples.png) · [Bốn bộ trọng số](models/compare)
-
-![Giao diện thí nghiệm phân đoạn trước đây](results/demo.png)
-
-## Huấn luyện lại thí nghiệm đa nhiệm có phân đoạn
-
-1. Vào [Google Colab](https://colab.research.google.com/), chọn **File → Upload notebook** và mở [Pet37_Colab.ipynb](notebooks/Pet37_Colab.ipynb).
-2. Chọn **Runtime → Change runtime type → T4 GPU** rồi **Run all**. Notebook có đủ mã nguồn, dùng PyTorch CUDA cài sẵn trong Colab và tải bộ dữ liệu tự động.
-3. Ô cuối tải xuống `pet37.zip`. Lưu vào thư mục riêng cho từng lần chạy. Khi thay `clean.pt`, cần tạo lại đặc trưng và huấn luyện lại các bộ phân loại ngoại hình.
-
-## Đọc mã và kết quả
-
-| Tệp | Nội dung |
-|---|---|
-| [pets.py](petlens/pets.py) | Dữ liệu, chia tập, chuẩn hóa và tăng cường đồng bộ ảnh với mặt nạ |
-| [model.py](petlens/model.py) | Kiến trúc ResNet hai nhánh và cách tính trung bình xác suất |
-| [manual.py](petlens/manual.py) | Hai thuật toán tự viết, ví dụ tính tay và kiểm tra kết quả |
-| [library.py](petlens/library.py) | Hai thuật toán dùng scikit-learn theo BTVN Buổi 7 và Buổi 8 |
-| [compare.py](petlens/compare.py) | Trích đặc trưng, train và chấm hai bản trong cùng điều kiện dữ liệu |
-| [softmax.py](petlens/softmax.py) | Kiểm tra bổ sung gradient của Softmax với PyTorch qua 200 bước |
-| [train.py](petlens/train.py) | Train ResNet và lưu từng epoch vào models/candidates trên Colab |
-| [validation.py](petlens/validation.py) | Chấm ứng viên, chọn epoch, tốc độ học, nhiệt độ và cấu hình đa nhiệm |
-| [evaluate.py](petlens/evaluate.py) | Đánh giá cấu hình đã chốt, lưu dự đoán và phân tích lỗi trên test |
-| [figures.py](petlens/figures.py) | Vẽ lại biểu đồ từ CSV bằng `python -m petlens.figures` |
-| [petlens/app.py](petlens/app.py) | API nhận ảnh và trả kết quả cho giao diện Flask |
-| [Báo cáo](docs/BAO_CAO.md) | Phương pháp, thí nghiệm, lỗi và giới hạn |
-| [Bảng validation](results/validation.csv) · [Bảng test](results/test.csv) | Chỉ số của từng cấu hình |
-
-## Kiểm tra và vẽ lại biểu đồ
-
-Chạy các lệnh dưới đây tại thư mục dự án bằng Python đã cài các gói cần thiết. Nếu dùng môi trường `.venv-petlens`, thay `python` bằng `.\.venv-petlens\Scripts\python.exe`.
+## 5. Kiểm thử tự động
 
 ```powershell
-python -m petlens.manual
-python -m unittest discover -s tests -v
-python -m petlens.figures
+python -B -m petlens.manual
+python -B -m unittest discover -s tests -v
 ```
-
-Lệnh đầu kiểm chứng một bước Logistic và Softmax trên ví dụ tính tay. Lệnh cuối vẽ lại biểu đồ từ CSV hiện có.
-
-Giá trị Accuracy là tỷ lệ đoán đúng giống ở vị trí đầu tiên. IoU của thí nghiệm phân đoạn tính riêng cho vùng thú cưng, lấy trung bình trên ảnh và bỏ qua điểm ảnh có nhãn 3. Xác suất trên giao diện thể hiện mức ưu tiên trong 37 giống đã học. Bộ kiểm tra phạm vi được đánh giá thêm trên ảnh giống lai, giống mới và ảnh không có chó mèo. Phạm vi của demo là một thú cưng chính trong ảnh.

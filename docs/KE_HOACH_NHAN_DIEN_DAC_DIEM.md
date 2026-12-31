@@ -1,12 +1,14 @@
 # Kế hoạch triển khai nhận diện đặc điểm ngoại hình cho PetLens
 
+> Các số liệu và lệnh huấn luyện trong tài liệu này thuộc bản demo dùng phép chia cũ. Xem [báo cáo thực nghiệm 70/15/15](BAO_CAO.md) cho phiên bản mới.
+
 **Trạng thái** · Đã triển khai và kiểm tra bằng API Flask. [Hướng dẫn chạy và tái lập](../README.md) · [Chỉ số](../results/appearance/metrics.csv) · [Dự đoán từng ảnh](../results/appearance/predictions.csv)
 
 **Kết quả chính** · Trên tập test, PetLens từ chối 88/95 ảnh thuộc giống lạ và chấp nhận 2.621/3.702 ảnh thuộc 37 giống. Mục tiêu chấp nhận 90% ảnh trong tập còn thiếu 19,20 điểm phần trăm.
 
 ## 1. Phạm vi và hành vi sản phẩm
 
-Thay chức năng tách nền trong demo bằng nhận diện ba đặc điểm ngoại hình. Người dùng xem ảnh gốc và ba dự đoán giống khi ảnh được chấp nhận. Bản này đã huấn luyện các bộ phân loại trên CPU. [Notebook Colab](../notebooks/PetLens_Appearance.ipynb) dùng cùng mã nguồn và hỗ trợ GPU.
+Thay chức năng tách nền trong demo bằng nhận diện ba đặc điểm ngoại hình. Người dùng xem ảnh gốc và ba dự đoán giống khi ảnh được chấp nhận. Bản này đã huấn luyện các bộ phân loại trên CPU. [Notebook chính Colab GPU](../notebooks/PetLens_Training.ipynb) triển khai độc lập đầy đủ 14 bước trên GPU T4 (xem thêm bản rút gọn cũ tại [PetLens_Appearance.ipynb](../notebooks/archive/PetLens_Appearance.ipynb)).
 
 | Đầu vào | Kết quả hiển thị |
 | --- | --- |
