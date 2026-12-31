@@ -1,27 +1,24 @@
-"""Chạy demo trên máy sau khi tải trọng số từ Colab."""
-import base64
+"""Demo nhận diện giống và đặc điểm ngoại hình trên CPU."""
 import csv
-import io
-import json
 import time
 
+import numpy as np
 import torch
 from flask import Flask, jsonify, render_template, request, send_from_directory
-from PIL import Image, ImageOps, UnidentifiedImageError
+from PIL import Image, UnidentifiedImageError
 
-from .model import load_model, predict
-from .paths import MODELS_DIR, RESULTS_DIR
-from .pets import image_tensor, normalize
+from .appearance import MODELS, encode, load_encoder, prepare_image, response
+from .paths import RESULTS_DIR
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 12 * 1024 * 1024
 torch.set_num_threads(2)
 
-selected = json.loads((RESULTS_DIR / "selected.json").read_text())
-models = []
-for name in selected:
-    model, breeds = load_model(MODELS_DIR / f"{name}.pt", "cpu")
-    models.append(model)
+encoder, breeds = load_encoder("cpu")
+with np.load(MODELS / "heads.npz") as checkpoint:
+    weights = dict(checkpoint)
+if weights["names"].tolist() != breeds:
+    raise ValueError("Sai thứ tự giống giữa hai tệp trọng số.")
 with (RESULTS_DIR / "examples.csv").open(encoding="utf-8-sig") as file:
     examples = list(csv.DictReader(file))
 
@@ -50,20 +47,11 @@ def classify():
         with Image.open(upload.stream, formats=["JPEG", "PNG", "WEBP"]) as image:
             if image.width * image.height > 25000000:
                 return jsonify(error="Độ phân giải vượt quá 25 megapixel."), 400
-            x = image_tensor(ImageOps.exif_transpose(image))
+            rgb = prepare_image(image)
     except (UnidentifiedImageError, OSError, ValueError, Image.DecompressionBombError):
         return jsonify(error="Không đọc được ảnh. Hãy thử JPG, PNG hoặc WebP."), 400
 
     start = time.perf_counter()
-    scores, mask = predict(models, normalize(x.unsqueeze(0)))
+    result = response(encode(encoder, [rgb]), weights)
     milliseconds = round((time.perf_counter() - start) * 1000)
-    values, indices = scores[0].topk(3)
-    top = [dict(name=breeds[i], score=float(v)) for i, v in zip(indices, values)]
-    pixels = (mask[0] >= 0.5).numpy()
-    buffer = io.BytesIO()
-    alpha = Image.fromarray(pixels).convert("L")
-    cutout = Image.new("LA", alpha.size, (255, 0))
-    cutout.putalpha(alpha)
-    cutout.save(buffer, format="PNG")
-    encoded = base64.b64encode(buffer.getvalue()).decode("ascii")
-    return jsonify(top=top, mask=encoded, milliseconds=milliseconds)
+    return jsonify(**result, milliseconds=milliseconds)

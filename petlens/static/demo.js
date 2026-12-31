@@ -2,14 +2,17 @@ const get = id => document.getElementById(id);
 const samples = document.querySelectorAll(".sample");
 let current = 0;
 
-function showMask(active) {
-  get("original").setAttribute("aria-pressed", !active);
-  get("segment").setAttribute("aria-pressed", active);
-  get("cutout").hidden = !active;
-  get("photo").style.visibility = active ? "hidden" : "visible";
-}
+const traitLabels = {
+  upright: "Dựng", drooping: "Rủ", short: "Ngắn", long: "Dài",
+  yes: "Có", no: "Không", unclear: "Chưa đủ chắc"
+};
 
 function showResults(result, label) {
+  if (result.status === "rejected") {
+    get("breed").textContent = "Chưa xác định";
+    get("status").textContent = result.message;
+    return;
+  }
   get("breed").textContent = result.top[0].name;
   for (const item of result.top) {
     const row = document.createElement("div");
@@ -25,14 +28,17 @@ function showResults(result, label) {
   get("actual").textContent = "Nhãn thật  ·  " + label;
   get("actual").classList.toggle("error", label !== result.top[0].name);
   get("status").textContent = "Thời gian dự đoán  ·  " + result.milliseconds + " ms";
-  get("cutout").style.maskImage = "url(data:image/png;base64," + result.mask + ")";
-  get("segment").disabled = false;
+  for (const [trait, value] of Object.entries(result.attributes)) {
+    get(trait).textContent = traitLabels[value];
+  }
+  get("attributes").hidden = false;
 }
 
 async function analyze(file, sample) {
   const request = ++current;
-  showMask(false);
-  get("segment").disabled = true;
+  get("attributes").hidden = true;
+  get("attributes").querySelectorAll("dd").forEach(cell => cell.textContent = "");
+  get("actual").textContent = "";
   get("actual").hidden = true;
   get("bars").replaceChildren();
   get("breed").textContent = "Đang phân tích…";
@@ -48,7 +54,6 @@ async function analyze(file, sample) {
     const photo = get("photo");
     URL.revokeObjectURL(photo.src);
     photo.src = URL.createObjectURL(file);
-    get("cutout").style.backgroundImage = "url(" + photo.src + ")";
     const form = new FormData();
     form.append("image", file);
     const response = await fetch("/predict", { method: "POST", body: form });
@@ -63,17 +68,11 @@ async function analyze(file, sample) {
   }
 }
 
-get("photo").onload = event => {
-  const photo = event.target;
-  get("frame").style.setProperty("--aspect", photo.naturalWidth / photo.naturalHeight);
-};
 get("open").onclick = () => get("file").click();
 get("file").onchange = event => {
   if (event.target.files.length) analyze(event.target.files[0]);
   event.target.value = "";
 };
-get("original").onclick = () => showMask(false);
-get("segment").onclick = () => showMask(true);
 get("drop").ondragover = event => event.preventDefault();
 get("drop").ondrop = event => {
   event.preventDefault();

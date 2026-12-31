@@ -16,27 +16,28 @@
     <div class="intro">
       <div>
         <h1>Nhận diện giống chó mèo</h1>
-        <p>Thử một ảnh có một thú cưng. Mô hình phân biệt 37 giống và tách vùng thú cưng khỏi nền.</p>
+        <p>Chọn ảnh có một thú cưng để xem giống, dáng tai và bộ lông. PetLens hỗ trợ 37 giống.</p>
       </div>
       <button type="button" id="open">＋&nbsp; Chọn ảnh</button>
       <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
     </div>
     <section id="workspace">
       <div class="viewer" id="drop">
-        <div id="frame">
-          <img id="photo" alt="Ảnh đang phân tích">
-          <div id="cutout" hidden></div>
-        </div>
-        <div class="switch" aria-label="Chế độ ảnh">
-          <button id="original" aria-pressed="true">Ảnh gốc</button>
-          <button id="segment" aria-pressed="false">Tách nền</button>
-        </div>
+        <img id="photo" alt="Ảnh đang phân tích">
       </div>
       <div class="results">
-        <p class="eyebrow">DỰ ĐOÁN GIỐNG</p>
+        <p class="eyebrow">KẾT QUẢ NHẬN DIỆN</p>
         <h2 id="breed" aria-live="polite">Đang phân tích…</h2>
         <div id="bars"></div>
         <div id="actual" hidden></div>
+        <section id="attributes" hidden>
+          <h3>Đặc điểm ngoại hình</h3>
+          <dl>
+            <dt>Dáng tai</dt><dd id="ear_shape"></dd>
+            <dt>Độ dài lông</dt><dd id="coat_length"></dd>
+            <dt>Mảng lông trắng</dt><dd id="white_patch"></dd>
+          </dl>
+        </section>
         <p id="status" role="status"></p>
       </div>
     </section>
@@ -50,7 +51,7 @@
         </button>
         {% endfor %}
       </div>
-      <p>Ảnh mẫu lấy từ tập test, gồm cả ca dự đoán sai. Bạn có thể kéo ảnh JPG, PNG hoặc WebP vào khung ảnh.</p>
+      <p>Ảnh mẫu từ tập kiểm tra. Bạn có thể kéo ảnh JPG, PNG hoặc WebP vào khung ảnh.</p>
     </section>
   </main>
 </body>

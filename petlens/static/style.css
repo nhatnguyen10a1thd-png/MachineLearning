@@ -6,7 +6,7 @@ body {
   color: #193c33;
   font: 16px/1.5 "Segoe UI", Arial, sans-serif;
 }
-header, .intro, header strong, .switch, .gallery { display: flex; align-items: center; }
+header, .intro, header strong, .gallery { display: flex; align-items: center; }
 header, .intro { justify-content: space-between; gap: 20px; }
 header { padding: 20px 0; border-bottom: 1px solid #d9dfd4; }
 header strong { font-size: 25px; letter-spacing: -1px; gap: 12px; }
@@ -57,29 +57,22 @@ button:disabled { opacity: .6; cursor: wait; }
   overflow: hidden;
 }
 .viewer {
-  min-width: 0;
-  height: clamp(390px, 46vh, 530px);
-  background: #e4e9de;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  padding: 20px;
-}
-#frame {
   position: relative;
-  width: min(100%, calc(var(--aspect, 1) * clamp(295px, 35vh, 425px)));
+  min-width: 0;
+  min-height: 420px;
+  background: #e4e9de;
 }
 #photo {
-  display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  border-radius: 14px;
+  height: 100%;
+  object-fit: contain;
 }
-#cutout { position: absolute; inset: 0; mask-size: 100% 100%; background-size: 100% 100%; }
-.switch { padding: 4px; background: #fff; border-radius: 30px; }
-.switch button { padding: 7px 21px; font-size: 14px; border-radius: 28px; font-weight: 600; }
-.switch button[aria-pressed=true] { background: #193c33; color: #fff; }
+#attributes { border-top: 1px solid #dbe2d7; padding-top: 16px; margin: 20px 0; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin: 10px 0 0; }
+dt { color: #526960; }
+dd { margin: 0; font-weight: 600; text-align: right; }
 .results { align-self: center; padding: 30px 10%; }
 .eyebrow { letter-spacing: 1.7px; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
 h2 { font-size: clamp(26px, 2.6vw, 36px); }
@@ -88,7 +81,7 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); }
 .prediction div { grid-column: span 2; background: #eef1eb; border-radius: 8px; }
 .prediction i { display: block; height: 8px; background: #8db9a2; border-radius: 8px; }
 .prediction:first-child i { background: #17865c; }
-#actual { color: #0b7350; font-weight: 600; margin-top: 26px; }
+#actual { color: #0b7350; font-weight: 600; margin-top: 14px; }
 #actual.error { color: #a4431f; }
 #status, .examples p { font-size: 14px; }
 .examples { margin: 24px 0 36px; }
@@ -109,8 +102,7 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); }
 @media (max-width: 760px) {
   .intro { flex-direction: column; align-items: start; padding: 24px 0; }
   #workspace { grid-template-columns: 1fr; }
-  .viewer { height: 345px; }
-  #frame { width: min(100%, calc(var(--aspect, 1) * 248px)); }
+  .viewer { min-height: 300px; }
   .results { padding: 24px; }
   .sample { padding: 3px; }
   .sample span { display: none; }
