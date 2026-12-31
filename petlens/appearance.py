@@ -32,8 +32,8 @@ def prepare_image(image):
                         color=(124, 116, 104))
 
 
-def load_encoder(device):
-    model, names = load_model(MODELS_DIR / "clean.pt", device)
+def load_encoder(device, directory=MODELS_DIR):
+    model, names = load_model(directory / "clean.pt", device)
     return torch.nn.Sequential(model.base, model.layer3, model.layer4).eval(), names
 
 
@@ -57,12 +57,40 @@ def gate_inputs(features, probabilities, centers):
     return np.column_stack((log_odds, similarity))
 
 
-def predict_batch(features, weights):
+def clip_gate_scores(x, clip_features, centers, text, factor):
+    # Mỗi giống phải khớp cả tâm ResNet và mô tả CLIP của chính giống đó.
+    similarity = x @ centers.T
+    similarity -= similarity.mean(axis=1, keepdims=True)
+    alignment = clip_features @ text.T
+    n = len(centers)
+    margin = alignment[:, :n] - alignment[:, n:].max(axis=1, keepdims=True)
+    return (similarity + factor * margin).max(axis=1)
+
+
+def predict_batch(features, weights, clip_features=None, cat_features=None):
     x = unit_vectors(features)
     scores = softmax(x @ weights["breed_w"] + weights["breed_b"])
-    inputs = gate_inputs(x, scores, weights["centers"])
-    acceptance = sigmoid(inputs @ weights["gate_w"] + weights["gate_b"])
-    accepted = acceptance >= weights["gate_threshold"]
+    if "clip_text" in weights:
+        if clip_features is None or len(clip_features) != len(x):
+            raise ValueError("Thiếu đặc trưng CLIP tương ứng cho từng ảnh.")
+        acceptance = clip_gate_scores(x, clip_features, weights["centers"],
+                                      weights["clip_text"], weights["clip_factor"])
+        accepted = acceptance >= weights["clip_thresholds"][scores.argmax(axis=1)]
+        if "cat_threshold" in weights:
+            from .cat_gate import cat_score, route
+            use_cat = route(scores.argmax(1), clip_features, weights)
+            if use_cat.any():
+                if cat_features is None or len(cat_features) != use_cat.sum():
+                    raise ValueError("Thiếu đặc trưng SigLIP2 cho nhánh mèo.")
+                cat_scores = cat_score(acceptance[use_cat], clip_features[use_cat],
+                                       cat_features, weights)
+                acceptance = acceptance.astype(float)
+                acceptance[use_cat] = cat_scores
+                accepted[use_cat] = cat_scores >= weights["cat_threshold"]
+    else:
+        inputs = gate_inputs(x, scores, weights["centers"])
+        acceptance = sigmoid(inputs @ weights["gate_w"] + weights["gate_b"])
+        accepted = acceptance >= weights["gate_threshold"]
     traits = {}
     for name, labels in TRAITS.items():
         p = sigmoid(x @ weights[name + "_w"] + weights[name + "_b"])
@@ -72,8 +100,8 @@ def predict_batch(features, weights):
     return scores, acceptance, accepted, traits
 
 
-def response(features, weights):
-    scores, _, accepted, traits = predict_batch(features, weights)
+def response(features, weights, clip_features=None, cat_features=None):
+    scores, _, accepted, traits = predict_batch(features, weights, clip_features, cat_features)
     if not accepted[0]:
         return dict(status="rejected", message="PetLens chưa thể xác nhận ảnh thuộc 37 giống đã học.")
     top = [dict(name=str(weights["names"][i]), score=float(scores[0, i]))

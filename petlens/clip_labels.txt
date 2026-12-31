@@ -1,0 +1,212 @@
+Abyssinian cat
+American Bulldog dog
+American Pit Bull Terrier dog
+Basset Hound dog
+Beagle dog
+Bengal cat
+Birman cat
+Bombay cat
+Boxer dog
+British Shorthair cat
+Chihuahua dog
+Egyptian Mau cat
+English Cocker Spaniel dog
+English Setter dog
+German Shorthaired Pointer dog
+Great Pyrenees dog
+Havanese dog
+Japanese Chin dog
+Keeshond dog
+Leonberger dog
+Maine Coon cat
+Miniature Pinscher dog
+Newfoundland dog
+Persian cat
+Pomeranian dog
+Pug dog
+Ragdoll cat
+Russian Blue cat
+Saint Bernard dog
+Samoyed dog
+Scottish Terrier dog
+Shiba Inu dog
+Siamese cat
+Sphynx cat
+Staffordshire Bull Terrier dog
+Wheaten Terrier dog
+Yorkshire Terrier dog
+American Curl cat
+American Shorthair cat
+American Wirehair cat
+Balinese cat
+Burmese cat
+Burmilla cat
+Chartreux cat
+Chausie cat
+Cornish Rex cat
+Devon Rex cat
+Exotic Shorthair cat
+Havana Brown cat
+Himalayan cat
+Japanese Bobtail cat
+Korat cat
+LaPerm cat
+Manx cat
+Munchkin cat
+Nebelung cat
+Norwegian Forest cat
+Ocicat cat
+Oriental Shorthair cat
+Peterbald cat
+Pixie Bob cat
+Ragamuffin cat
+Savannah cat
+Scottish Fold cat
+Selkirk Rex cat
+Siberian cat
+Singapura cat
+Snowshoe cat
+Somali cat
+Thai cat
+Tonkinese cat
+Toyger cat
+Turkish Angora cat
+Turkish Van cat
+domestic shorthair cat
+domestic longhair cat
+tabby cat
+tuxedo cat
+calico cat
+tortoiseshell cat
+Maltese dog dog
+Pekinese dog
+Shih-Tzu dog
+Blenheim spaniel dog
+papillon dog
+toy terrier dog
+Rhodesian ridgeback dog
+Afghan hound dog
+bloodhound dog
+bluetick dog
+black-and-tan coonhound dog
+Walker hound dog
+English foxhound dog
+redbone dog
+borzoi dog
+Irish wolfhound dog
+Italian greyhound dog
+whippet dog
+Ibizan hound dog
+Norwegian elkhound dog
+otterhound dog
+Saluki dog
+Scottish deerhound dog
+Weimaraner dog
+American Staffordshire terrier dog
+Bedlington terrier dog
+Border terrier dog
+Kerry blue terrier dog
+Irish terrier dog
+Norfolk terrier dog
+Norwich terrier dog
+wire-haired fox terrier dog
+Lakeland terrier dog
+Sealyham terrier dog
+Airedale dog
+cairn dog
+Australian terrier dog
+Dandie Dinmont dog
+Boston bull dog
+miniature schnauzer dog
+giant schnauzer dog
+standard schnauzer dog
+Tibetan terrier dog
+silky terrier dog
+West Highland white terrier dog
+Lhasa dog
+flat-coated retriever dog
+curly-coated retriever dog
+golden retriever dog
+Labrador retriever dog
+Chesapeake Bay retriever dog
+vizsla dog
+Irish setter dog
+Gordon setter dog
+Brittany spaniel dog
+clumber dog
+English springer dog
+Welsh springer spaniel dog
+Sussex spaniel dog
+Irish water spaniel dog
+kuvasz dog
+schipperke dog
+groenendael dog
+malinois dog
+briard dog
+kelpie dog
+komondor dog
+Old English sheepdog dog
+Shetland sheepdog dog
+collie dog
+Border collie dog
+Bouvier des Flandres dog
+Rottweiler dog
+German shepherd dog
+Doberman dog
+Greater Swiss Mountain dog dog
+Bernese mountain dog dog
+Appenzeller dog
+EntleBucher dog
+bull mastiff dog
+Tibetan mastiff dog
+French bulldog dog
+Great Dane dog
+Eskimo dog dog
+malamute dog
+Siberian husky dog
+dalmatian dog
+affenpinscher dog
+basenji dog
+chow dog
+Brabancon griffon dog
+Pembroke dog
+Cardigan dog
+toy poodle dog
+miniature poodle dog
+standard poodle dog
+Mexican hairless dog
+Akita Inu dog
+Alaskan Klee Kai dog
+American Bully dog
+Australian Cattle Dog dog
+Australian Shepherd dog
+Bichon Frise dog
+Boerboel dog
+Bull Terrier dog
+Cane Corso dog
+Cavalier King Charles Spaniel dog
+Chinese Crested dog
+Chow Chow dog
+Corgi dog
+Dachshund dog
+English Bulldog dog
+Greyhound dog
+Jack Russell Terrier dog
+Labradoodle dog
+Maltipoo dog
+Miniature American Shepherd dog
+Papillon dog
+Pekingese dog
+Portuguese Water Dog dog
+Poodle dog
+Shar Pei dog
+Schnauzer dog
+Thai Ridgeback dog
+mixed breed dog
+wild animal
+person
+landscape
+toy
+bird
+building
+food
