@@ -1,0 +1,8 @@
+﻿from_train,to_train,target_role
+Abyssinian_63,Abyssinian_95,val_model
+Abyssinian_5,Abyssinian_131,test
+Bombay_132,Bombay_104,test
+Bombay_139,Bombay_185,val_model
+japanese_chin_194,japanese_chin_14,test
+keeshond_162,keeshond_176,test
+keeshond_104,keeshond_145,test

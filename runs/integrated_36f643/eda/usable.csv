@@ -1,0 +1,7 @@
+﻿Nhiệm vụ,Số mẫu dùng được,Quy tắc
+Phân loại 37 giống (train_model),4945,Giữ cả ảnh mặt nạ rỗng vì nhãn giống hợp lệ
+Học bộ từ chối Oxford (gate_fit),185,5 ảnh/giống × 37 giống chưa gán nhãn
+Phân tích diện tích chủ thể (EDA),5119,Loại mặt nạ rỗng khỏi thống kê pet_ratio
+Huấn luyện ear_shape,256,Bỏ 29 mẫu unclear
+Huấn luyện coat_length,252,Bỏ 33 mẫu unclear
+Huấn luyện white_patch,239,Bỏ 46 mẫu unclear

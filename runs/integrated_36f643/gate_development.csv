@@ -1,0 +1,764 @@
+﻿image_id,source,scope,species,breed,role
+Abyssinian_100,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_107,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_108,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_110,Oxford-IIIT Pet,known,cat,Abyssinian,gate_fit
+Abyssinian_112,Oxford-IIIT Pet,known,cat,Abyssinian,gate_calibration
+Abyssinian_113,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_121,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_141,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_148,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_149,Oxford-IIIT Pet,known,cat,Abyssinian,gate_calibration
+Abyssinian_150,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_164,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_167,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_175,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_185,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_195,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_196,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_202,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_207,Oxford-IIIT Pet,known,cat,Abyssinian,gate_fit
+Abyssinian_217,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_223,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_230,Oxford-IIIT Pet,known,cat,Abyssinian,gate_fit
+Abyssinian_29,Oxford-IIIT Pet,known,cat,Abyssinian,gate_fit
+Abyssinian_30,Oxford-IIIT Pet,known,cat,Abyssinian,gate_calibration
+Abyssinian_4,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_40,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_46,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_52,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_63,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_72,Oxford-IIIT Pet,known,cat,Abyssinian,gate_calibration
+Abyssinian_76,Oxford-IIIT Pet,known,cat,Abyssinian,gate_calibration
+Abyssinian_81,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_86,Oxford-IIIT Pet,known,cat,Abyssinian,gate_fit
+Abyssinian_93,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Abyssinian_96,Oxford-IIIT Pet,known,cat,Abyssinian,val_model
+Bengal_1,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_108,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_11,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_112,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_115,Oxford-IIIT Pet,known,cat,Bengal,gate_fit
+Bengal_116,Oxford-IIIT Pet,known,cat,Bengal,gate_fit
+Bengal_120,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_130,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_136,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_14,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_146,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_151,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_16,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_167,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_17,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_176,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_185,Oxford-IIIT Pet,known,cat,Bengal,gate_fit
+Bengal_195,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_201,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_31,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_38,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_46,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_5,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_56,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_58,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_59,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_6,Oxford-IIIT Pet,known,cat,Bengal,gate_fit
+Bengal_63,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_64,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_67,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_8,Oxford-IIIT Pet,known,cat,Bengal,gate_calibration
+Bengal_81,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_82,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_91,Oxford-IIIT Pet,known,cat,Bengal,val_model
+Bengal_95,Oxford-IIIT Pet,known,cat,Bengal,gate_fit
+Birman_101,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_117,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_127,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_128,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_13,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_133,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_143,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_156,Oxford-IIIT Pet,known,cat,Birman,gate_fit
+Birman_168,Oxford-IIIT Pet,known,cat,Birman,gate_fit
+Birman_169,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_173,Oxford-IIIT Pet,known,cat,Birman,gate_fit
+Birman_183,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_186,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_19,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_190,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_193,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_194,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_26,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_29,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_3,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_30,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_35,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_38,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_43,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_45,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_49,Oxford-IIIT Pet,known,cat,Birman,gate_calibration
+Birman_60,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_62,Oxford-IIIT Pet,known,cat,Birman,gate_fit
+Birman_69,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_7,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_71,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_74,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_77,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_79,Oxford-IIIT Pet,known,cat,Birman,val_model
+Birman_90,Oxford-IIIT Pet,known,cat,Birman,gate_fit
+Birman_93,Oxford-IIIT Pet,known,cat,Birman,val_model
+Bombay_114,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_121,Oxford-IIIT Pet,known,cat,Bombay,gate_fit
+Bombay_123,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_129,Oxford-IIIT Pet,known,cat,Bombay,gate_fit
+Bombay_13,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_130,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_139,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_143,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_15,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_152,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_156,Oxford-IIIT Pet,known,cat,Bombay,gate_fit
+Bombay_158,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_161,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_162,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_180,Oxford-IIIT Pet,known,cat,Bombay,gate_calibration
+Bombay_186,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_200,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_221,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_26,Oxford-IIIT Pet,known,cat,Bombay,gate_calibration
+Bombay_27,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_34,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_43,Oxford-IIIT Pet,known,cat,Bombay,gate_calibration
+Bombay_59,Oxford-IIIT Pet,known,cat,Bombay,gate_fit
+Bombay_6,Oxford-IIIT Pet,known,cat,Bombay,gate_fit
+Bombay_61,Oxford-IIIT Pet,known,cat,Bombay,gate_calibration
+Bombay_64,Oxford-IIIT Pet,known,cat,Bombay,gate_calibration
+Bombay_7,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_74,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_75,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_86,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_90,Oxford-IIIT Pet,known,cat,Bombay,val_model
+Bombay_96,Oxford-IIIT Pet,known,cat,Bombay,val_model
+British_Shorthair_100,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_101,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_108,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_110,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_120,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_122,Oxford-IIIT Pet,known,cat,British Shorthair,gate_fit
+British_Shorthair_126,Oxford-IIIT Pet,known,cat,British Shorthair,gate_fit
+British_Shorthair_133,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_145,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_151,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_153,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_162,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_172,Oxford-IIIT Pet,known,cat,British Shorthair,gate_fit
+British_Shorthair_174,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_182,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_187,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_205,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_209,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_258,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_265,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_269,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_274,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_28,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_32,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_40,Oxford-IIIT Pet,known,cat,British Shorthair,gate_fit
+British_Shorthair_43,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_46,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_49,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_57,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_59,Oxford-IIIT Pet,known,cat,British Shorthair,gate_fit
+British_Shorthair_61,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_70,Oxford-IIIT Pet,known,cat,British Shorthair,gate_calibration
+British_Shorthair_86,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+British_Shorthair_98,Oxford-IIIT Pet,known,cat,British Shorthair,val_model
+Egyptian_Mau_104,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_106,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_111,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_calibration
+Egyptian_Mau_116,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_118,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_122,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_123,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_140,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_143,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_calibration
+Egyptian_Mau_146,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_fit
+Egyptian_Mau_149,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_151,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_fit
+Egyptian_Mau_154,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_fit
+Egyptian_Mau_155,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_163,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_18,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_180,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_188,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_189,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_210,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_212,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_224,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_3,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_fit
+Egyptian_Mau_36,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_39,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_42,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_5,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_calibration
+Egyptian_Mau_57,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_59,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_fit
+Egyptian_Mau_61,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_calibration
+Egyptian_Mau_67,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_69,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Egyptian_Mau_81,Oxford-IIIT Pet,known,cat,Egyptian Mau,gate_calibration
+Egyptian_Mau_97,Oxford-IIIT Pet,known,cat,Egyptian Mau,val_model
+Maine_Coon_101,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_117,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_121,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_134,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_138,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_152,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_154,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_157,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_160,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_167,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_170,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_175,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_19,Oxford-IIIT Pet,known,cat,Maine Coon,gate_fit
+Maine_Coon_192,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_195,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_203,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_207,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_21,Oxford-IIIT Pet,known,cat,Maine Coon,gate_fit
+Maine_Coon_211,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_238,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_245,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_269,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_28,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_38,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_43,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_44,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_5,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_64,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Maine_Coon_75,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_8,Oxford-IIIT Pet,known,cat,Maine Coon,gate_fit
+Maine_Coon_80,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_84,Oxford-IIIT Pet,known,cat,Maine Coon,gate_fit
+Maine_Coon_9,Oxford-IIIT Pet,known,cat,Maine Coon,gate_fit
+Maine_Coon_92,Oxford-IIIT Pet,known,cat,Maine Coon,gate_calibration
+Maine_Coon_97,Oxford-IIIT Pet,known,cat,Maine Coon,val_model
+Persian_1,Oxford-IIIT Pet,known,cat,Persian,gate_fit
+Persian_10,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_101,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_117,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_12,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_122,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Persian_128,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_131,Oxford-IIIT Pet,known,cat,Persian,gate_fit
+Persian_133,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_140,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_145,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_164,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Persian_165,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Persian_18,Oxford-IIIT Pet,known,cat,Persian,gate_fit
+Persian_180,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_181,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_185,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_190,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Persian_193,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_195,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Persian_196,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_197,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_206,Oxford-IIIT Pet,known,cat,Persian,gate_fit
+Persian_221,Oxford-IIIT Pet,known,cat,Persian,gate_fit
+Persian_228,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_256,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_262,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_273,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_36,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_43,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_58,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_60,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_75,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_76,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_81,Oxford-IIIT Pet,known,cat,Persian,val_model
+Persian_85,Oxford-IIIT Pet,known,cat,Persian,gate_calibration
+Ragdoll_117,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_128,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_134,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_158,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_160,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_168,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_175,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_177,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_182,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_186,Oxford-IIIT Pet,known,cat,Ragdoll,gate_fit
+Ragdoll_189,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_205,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_245,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_261,Oxford-IIIT Pet,known,cat,Ragdoll,gate_fit
+Ragdoll_264,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_30,Oxford-IIIT Pet,known,cat,Ragdoll,gate_fit
+Ragdoll_36,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_37,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_4,Oxford-IIIT Pet,known,cat,Ragdoll,gate_fit
+Ragdoll_40,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_43,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_48,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_49,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_51,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_52,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_63,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_64,Oxford-IIIT Pet,known,cat,Ragdoll,gate_fit
+Ragdoll_78,Oxford-IIIT Pet,known,cat,Ragdoll,gate_calibration
+Ragdoll_79,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_8,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_89,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_90,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_93,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Ragdoll_94,Oxford-IIIT Pet,known,cat,Ragdoll,val_model
+Russian_Blue_111,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_117,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_119,Oxford-IIIT Pet,known,cat,Russian Blue,gate_fit
+Russian_Blue_129,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_137,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_140,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_147,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_151,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_159,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_166,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_168,Oxford-IIIT Pet,known,cat,Russian Blue,gate_fit
+Russian_Blue_175,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_176,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_181,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_192,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_196,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_198,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_20,Oxford-IIIT Pet,known,cat,Russian Blue,gate_fit
+Russian_Blue_205,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_236,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_237,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_244,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_253,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_32,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_35,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_38,Oxford-IIIT Pet,known,cat,Russian Blue,gate_fit
+Russian_Blue_51,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_57,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_59,Oxford-IIIT Pet,known,cat,Russian Blue,gate_fit
+Russian_Blue_66,Oxford-IIIT Pet,known,cat,Russian Blue,gate_calibration
+Russian_Blue_77,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_78,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_87,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Russian_Blue_94,Oxford-IIIT Pet,known,cat,Russian Blue,val_model
+Siamese_112,Oxford-IIIT Pet,known,cat,Siamese,gate_fit
+Siamese_114,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_116,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Siamese_129,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_131,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_133,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_136,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_143,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_145,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_156,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_173,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_176,Oxford-IIIT Pet,known,cat,Siamese,gate_fit
+Siamese_178,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_18,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_188,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_19,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Siamese_198,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_201,Oxford-IIIT Pet,known,cat,Siamese,gate_fit
+Siamese_209,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_23,Oxford-IIIT Pet,known,cat,Siamese,gate_fit
+Siamese_24,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_26,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_29,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_46,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_48,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_56,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Siamese_65,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_66,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_78,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Siamese_82,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_84,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Siamese_9,Oxford-IIIT Pet,known,cat,Siamese,val_model
+Siamese_90,Oxford-IIIT Pet,known,cat,Siamese,gate_fit
+Siamese_95,Oxford-IIIT Pet,known,cat,Siamese,gate_calibration
+Sphynx_104,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_110,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_112,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_114,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_115,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_125,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_138,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_148,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_151,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_155,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_159,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_176,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_178,Oxford-IIIT Pet,known,cat,Sphynx,gate_fit
+Sphynx_18,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_181,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_182,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_185,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_191,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_199,Oxford-IIIT Pet,known,cat,Sphynx,gate_fit
+Sphynx_200,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_205,Oxford-IIIT Pet,known,cat,Sphynx,gate_fit
+Sphynx_212,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_238,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_244,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_247,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_249,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_25,Oxford-IIIT Pet,known,cat,Sphynx,gate_fit
+Sphynx_31,Oxford-IIIT Pet,known,cat,Sphynx,gate_fit
+Sphynx_33,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_47,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_56,Oxford-IIIT Pet,known,cat,Sphynx,gate_calibration
+Sphynx_66,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_74,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_9,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+Sphynx_96,Oxford-IIIT Pet,known,cat,Sphynx,val_model
+commons_122120774,Wikimedia Commons,unknown_breed,cat,Oriental Shorthair cats,gate_calibration
+commons_138154904,Wikimedia Commons,unknown_breed,cat,American Curl cats,gate_calibration
+commons_139041888,Wikimedia Commons,unknown_breed,cat,Savannah cats,gate_fit
+commons_139288005,Wikimedia Commons,unknown_breed,cat,Munchkin cats,gate_fit
+commons_139288246,Wikimedia Commons,unknown_breed,cat,Munchkin cats,gate_fit
+commons_139975064,Wikimedia Commons,unknown_breed,cat,Exotic Shorthair cats,gate_calibration
+commons_147913305,Wikimedia Commons,unknown_breed,cat,American Shorthair cats,gate_fit
+commons_1519361,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_1519365,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_1552013,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_156649113,Wikimedia Commons,unknown_breed,cat,Devon Rex,gate_fit
+commons_161425911,Wikimedia Commons,unknown_breed,cat,Cornish Rex,gate_fit
+commons_168723428,Wikimedia Commons,unknown_breed,cat,Munchkin cats,gate_fit
+commons_17356674,Wikimedia Commons,unknown_breed,cat,Devon Rex,gate_fit
+commons_173852785,Wikimedia Commons,unknown_breed,cat,Manx cats,gate_fit
+commons_19592768,Wikimedia Commons,unknown_breed,cat,Oriental Shorthair cats,gate_calibration
+commons_198935207,Wikimedia Commons,unknown_breed,cat,American Shorthair cats,gate_fit
+commons_199736434,Wikimedia Commons,unknown_breed,cat,American Shorthair cats,gate_fit
+commons_21274933,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_2311643,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_25469174,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_26652252,Wikimedia Commons,unknown_breed,cat,Munchkin cats,gate_fit
+commons_26933155,Wikimedia Commons,unknown_breed,cat,Oriental Shorthair cats,gate_calibration
+commons_2776811,Wikimedia Commons,unknown_breed,cat,Devon Rex,gate_fit
+commons_29183936,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_30609653,Wikimedia Commons,unknown_breed,cat,Manx cats,gate_fit
+commons_34918239,Wikimedia Commons,unknown_breed,cat,American Curl cats,gate_calibration
+commons_34918240,Wikimedia Commons,unknown_breed,cat,American Curl cats,gate_calibration
+commons_43145,Wikimedia Commons,unknown_breed,cat,Cornish Rex,gate_fit
+commons_43911170,Wikimedia Commons,unknown_breed,cat,Exotic Shorthair cats,gate_calibration
+commons_4421664,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_45267465,Wikimedia Commons,unknown_breed,cat,Munchkin cats,gate_fit
+commons_45410283,Wikimedia Commons,unknown_breed,cat,American Shorthair cats,gate_fit
+commons_45747181,Wikimedia Commons,unknown_breed,cat,American Shorthair cats,gate_fit
+commons_49278048,Wikimedia Commons,unknown_breed,cat,Savannah cats,gate_fit
+commons_56546950,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_56592514,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_60565965,Wikimedia Commons,unknown_breed,cat,Cornish Rex,gate_fit
+commons_6080017,Wikimedia Commons,unknown_breed,cat,Devon Rex,gate_fit
+commons_8480150,Wikimedia Commons,unknown_breed,cat,Chartreux cats,gate_calibration
+commons_86317423,Wikimedia Commons,unknown_breed,cat,Exotic Shorthair cats,gate_calibration
+commons_98771949,Wikimedia Commons,unknown_breed,cat,Manx cats,gate_fit
+commons_126124569,Wikimedia Commons,unknown_breed,cat,Himalayan cats,cat_fit
+commons_130766723,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_132120663,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_133680320,Wikimedia Commons,known,cat,Russian Blue,cat_fit
+commons_138634446,Wikimedia Commons,unknown_breed,cat,Himalayan cats,cat_fit
+commons_139904013,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_140540156,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_147989909,Wikimedia Commons,known,cat,Ragdoll,cat_fit
+commons_155243222,Wikimedia Commons,known,cat,Maine Coon,cat_fit
+commons_157059809,Wikimedia Commons,known,cat,Ragdoll,cat_fit
+commons_159377909,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_1648867,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_165235357,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_16690136,Wikimedia Commons,known,cat,Russian Blue,cat_fit
+commons_168818443,Wikimedia Commons,known,cat,Ragdoll,cat_fit
+commons_171019689,Wikimedia Commons,known,cat,Birman,cat_fit
+commons_175665941,Wikimedia Commons,known,cat,Maine Coon,cat_fit
+commons_176377551,Wikimedia Commons,known,cat,Ragdoll,cat_fit
+commons_177695913,Wikimedia Commons,known,cat,Bombay,cat_fit
+commons_178825153,Wikimedia Commons,unknown_breed,cat,Himalayan cats,cat_fit
+commons_180289702,Wikimedia Commons,known,cat,Maine Coon,cat_fit
+commons_182035078,Wikimedia Commons,known,cat,Ragdoll,cat_fit
+commons_186906421,Wikimedia Commons,known,cat,Siamese,cat_fit
+commons_187678100,Wikimedia Commons,known,cat,Siamese,cat_fit
+commons_189109234,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_191320489,Wikimedia Commons,known,cat,Maine Coon,cat_fit
+commons_194087382,Wikimedia Commons,unknown_breed,cat,Savannah cats,cat_fit
+commons_19642463,Wikimedia Commons,unknown_breed,cat,Himalayan cats,cat_fit
+commons_198944543,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_198947231,Wikimedia Commons,known,cat,Abyssinian,cat_fit
+commons_199871337,Wikimedia Commons,known,cat,Bombay,cat_fit
+commons_200109802,Wikimedia Commons,known,cat,Maine Coon,cat_fit
+commons_204466471,Wikimedia Commons,known,cat,Bombay,cat_fit
+commons_21151112,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_2309782,Wikimedia Commons,unknown_breed,cat,Cornish Rex,cat_fit
+commons_2432660,Wikimedia Commons,known,cat,Russian Blue,cat_fit
+commons_35007755,Wikimedia Commons,unknown_breed,cat,Himalayan cats,cat_fit
+commons_3613192,Wikimedia Commons,known,cat,Russian Blue,cat_fit
+commons_38903998,Wikimedia Commons,known,cat,Bombay,cat_fit
+commons_46578234,Wikimedia Commons,known,cat,Russian Blue,cat_fit
+commons_47931577,Wikimedia Commons,known,cat,British Shorthair,cat_fit
+commons_48384244,Wikimedia Commons,known,cat,Siamese,cat_fit
+commons_59163240,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_70081677,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_76939511,Wikimedia Commons,known,cat,Egyptian Mau,cat_fit
+commons_77071938,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_9315120,Wikimedia Commons,unknown_breed,cat,Munchkin cats,cat_fit
+commons_99638778,Wikimedia Commons,known,cat,Persian,cat_fit
+commons_102630626,Wikimedia Commons,unknown_breed,cat,Japanese Bobtails,cat_fit
+commons_109292546,Wikimedia Commons,unknown_breed,cat,LaPerms,cat_fit
+commons_11650272,Wikimedia Commons,unknown_breed,cat,Burmillas,cat_fit
+commons_129609186,Wikimedia Commons,unknown_breed,cat,Nebelungs,cat_fit
+commons_129641936,Wikimedia Commons,unknown_breed,cat,LaPerms,cat_fit
+commons_132125088,Wikimedia Commons,unknown_breed,cat,Snowshoe (cat),cat_fit
+commons_133355997,Wikimedia Commons,unknown_breed,cat,Snowshoe (cat),cat_fit
+commons_14659666,Wikimedia Commons,unknown_breed,cat,Singapura,cat_fit
+commons_184454103,Wikimedia Commons,unknown_breed,cat,Japanese Bobtails,cat_fit
+commons_18778353,Wikimedia Commons,unknown_breed,cat,Toyger,cat_fit
+commons_188325278,Wikimedia Commons,unknown_breed,cat,Siberian (cat),cat_fit
+commons_192571147,Wikimedia Commons,unknown_breed,cat,Siberian (cat),cat_fit
+commons_200138872,Wikimedia Commons,known,cat,Sphynx,cat_fit
+commons_204557878,Wikimedia Commons,unknown_breed,cat,Toyger,cat_fit
+commons_204558221,Wikimedia Commons,unknown_breed,cat,Toyger,cat_fit
+commons_204939630,Wikimedia Commons,unknown_breed,cat,Toyger,cat_fit
+commons_21283115,Wikimedia Commons,known,cat,Sphynx,cat_fit
+commons_2183653,Wikimedia Commons,unknown_breed,cat,LaPerms,cat_fit
+commons_27116636,Wikimedia Commons,unknown_breed,cat,Singapura,cat_fit
+commons_31189136,Wikimedia Commons,unknown_breed,cat,Japanese Bobtails,cat_fit
+commons_32874999,Wikimedia Commons,unknown_breed,cat,Burmillas,cat_fit
+commons_37829390,Wikimedia Commons,unknown_breed,cat,Snowshoe (cat),cat_fit
+commons_4103761,Wikimedia Commons,unknown_breed,cat,Japanese Bobtails,cat_fit
+commons_45567092,Wikimedia Commons,known,cat,Sphynx,cat_fit
+commons_4586673,Wikimedia Commons,unknown_breed,cat,Snowshoe (cat),cat_fit
+commons_46977067,Wikimedia Commons,known,cat,Sphynx,cat_fit
+commons_50468010,Wikimedia Commons,unknown_breed,cat,LaPerms,cat_fit
+commons_52511230,Wikimedia Commons,unknown_breed,cat,Nebelungs,cat_fit
+commons_619124,Wikimedia Commons,unknown_breed,cat,Korats,cat_fit
+commons_64007308,Wikimedia Commons,unknown_breed,cat,Singapura,cat_fit
+commons_67567945,Wikimedia Commons,unknown_breed,cat,Korats,cat_fit
+commons_75924381,Wikimedia Commons,unknown_breed,cat,Tonkinese,cat_fit
+commons_788481,Wikimedia Commons,unknown_breed,cat,Peterbalds,cat_fit
+commons_8723284,Wikimedia Commons,unknown_breed,cat,Japanese Bobtails,cat_fit
+commons_95843752,Wikimedia Commons,unknown_breed,cat,Snowshoe (cat),cat_fit
+american_bulldog_110,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_bulldog_194,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_bulldog_25,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_bulldog_29,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_bulldog_32,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_bulldog_62,Oxford-IIIT Pet,known,dog,American Bulldog,gate_calibration
+american_pit_bull_terrier_118,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+american_pit_bull_terrier_120,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+american_pit_bull_terrier_121,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+american_pit_bull_terrier_131,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+american_pit_bull_terrier_31,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+american_pit_bull_terrier_39,Oxford-IIIT Pet,known,dog,American Pit Bull Terrier,gate_calibration
+basset_hound_157,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+basset_hound_23,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+basset_hound_33,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+basset_hound_70,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+basset_hound_71,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+basset_hound_94,Oxford-IIIT Pet,known,dog,Basset Hound,gate_calibration
+beagle_142,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+beagle_145,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+beagle_197,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+beagle_30,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+beagle_81,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+beagle_82,Oxford-IIIT Pet,known,dog,Beagle,gate_calibration
+boxer_133,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+boxer_157,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+boxer_17,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+boxer_186,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+boxer_19,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+boxer_52,Oxford-IIIT Pet,known,dog,Boxer,gate_calibration
+chihuahua_117,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+chihuahua_174,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+chihuahua_182,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+chihuahua_34,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+chihuahua_42,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+chihuahua_63,Oxford-IIIT Pet,known,dog,Chihuahua,gate_calibration
+commons_101924324,Wikimedia Commons,non_pet,,,gate_calibration
+commons_106290070,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_106290078,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_115383520,Wikimedia Commons,non_pet,,,gate_calibration
+commons_115504908,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_115504941,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_115504942,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_115504949,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_115504981,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_115505019,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_120836775,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_121326032,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_1249820,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_130810435,Wikimedia Commons,non_pet,,,gate_calibration
+commons_132173344,Wikimedia Commons,non_pet,,,gate_calibration
+commons_132311680,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_13376698,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_134466365,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_13677081,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_139000745,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_14355600,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_147273081,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_15724567,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_157329121,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_1604038,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_160942000,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_164198544,Wikimedia Commons,non_pet,,,gate_calibration
+commons_16783393,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_173734273,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_181973534,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_205660963,Wikimedia Commons,non_pet,,,gate_calibration
+commons_24862489,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_28558730,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_28558731,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_29090701,Wikimedia Commons,non_pet,,,gate_calibration
+commons_29848220,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_31382525,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_31382921,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_31384570,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_31385448,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_31634413,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_31813315,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_31815146,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_31815281,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_32127990,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_32128065,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_32131057,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_32942222,Wikimedia Commons,mixed,dog,,gate_calibration
+commons_35374385,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_37696215,Wikimedia Commons,mixed,dog,,gate_calibration
+commons_38868322,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_39128852,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_39129146,Wikimedia Commons,unknown_breed,dog,Basenji,gate_calibration
+commons_39129150,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_39129157,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_40015942,Wikimedia Commons,unknown_breed,dog,Akita Inu,gate_calibration
+commons_44157178,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_44160659,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_4449588,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_4463169,Wikimedia Commons,unknown_breed,dog,French Bulldog,gate_calibration
+commons_45082215,Wikimedia Commons,non_pet,,,gate_calibration
+commons_49753817,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_51362288,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_53676668,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_56959168,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_57019654,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_57020163,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_63465417,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_67420338,Wikimedia Commons,non_pet,,,gate_calibration
+commons_69573635,Wikimedia Commons,unknown_breed,dog,English Springer Spaniel,gate_calibration
+commons_73556095,Wikimedia Commons,unknown_breed,dog,Pembroke Welsh Corgi,gate_calibration
+commons_73889952,Wikimedia Commons,unknown_breed,dog,Dobermann,gate_calibration
+commons_76831276,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_76831277,Wikimedia Commons,unknown_breed,dog,Rottweiler,gate_calibration
+commons_80943291,Wikimedia Commons,unknown_breed,dog,Shetland Sheepdog,gate_calibration
+commons_81956869,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_84081166,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+commons_87411943,Wikimedia Commons,mixed,dog,,gate_calibration
+commons_87411960,Wikimedia Commons,mixed,dog,,gate_calibration
+commons_97915256,Wikimedia Commons,unknown_breed,dog,Australian Shepherd,gate_calibration
+english_cocker_spaniel_106,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_cocker_spaniel_114,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_cocker_spaniel_13,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_cocker_spaniel_149,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_cocker_spaniel_187,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_cocker_spaniel_65,Oxford-IIIT Pet,known,dog,English Cocker Spaniel,gate_calibration
+english_setter_133,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+english_setter_198,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+english_setter_28,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+english_setter_5,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+english_setter_58,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+english_setter_95,Oxford-IIIT Pet,known,dog,English Setter,gate_calibration
+german_shorthaired_100,Oxford-IIIT Pet,known,dog,German Shorthaired,gate_calibration
+german_shorthaired_110,Oxford-IIIT Pet,known,dog,German Shorthaired,gate_calibration
+german_shorthaired_152,Oxford-IIIT Pet,known,dog,German Shorthaired,gate_calibration
+german_shorthaired_49,Oxford-IIIT Pet,known,dog,German Shorthaired,gate_calibration
+german_shorthaired_77,Oxford-IIIT Pet,known,dog,German Shorthaired,gate_calibration
+great_pyrenees_111,Oxford-IIIT Pet,known,dog,Great Pyrenees,gate_calibration
+great_pyrenees_14,Oxford-IIIT Pet,known,dog,Great Pyrenees,gate_calibration
+great_pyrenees_179,Oxford-IIIT Pet,known,dog,Great Pyrenees,gate_calibration
+great_pyrenees_42,Oxford-IIIT Pet,known,dog,Great Pyrenees,gate_calibration
+great_pyrenees_79,Oxford-IIIT Pet,known,dog,Great Pyrenees,gate_calibration
+havanese_112,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+havanese_138,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+havanese_142,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+havanese_17,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+havanese_185,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+havanese_40,Oxford-IIIT Pet,known,dog,Havanese,gate_calibration
+japanese_chin_15,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+japanese_chin_178,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+japanese_chin_184,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+japanese_chin_27,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+japanese_chin_35,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+japanese_chin_61,Oxford-IIIT Pet,known,dog,Japanese Chin,gate_calibration
+keeshond_102,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+keeshond_184,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+keeshond_192,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+keeshond_35,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+keeshond_69,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+keeshond_99,Oxford-IIIT Pet,known,dog,Keeshond,gate_calibration
+leonberger_109,Oxford-IIIT Pet,known,dog,Leonberger,gate_calibration
+leonberger_115,Oxford-IIIT Pet,known,dog,Leonberger,gate_calibration
+leonberger_149,Oxford-IIIT Pet,known,dog,Leonberger,gate_calibration
+leonberger_185,Oxford-IIIT Pet,known,dog,Leonberger,gate_calibration
+leonberger_29,Oxford-IIIT Pet,known,dog,Leonberger,gate_calibration
+miniature_pinscher_141,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+miniature_pinscher_166,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+miniature_pinscher_6,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+miniature_pinscher_66,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+miniature_pinscher_68,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+miniature_pinscher_73,Oxford-IIIT Pet,known,dog,Miniature Pinscher,gate_calibration
+newfoundland_125,Oxford-IIIT Pet,known,dog,Newfoundland,gate_calibration
+newfoundland_167,Oxford-IIIT Pet,known,dog,Newfoundland,gate_calibration
+newfoundland_182,Oxford-IIIT Pet,known,dog,Newfoundland,gate_calibration
+newfoundland_51,Oxford-IIIT Pet,known,dog,Newfoundland,gate_calibration
+newfoundland_86,Oxford-IIIT Pet,known,dog,Newfoundland,gate_calibration
+pomeranian_116,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pomeranian_127,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pomeranian_161,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pomeranian_19,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pomeranian_44,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pomeranian_58,Oxford-IIIT Pet,known,dog,Pomeranian,gate_calibration
+pug_174,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+pug_184,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+pug_186,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+pug_25,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+pug_70,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+pug_92,Oxford-IIIT Pet,known,dog,Pug,gate_calibration
+saint_bernard_126,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+saint_bernard_3,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+saint_bernard_65,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+saint_bernard_75,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+saint_bernard_76,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+saint_bernard_95,Oxford-IIIT Pet,known,dog,Saint Bernard,gate_calibration
+samoyed_118,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+samoyed_161,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+samoyed_175,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+samoyed_45,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+samoyed_47,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+samoyed_63,Oxford-IIIT Pet,known,dog,Samoyed,gate_calibration
+scottish_terrier_114,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+scottish_terrier_127,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+scottish_terrier_13,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+scottish_terrier_167,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+scottish_terrier_198,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+scottish_terrier_56,Oxford-IIIT Pet,known,dog,Scottish Terrier,gate_calibration
+shiba_inu_129,Oxford-IIIT Pet,known,dog,Shiba Inu,gate_calibration
+shiba_inu_135,Oxford-IIIT Pet,known,dog,Shiba Inu,gate_calibration
+shiba_inu_147,Oxford-IIIT Pet,known,dog,Shiba Inu,gate_calibration
+shiba_inu_179,Oxford-IIIT Pet,known,dog,Shiba Inu,gate_calibration
+shiba_inu_20,Oxford-IIIT Pet,known,dog,Shiba Inu,gate_calibration
+staffordshire_bull_terrier_100,Oxford-IIIT Pet,known,dog,Staffordshire Bull Terrier,gate_calibration
+staffordshire_bull_terrier_197,Oxford-IIIT Pet,known,dog,Staffordshire Bull Terrier,gate_calibration
+staffordshire_bull_terrier_21,Oxford-IIIT Pet,known,dog,Staffordshire Bull Terrier,gate_calibration
+staffordshire_bull_terrier_24,Oxford-IIIT Pet,known,dog,Staffordshire Bull Terrier,gate_calibration
+staffordshire_bull_terrier_41,Oxford-IIIT Pet,known,dog,Staffordshire Bull Terrier,gate_calibration
+wheaten_terrier_131,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+wheaten_terrier_153,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+wheaten_terrier_166,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+wheaten_terrier_42,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+wheaten_terrier_75,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+wheaten_terrier_79,Oxford-IIIT Pet,known,dog,Wheaten Terrier,gate_calibration
+yorkshire_terrier_118,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration
+yorkshire_terrier_123,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration
+yorkshire_terrier_143,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration
+yorkshire_terrier_160,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration
+yorkshire_terrier_19,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration
+yorkshire_terrier_65,Oxford-IIIT Pet,known,dog,Yorkshire Terrier,gate_calibration

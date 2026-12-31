@@ -1,0 +1,90 @@
+image_id,scope,breed,score,accepted
+Abyssinian_112,known,Abyssinian,0.6577007105752325,True
+Abyssinian_149,known,Abyssinian,2.8225822002290286,True
+Abyssinian_30,known,Abyssinian,1.45838865041955,True
+Abyssinian_72,known,Abyssinian,2.4242110822413445,True
+Abyssinian_76,known,Abyssinian,0.18636523687393736,True
+Bengal_120,known,Bengal,1.5677858359261971,True
+Bengal_151,known,Bengal,0.362540807409541,True
+Bengal_16,known,Bengal,0.5726217503420596,True
+Bengal_58,known,Bengal,-1.6257565042456883,False
+Bengal_64,known,Bengal,3.349418152086603,True
+Bengal_8,known,Bengal,1.8350369187716429,True
+Birman_133,known,Birman,-0.7294426297369523,False
+Birman_143,known,Birman,1.557975148265896,True
+Birman_3,known,Birman,1.7210394601673686,True
+Birman_35,known,Birman,0.13698919900819995,True
+Birman_38,known,Birman,0.7954416662641883,True
+Birman_49,known,Birman,0.5734444114391499,True
+Bombay_180,known,Bombay,3.6391767518537343,True
+Bombay_26,known,Bombay,2.063781032515828,True
+Bombay_43,known,Bombay,1.8746211732060398,True
+Bombay_61,known,Bombay,1.7962952541149013,True
+Bombay_64,known,Bombay,3.5224659559832543,True
+British_Shorthair_108,known,British Shorthair,1.0390054787636842,True
+British_Shorthair_28,known,British Shorthair,1.8286381542579706,True
+British_Shorthair_43,known,British Shorthair,1.2910642823442156,True
+British_Shorthair_46,known,British Shorthair,2.663599860676271,True
+British_Shorthair_61,known,British Shorthair,1.211609527485336,True
+British_Shorthair_70,known,British Shorthair,-0.21732128983811227,False
+Egyptian_Mau_111,known,Egyptian Mau,-0.10431239877686138,False
+Egyptian_Mau_143,known,Egyptian Mau,2.323129907807967,True
+Egyptian_Mau_5,known,Egyptian Mau,1.313250979693532,True
+Egyptian_Mau_61,known,Egyptian Mau,2.3872377799098556,True
+Egyptian_Mau_81,known,Egyptian Mau,1.044549516510957,True
+Maine_Coon_121,known,Maine Coon,1.4225265720055253,True
+Maine_Coon_207,known,Maine Coon,2.106938859814777,True
+Maine_Coon_43,known,Maine Coon,1.746855175587009,True
+Maine_Coon_75,known,Maine Coon,2.0076475627535566,True
+Maine_Coon_80,known,Maine Coon,1.0900111390833338,True
+Maine_Coon_92,known,Maine Coon,-0.7442842586316853,False
+Persian_122,known,Persian,1.1573981579582588,True
+Persian_164,known,Persian,2.5290822368767176,True
+Persian_165,known,Persian,2.517775251479823,True
+Persian_190,known,Persian,1.8593428812408206,True
+Persian_195,known,Persian,2.292364114417512,True
+Persian_85,known,Persian,-0.7131588292958742,False
+Ragdoll_158,known,Ragdoll,-0.04669668807872618,False
+Ragdoll_177,known,Ragdoll,0.39735421669017235,True
+Ragdoll_37,known,Ragdoll,2.2036329266281682,True
+Ragdoll_40,known,Ragdoll,2.5146827037903767,True
+Ragdoll_63,known,Ragdoll,2.2318024046050273,True
+Ragdoll_78,known,Ragdoll,2.4528701329510687,True
+Russian_Blue_129,known,Russian Blue,0.9782582101592874,True
+Russian_Blue_196,known,Russian Blue,0.6748102080123167,True
+Russian_Blue_237,known,Russian Blue,0.5301248942988831,True
+Russian_Blue_244,known,Russian Blue,0.41561462764527213,True
+Russian_Blue_51,known,Russian Blue,0.5862406351329363,True
+Russian_Blue_66,known,Russian Blue,0.0375148508676898,False
+Siamese_116,known,Siamese,1.3515014659593296,True
+Siamese_19,known,Siamese,1.2168531064428736,True
+Siamese_56,known,Siamese,0.060242637083799844,True
+Siamese_78,known,Siamese,0.5861798607133897,True
+Siamese_84,known,Siamese,2.0502593563491844,True
+Siamese_95,known,Siamese,1.8592483077147546,True
+Sphynx_114,known,Sphynx,0.4748201083774047,True
+Sphynx_125,known,Sphynx,3.399831097700217,True
+Sphynx_181,known,Sphynx,0.9949716941114106,True
+Sphynx_212,known,Sphynx,1.0860410215695881,True
+Sphynx_238,known,Sphynx,-1.1922946310237212,False
+Sphynx_56,known,Sphynx,1.235756203372735,True
+commons_122120774,unknown_breed,Oriental Shorthair cats,-0.8563056853801025,False
+commons_138154904,unknown_breed,American Curl cats,-7.050019035644693,False
+commons_139975064,unknown_breed,Exotic Shorthair cats,-1.3389227489130389,False
+commons_1519361,unknown_breed,Chartreux cats,1.23567663999312,True
+commons_1519365,unknown_breed,Chartreux cats,-0.8053404220526106,False
+commons_1552013,unknown_breed,Chartreux cats,-0.5881700903661848,False
+commons_19592768,unknown_breed,Oriental Shorthair cats,-3.1173821044856886,False
+commons_21274933,unknown_breed,Chartreux cats,-1.7348493509169778,False
+commons_2311643,unknown_breed,Chartreux cats,-0.35455254776971223,False
+commons_25469174,unknown_breed,Chartreux cats,-0.1535494333857712,False
+commons_26933155,unknown_breed,Oriental Shorthair cats,-3.2142731045457333,False
+commons_29183936,unknown_breed,Chartreux cats,1.4060450180997413,True
+commons_34918239,unknown_breed,American Curl cats,-5.183079751833167,False
+commons_34918240,unknown_breed,American Curl cats,-1.6009778408368058,False
+commons_43911170,unknown_breed,Exotic Shorthair cats,-2.0644794437606175,False
+commons_4421664,unknown_breed,Chartreux cats,-0.48958159511571697,False
+commons_56546950,unknown_breed,Chartreux cats,-1.2275172279162616,False
+commons_56592514,unknown_breed,Chartreux cats,-0.1430704546963284,False
+commons_8480150,unknown_breed,Chartreux cats,1.3475093452807587,True
+commons_86317423,unknown_breed,Exotic Shorthair cats,-1.4123859567278796,False

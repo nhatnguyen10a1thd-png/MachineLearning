@@ -1,0 +1,8 @@
+{
+  "dogs_changed": 0,
+  "known_accepted": 2,
+  "known_total": 9,
+  "novel_rejected": 11,
+  "novel_total": 14,
+  "meets_goals": false
+}

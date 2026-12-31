@@ -1,0 +1,24 @@
+image_id,source,scope,species,breed,prediction,clip_accepted,accepted,cat_route,score,threshold
+commons_127652929,Wikimedia Commons,unknown_breed,cat,Chausies,Abyssinian,False,False,True,-2.4841371707555897,0.8158261211570543
+commons_18374662,Wikimedia Commons,unknown_breed,cat,Chausies,Abyssinian,True,True,True,0.8986126575457841,0.8158261211570543
+commons_18374759,Wikimedia Commons,unknown_breed,cat,Chausies,Abyssinian,True,False,True,-2.6717764859113338,0.8158261211570543
+commons_2208482,Wikimedia Commons,unknown_breed,cat,Chausies,Abyssinian,True,False,True,0.5562359739373741,0.8158261211570543
+commons_30645643,Wikimedia Commons,unknown_breed,cat,Chausies,Abyssinian,True,False,True,-1.8444462498853635,0.8158261211570543
+commons_148613321,Wikimedia Commons,unknown_breed,cat,Don Sphynx cats,Sphynx,True,False,True,-0.9211388911240288,0.8158261211570543
+commons_170618610,Wikimedia Commons,unknown_breed,cat,Don Sphynx cats,Sphynx,True,True,True,1.8148177250295807,0.8158261211570543
+commons_5099010,Wikimedia Commons,unknown_breed,cat,Don Sphynx cats,Sphynx,False,False,False,0.2726980447769165,0.4877055287361145
+commons_7778187,Wikimedia Commons,unknown_breed,cat,Don Sphynx cats,Sphynx,True,True,True,2.3864365063710182,0.8158261211570543
+commons_2569916,Wikimedia Commons,unknown_breed,cat,German Rex cats,Bombay,False,False,True,-4.73195895608124,0.8158261211570543
+commons_8983200,Wikimedia Commons,unknown_breed,cat,German Rex cats,Abyssinian,False,False,True,-2.1492546078582473,0.8158261211570543
+commons_116576661,Wikimedia Commons,unknown_breed,cat,Lykoi,Sphynx,False,False,True,-2.120426704132339,0.8158261211570543
+commons_40817117,Wikimedia Commons,unknown_breed,cat,Lykoi,Russian Blue,False,False,True,-1.319555605001721,0.8158261211570543
+commons_47289122,Wikimedia Commons,unknown_breed,cat,Lykoi,British Shorthair,False,False,True,-3.2854797814957566,0.8158261211570543
+commons_138796033,Wikimedia Commons,known,cat,Persian,Ragdoll,True,False,True,-0.6616884009368675,0.8158261211570543
+commons_142399588,Wikimedia Commons,known,cat,Persian,Persian,True,True,True,1.50721164764066,0.8158261211570543
+commons_152561622,Wikimedia Commons,known,cat,Persian,Persian,True,False,True,0.5375085167210576,0.8158261211570543
+commons_168249408,Wikimedia Commons,known,cat,Persian,British Shorthair,False,False,True,-1.7329743985827308,0.8158261211570543
+commons_141626969,Wikimedia Commons,known,cat,Ragdoll,Japanese Chin,False,False,False,0.27441492676734924,0.35059839487075806
+commons_162795070,Wikimedia Commons,known,cat,Ragdoll,Ragdoll,True,False,True,0.5416709274857092,0.8158261211570543
+commons_95046887,Wikimedia Commons,known,cat,Ragdoll,Birman,True,True,True,0.9139654420574777,0.8158261211570543
+commons_30248120,Wikimedia Commons,known,cat,Sphynx,Sphynx,True,False,True,0.5365971027482812,0.8158261211570543
+commons_5884663,Wikimedia Commons,known,cat,Sphynx,Sphynx,True,False,True,0.1798138544769483,0.8158261211570543

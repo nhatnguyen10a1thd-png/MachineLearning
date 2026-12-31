@@ -1,0 +1,15 @@
+dataset,scope,n,before,after
+fresh,known,96,81,81
+fresh,unknown_breed,92,68,75
+fresh_unseen_by_fit,unknown_breed,60,46,51
+prior_external,known,9,2,6
+prior_external,unknown_breed,14,11,11
+prior_test,known,1132,1042,1023
+prior_test,unknown_breed,95,92,87
+prior_cats,known,371,333,314
+prior_cats,unknown_breed,29,29,24
+prior_dogs,known,761,709,709
+prior_dogs,unknown_breed,66,63,63
+prior_oxford_cats,known,355,329,304
+prior_wiki_cats,known,16,4,10
+prior_wiki_cats,unknown_breed,29,29,24

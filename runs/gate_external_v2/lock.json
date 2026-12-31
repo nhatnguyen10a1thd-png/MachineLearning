@@ -1,0 +1,7 @@
+{
+  "cross_validation.csv": "3168e7741231cf072ee9cff926891d7facb16c1d1f832f06995f64e07541ebde",
+  "development.csv": "7e7af01ff5a01f908a4a8c136a2c75ee0e644dd09e20a9d7db4251d6e08fac75",
+  "manifest.csv": "e82844f5b7be0cdef01d7a6f29b02dd99685a1c8c70e8b9e193317cca485daa6",
+  "models/clean.pt": "80055a159f54513bb4b1ee9009c54b1e2f11e5dc1c570c53433cd789bf220ba4",
+  "models/appearance/heads.npz": "0a309fd08f45c1a7e56e310db4cc02035b9cd8b4841ee9b45a3cbf32ed6b10e7"
+}

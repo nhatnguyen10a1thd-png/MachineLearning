@@ -1,0 +1,15 @@
+{
+  "encoder_tensors": 320,
+  "head_fields": 28,
+  "negative_tests": 2,
+  "figures": 24,
+  "flask": {
+    "status": "passed",
+    "real_cases": 34,
+    "accepted": 22,
+    "rejected": 12,
+    "unclear": 12,
+    "invalid_http": 400,
+    "simulated": []
+  }
+}
