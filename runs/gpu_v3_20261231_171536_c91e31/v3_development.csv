@@ -1,0 +1,773 @@
+﻿image_id,role,source,breed,scope,component
+Abyssinian_100,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_100
+Abyssinian_107,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_107
+Abyssinian_108,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_108
+Abyssinian_110,gate_fit,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_110
+Abyssinian_113,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_113
+Abyssinian_121,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_121
+Abyssinian_141,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_141
+Abyssinian_148,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_148
+Abyssinian_150,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_150
+Abyssinian_164,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_164
+Abyssinian_167,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_167
+Abyssinian_175,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_175
+Abyssinian_185,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_185
+Abyssinian_195,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_195
+Abyssinian_196,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_196
+Abyssinian_202,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_202
+Abyssinian_207,gate_fit,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_207
+Abyssinian_217,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_217
+Abyssinian_223,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_223
+Abyssinian_230,gate_fit,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_230
+Abyssinian_29,gate_fit,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_29
+Abyssinian_4,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_4
+Abyssinian_40,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_40
+Abyssinian_46,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_46
+Abyssinian_52,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_52
+Abyssinian_63,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_40
+Abyssinian_81,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_81
+Abyssinian_86,gate_fit,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_86
+Abyssinian_93,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_93
+Abyssinian_96,val_model,Oxford-IIIT Pet,Abyssinian,known,Abyssinian_96
+Bengal_1,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_1
+Bengal_108,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_108
+Bengal_11,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_11
+Bengal_112,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_112
+Bengal_115,gate_fit,Oxford-IIIT Pet,Bengal,known,Bengal_115
+Bengal_116,gate_fit,Oxford-IIIT Pet,Bengal,known,Bengal_116
+Bengal_130,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_130
+Bengal_136,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_136
+Bengal_14,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_14
+Bengal_146,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_146
+Bengal_167,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_167
+Bengal_17,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_17
+Bengal_176,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_176
+Bengal_185,gate_fit,Oxford-IIIT Pet,Bengal,known,Bengal_185
+Bengal_195,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_195
+Bengal_201,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_201
+Bengal_31,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_31
+Bengal_38,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_38
+Bengal_46,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_46
+Bengal_5,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_5
+Bengal_56,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_56
+Bengal_59,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_59
+Bengal_6,gate_fit,Oxford-IIIT Pet,Bengal,known,Bengal_6
+Bengal_63,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_63
+Bengal_67,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_67
+Bengal_81,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_81
+Bengal_82,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_82
+Bengal_91,val_model,Oxford-IIIT Pet,Bengal,known,Bengal_91
+Bengal_95,gate_fit,Oxford-IIIT Pet,Bengal,known,Bengal_95
+Birman_101,val_model,Oxford-IIIT Pet,Birman,known,Birman_101
+Birman_117,val_model,Oxford-IIIT Pet,Birman,known,Birman_117
+Birman_127,val_model,Oxford-IIIT Pet,Birman,known,Birman_127
+Birman_128,val_model,Oxford-IIIT Pet,Birman,known,Birman_128
+Birman_13,val_model,Oxford-IIIT Pet,Birman,known,Birman_13
+Birman_156,gate_fit,Oxford-IIIT Pet,Birman,known,Birman_156
+Birman_168,gate_fit,Oxford-IIIT Pet,Birman,known,Birman_168
+Birman_169,val_model,Oxford-IIIT Pet,Birman,known,Birman_169
+Birman_173,gate_fit,Oxford-IIIT Pet,Birman,known,Birman_173
+Birman_183,val_model,Oxford-IIIT Pet,Birman,known,Birman_183
+Birman_186,val_model,Oxford-IIIT Pet,Birman,known,Birman_186
+Birman_19,val_model,Oxford-IIIT Pet,Birman,known,Birman_19
+Birman_190,val_model,Oxford-IIIT Pet,Birman,known,Birman_190
+Birman_193,val_model,Oxford-IIIT Pet,Birman,known,Birman_193
+Birman_194,val_model,Oxford-IIIT Pet,Birman,known,Birman_194
+Birman_26,val_model,Oxford-IIIT Pet,Birman,known,Birman_26
+Birman_29,val_model,Oxford-IIIT Pet,Birman,known,Birman_29
+Birman_30,val_model,Oxford-IIIT Pet,Birman,known,Birman_30
+Birman_43,val_model,Oxford-IIIT Pet,Birman,known,Birman_43
+Birman_45,val_model,Oxford-IIIT Pet,Birman,known,Birman_45
+Birman_60,val_model,Oxford-IIIT Pet,Birman,known,Birman_60
+Birman_62,gate_fit,Oxford-IIIT Pet,Birman,known,Birman_62
+Birman_69,val_model,Oxford-IIIT Pet,Birman,known,Birman_69
+Birman_7,val_model,Oxford-IIIT Pet,Birman,known,Birman_7
+Birman_71,val_model,Oxford-IIIT Pet,Birman,known,Birman_71
+Birman_74,val_model,Oxford-IIIT Pet,Birman,known,Birman_74
+Birman_77,val_model,Oxford-IIIT Pet,Birman,known,Birman_77
+Birman_79,val_model,Oxford-IIIT Pet,Birman,known,Birman_79
+Birman_90,gate_fit,Oxford-IIIT Pet,Birman,known,Birman_90
+Birman_93,val_model,Oxford-IIIT Pet,Birman,known,Birman_93
+Bombay_114,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_114
+Bombay_121,gate_fit,Oxford-IIIT Pet,Bombay,known,Bombay_121
+Bombay_123,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_123
+Bombay_129,gate_fit,Oxford-IIIT Pet,Bombay,known,Bombay_129
+Bombay_13,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_13
+Bombay_130,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_130
+Bombay_139,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_114
+Bombay_143,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_143
+Bombay_15,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_15
+Bombay_152,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_152
+Bombay_156,gate_fit,Oxford-IIIT Pet,Bombay,known,Bombay_156
+Bombay_158,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_158
+Bombay_161,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_161
+Bombay_162,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_162
+Bombay_186,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_186
+Bombay_200,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_200
+Bombay_221,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_221
+Bombay_27,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_27
+Bombay_34,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_34
+Bombay_59,gate_fit,Oxford-IIIT Pet,Bombay,known,Bombay_59
+Bombay_6,gate_fit,Oxford-IIIT Pet,Bombay,known,Bombay_6
+Bombay_7,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_7
+Bombay_74,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_74
+Bombay_75,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_75
+Bombay_86,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_86
+Bombay_90,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_90
+Bombay_96,val_model,Oxford-IIIT Pet,Bombay,known,Bombay_96
+British_Shorthair_100,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_100
+British_Shorthair_101,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_101
+British_Shorthair_110,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_110
+British_Shorthair_120,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_120
+British_Shorthair_122,gate_fit,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_122
+British_Shorthair_126,gate_fit,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_126
+British_Shorthair_133,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_133
+British_Shorthair_145,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_145
+British_Shorthair_151,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_151
+British_Shorthair_153,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_153
+British_Shorthair_162,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_162
+British_Shorthair_172,gate_fit,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_172
+British_Shorthair_174,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_174
+British_Shorthair_182,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_182
+British_Shorthair_187,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_187
+British_Shorthair_205,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_205
+British_Shorthair_209,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_209
+British_Shorthair_258,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_258
+British_Shorthair_265,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_265
+British_Shorthair_269,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_269
+British_Shorthair_274,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_274
+British_Shorthair_32,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_32
+British_Shorthair_40,gate_fit,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_40
+British_Shorthair_49,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_49
+British_Shorthair_57,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_57
+British_Shorthair_59,gate_fit,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_59
+British_Shorthair_86,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_86
+British_Shorthair_98,val_model,Oxford-IIIT Pet,British Shorthair,known,British_Shorthair_98
+Egyptian_Mau_104,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_104
+Egyptian_Mau_106,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_106
+Egyptian_Mau_116,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_116
+Egyptian_Mau_118,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_118
+Egyptian_Mau_122,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_122
+Egyptian_Mau_123,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_123
+Egyptian_Mau_140,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_140
+Egyptian_Mau_146,gate_fit,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_146
+Egyptian_Mau_149,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_149
+Egyptian_Mau_151,gate_fit,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_151
+Egyptian_Mau_154,gate_fit,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_154
+Egyptian_Mau_155,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_155
+Egyptian_Mau_163,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_163
+Egyptian_Mau_18,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_18
+Egyptian_Mau_180,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_180
+Egyptian_Mau_188,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_188
+Egyptian_Mau_189,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_189
+Egyptian_Mau_210,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_210
+Egyptian_Mau_212,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_212
+Egyptian_Mau_224,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_224
+Egyptian_Mau_3,gate_fit,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_3
+Egyptian_Mau_36,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_36
+Egyptian_Mau_39,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_39
+Egyptian_Mau_42,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_42
+Egyptian_Mau_57,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_57
+Egyptian_Mau_59,gate_fit,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_59
+Egyptian_Mau_67,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_67
+Egyptian_Mau_69,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_69
+Egyptian_Mau_97,val_model,Oxford-IIIT Pet,Egyptian Mau,known,Egyptian_Mau_97
+Maine_Coon_101,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_101
+Maine_Coon_117,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_117
+Maine_Coon_134,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_134
+Maine_Coon_138,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_138
+Maine_Coon_152,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_152
+Maine_Coon_154,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_154
+Maine_Coon_157,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_157
+Maine_Coon_160,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_160
+Maine_Coon_167,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_167
+Maine_Coon_170,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_170
+Maine_Coon_175,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_175
+Maine_Coon_19,gate_fit,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_19
+Maine_Coon_192,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_192
+Maine_Coon_195,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_195
+Maine_Coon_203,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_203
+Maine_Coon_21,gate_fit,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_21
+Maine_Coon_211,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_211
+Maine_Coon_238,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_238
+Maine_Coon_245,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_245
+Maine_Coon_269,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_269
+Maine_Coon_28,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_28
+Maine_Coon_38,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_38
+Maine_Coon_44,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_44
+Maine_Coon_5,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_5
+Maine_Coon_64,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_64
+Maine_Coon_8,gate_fit,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_8
+Maine_Coon_84,gate_fit,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_84
+Maine_Coon_9,gate_fit,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_9
+Maine_Coon_97,val_model,Oxford-IIIT Pet,Maine Coon,known,Maine_Coon_97
+Persian_1,gate_fit,Oxford-IIIT Pet,Persian,known,Persian_1
+Persian_10,val_model,Oxford-IIIT Pet,Persian,known,Persian_10
+Persian_101,val_model,Oxford-IIIT Pet,Persian,known,Persian_101
+Persian_117,val_model,Oxford-IIIT Pet,Persian,known,Persian_117
+Persian_12,val_model,Oxford-IIIT Pet,Persian,known,Persian_12
+Persian_128,val_model,Oxford-IIIT Pet,Persian,known,Persian_128
+Persian_131,gate_fit,Oxford-IIIT Pet,Persian,known,Persian_131
+Persian_133,val_model,Oxford-IIIT Pet,Persian,known,Persian_133
+Persian_140,val_model,Oxford-IIIT Pet,Persian,known,Persian_140
+Persian_145,val_model,Oxford-IIIT Pet,Persian,known,Persian_145
+Persian_18,gate_fit,Oxford-IIIT Pet,Persian,known,Persian_18
+Persian_180,val_model,Oxford-IIIT Pet,Persian,known,Persian_180
+Persian_181,val_model,Oxford-IIIT Pet,Persian,known,Persian_181
+Persian_185,val_model,Oxford-IIIT Pet,Persian,known,Persian_185
+Persian_193,val_model,Oxford-IIIT Pet,Persian,known,Persian_193
+Persian_196,val_model,Oxford-IIIT Pet,Persian,known,Persian_196
+Persian_197,val_model,Oxford-IIIT Pet,Persian,known,Persian_197
+Persian_206,gate_fit,Oxford-IIIT Pet,Persian,known,Persian_206
+Persian_221,gate_fit,Oxford-IIIT Pet,Persian,known,Persian_221
+Persian_228,val_model,Oxford-IIIT Pet,Persian,known,Persian_228
+Persian_256,val_model,Oxford-IIIT Pet,Persian,known,Persian_256
+Persian_262,val_model,Oxford-IIIT Pet,Persian,known,Persian_262
+Persian_273,val_model,Oxford-IIIT Pet,Persian,known,Persian_273
+Persian_36,val_model,Oxford-IIIT Pet,Persian,known,Persian_36
+Persian_43,val_model,Oxford-IIIT Pet,Persian,known,Persian_43
+Persian_58,val_model,Oxford-IIIT Pet,Persian,known,Persian_58
+Persian_60,val_model,Oxford-IIIT Pet,Persian,known,Persian_60
+Persian_75,val_model,Oxford-IIIT Pet,Persian,known,Persian_75
+Persian_76,val_model,Oxford-IIIT Pet,Persian,known,Persian_76
+Persian_81,val_model,Oxford-IIIT Pet,Persian,known,Persian_81
+Ragdoll_117,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_117
+Ragdoll_128,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_128
+Ragdoll_134,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_134
+Ragdoll_160,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_160
+Ragdoll_168,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_168
+Ragdoll_175,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_175
+Ragdoll_182,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_182
+Ragdoll_186,gate_fit,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_186
+Ragdoll_189,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_189
+Ragdoll_205,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_205
+Ragdoll_245,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_245
+Ragdoll_261,gate_fit,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_261
+Ragdoll_264,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_264
+Ragdoll_30,gate_fit,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_30
+Ragdoll_36,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_36
+Ragdoll_4,gate_fit,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_4
+Ragdoll_43,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_43
+Ragdoll_48,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_48
+Ragdoll_49,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_49
+Ragdoll_51,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_51
+Ragdoll_52,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_52
+Ragdoll_64,gate_fit,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_64
+Ragdoll_79,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_79
+Ragdoll_8,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_8
+Ragdoll_89,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_89
+Ragdoll_90,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_90
+Ragdoll_93,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_93
+Ragdoll_94,val_model,Oxford-IIIT Pet,Ragdoll,known,Ragdoll_94
+Russian_Blue_111,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_111
+Russian_Blue_117,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_117
+Russian_Blue_119,gate_fit,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_119
+Russian_Blue_137,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_137
+Russian_Blue_140,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_140
+Russian_Blue_147,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_147
+Russian_Blue_151,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_151
+Russian_Blue_159,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_159
+Russian_Blue_166,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_166
+Russian_Blue_168,gate_fit,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_168
+Russian_Blue_175,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_175
+Russian_Blue_176,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_176
+Russian_Blue_181,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_181
+Russian_Blue_192,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_192
+Russian_Blue_198,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_198
+Russian_Blue_20,gate_fit,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_20
+Russian_Blue_205,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_205
+Russian_Blue_236,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_236
+Russian_Blue_253,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_253
+Russian_Blue_32,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_32
+Russian_Blue_35,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_35
+Russian_Blue_38,gate_fit,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_38
+Russian_Blue_57,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_57
+Russian_Blue_59,gate_fit,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_59
+Russian_Blue_77,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_77
+Russian_Blue_78,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_78
+Russian_Blue_87,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_87
+Russian_Blue_94,val_model,Oxford-IIIT Pet,Russian Blue,known,Russian_Blue_94
+Siamese_112,gate_fit,Oxford-IIIT Pet,Siamese,known,Siamese_112
+Siamese_114,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_114
+Siamese_129,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_129
+Siamese_131,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_131
+Siamese_133,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_133
+Siamese_136,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_136
+Siamese_143,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_143
+Siamese_145,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_145
+Siamese_156,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_156
+Siamese_173,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_173
+Siamese_176,gate_fit,Oxford-IIIT Pet,Siamese,known,Siamese_176
+Siamese_178,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_178
+Siamese_18,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_18
+Siamese_188,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_188
+Siamese_198,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_198
+Siamese_201,gate_fit,Oxford-IIIT Pet,Siamese,known,Siamese_201
+Siamese_209,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_209
+Siamese_23,gate_fit,Oxford-IIIT Pet,Siamese,known,Siamese_23
+Siamese_24,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_24
+Siamese_26,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_26
+Siamese_29,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_29
+Siamese_46,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_46
+Siamese_48,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_48
+Siamese_65,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_65
+Siamese_66,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_66
+Siamese_82,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_82
+Siamese_9,val_model,Oxford-IIIT Pet,Siamese,known,Siamese_9
+Siamese_90,gate_fit,Oxford-IIIT Pet,Siamese,known,Siamese_90
+Sphynx_104,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_104
+Sphynx_110,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_110
+Sphynx_112,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_112
+Sphynx_115,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_115
+Sphynx_138,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_138
+Sphynx_148,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_148
+Sphynx_151,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_151
+Sphynx_155,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_155
+Sphynx_159,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_159
+Sphynx_176,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_176
+Sphynx_178,gate_fit,Oxford-IIIT Pet,Sphynx,known,Sphynx_178
+Sphynx_18,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_18
+Sphynx_182,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_182
+Sphynx_185,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_185
+Sphynx_191,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_191
+Sphynx_199,gate_fit,Oxford-IIIT Pet,Sphynx,known,Sphynx_199
+Sphynx_200,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_200
+Sphynx_205,gate_fit,Oxford-IIIT Pet,Sphynx,known,Sphynx_205
+Sphynx_244,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_244
+Sphynx_247,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_247
+Sphynx_249,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_249
+Sphynx_25,gate_fit,Oxford-IIIT Pet,Sphynx,known,Sphynx_25
+Sphynx_31,gate_fit,Oxford-IIIT Pet,Sphynx,known,Sphynx_31
+Sphynx_33,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_33
+Sphynx_47,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_47
+Sphynx_66,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_66
+Sphynx_74,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_74
+Sphynx_9,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_9
+Sphynx_96,val_model,Oxford-IIIT Pet,Sphynx,known,Sphynx_96
+commons_139041888,gate_fit,Wikimedia Commons,Savannah cats,unknown_breed,commons_139041888
+commons_139288005,gate_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_139288005
+commons_139288246,gate_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_139288246
+commons_147913305,gate_fit,Wikimedia Commons,American Shorthair cats,unknown_breed,commons_147913305
+commons_156649113,gate_fit,Wikimedia Commons,Devon Rex,unknown_breed,commons_156649113
+commons_161425911,gate_fit,Wikimedia Commons,Cornish Rex,unknown_breed,commons_161425911
+commons_168723428,gate_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_168723428
+commons_17356674,gate_fit,Wikimedia Commons,Devon Rex,unknown_breed,commons_17356674
+commons_173852785,gate_fit,Wikimedia Commons,Manx cats,unknown_breed,commons_173852785
+commons_198935207,gate_fit,Wikimedia Commons,American Shorthair cats,unknown_breed,commons_198935207
+commons_199736434,gate_fit,Wikimedia Commons,American Shorthair cats,unknown_breed,commons_199736434
+commons_26652252,gate_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_26652252
+commons_2776811,gate_fit,Wikimedia Commons,Devon Rex,unknown_breed,commons_2776811
+commons_30609653,gate_fit,Wikimedia Commons,Manx cats,unknown_breed,commons_30609653
+commons_43145,gate_fit,Wikimedia Commons,Cornish Rex,unknown_breed,commons_43145
+commons_45267465,gate_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_45267465
+commons_45410283,gate_fit,Wikimedia Commons,American Shorthair cats,unknown_breed,commons_45410283
+commons_45747181,gate_fit,Wikimedia Commons,American Shorthair cats,unknown_breed,commons_45747181
+commons_49278048,gate_fit,Wikimedia Commons,Savannah cats,unknown_breed,commons_49278048
+commons_60565965,gate_fit,Wikimedia Commons,Cornish Rex,unknown_breed,commons_60565965
+commons_6080017,gate_fit,Wikimedia Commons,Devon Rex,unknown_breed,commons_6080017
+commons_98771949,gate_fit,Wikimedia Commons,Manx cats,unknown_breed,commons_98771949
+commons_126124569,cat_fit,Wikimedia Commons,Himalayan cats,unknown_breed,commons_126124569
+commons_130766723,cat_fit,Wikimedia Commons,Persian,known,commons_130766723
+commons_132120663,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_132120663
+commons_133680320,cat_fit,Wikimedia Commons,Russian Blue,known,commons_133680320
+commons_138634446,cat_fit,Wikimedia Commons,Himalayan cats,unknown_breed,commons_138634446
+commons_139904013,cat_fit,Wikimedia Commons,Persian,known,commons_139904013
+commons_140540156,cat_fit,Wikimedia Commons,Persian,known,commons_140540156
+commons_147989909,cat_fit,Wikimedia Commons,Ragdoll,known,commons_147989909
+commons_155243222,cat_fit,Wikimedia Commons,Maine Coon,known,commons_155243222
+commons_157059809,cat_fit,Wikimedia Commons,Ragdoll,known,commons_157059809
+commons_159377909,cat_fit,Wikimedia Commons,Persian,known,commons_159377909
+commons_1648867,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_1648867
+commons_165235357,cat_fit,Wikimedia Commons,Persian,known,commons_165235357
+commons_16690136,cat_fit,Wikimedia Commons,Russian Blue,known,commons_16690136
+commons_168818443,cat_fit,Wikimedia Commons,Ragdoll,known,commons_168818443
+commons_171019689,cat_fit,Wikimedia Commons,Birman,known,commons_171019689
+commons_175665941,cat_fit,Wikimedia Commons,Maine Coon,known,commons_175665941
+commons_176377551,cat_fit,Wikimedia Commons,Ragdoll,known,commons_176377551
+commons_177695913,cat_fit,Wikimedia Commons,Bombay,known,commons_177695913
+commons_178825153,cat_fit,Wikimedia Commons,Himalayan cats,unknown_breed,commons_178825153
+commons_180289702,cat_fit,Wikimedia Commons,Maine Coon,known,commons_180289702
+commons_182035078,cat_fit,Wikimedia Commons,Ragdoll,known,commons_182035078
+commons_186906421,cat_fit,Wikimedia Commons,Siamese,known,commons_186906421
+commons_187678100,cat_fit,Wikimedia Commons,Siamese,known,commons_187678100
+commons_189109234,cat_fit,Wikimedia Commons,Persian,known,commons_189109234
+commons_191320489,cat_fit,Wikimedia Commons,Maine Coon,known,commons_191320489
+commons_194087382,cat_fit,Wikimedia Commons,Savannah cats,unknown_breed,commons_194087382
+commons_19642463,cat_fit,Wikimedia Commons,Himalayan cats,unknown_breed,commons_19642463
+commons_198944543,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_198944543
+commons_198947231,cat_fit,Wikimedia Commons,Abyssinian,known,commons_198947231
+commons_199871337,cat_fit,Wikimedia Commons,Bombay,known,commons_199871337
+commons_200109802,cat_fit,Wikimedia Commons,Maine Coon,known,commons_200109802
+commons_204466471,cat_fit,Wikimedia Commons,Bombay,known,commons_204466471
+commons_21151112,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_21151112
+commons_2309782,cat_fit,Wikimedia Commons,Cornish Rex,unknown_breed,commons_2309782
+commons_2432660,cat_fit,Wikimedia Commons,Russian Blue,known,commons_2432660
+commons_35007755,cat_fit,Wikimedia Commons,Himalayan cats,unknown_breed,commons_35007755
+commons_3613192,cat_fit,Wikimedia Commons,Russian Blue,known,commons_3613192
+commons_38903998,cat_fit,Wikimedia Commons,Bombay,known,commons_38903998
+commons_46578234,cat_fit,Wikimedia Commons,Russian Blue,known,commons_46578234
+commons_47931577,cat_fit,Wikimedia Commons,British Shorthair,known,commons_47931577
+commons_48384244,cat_fit,Wikimedia Commons,Siamese,known,commons_48384244
+commons_59163240,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_59163240
+commons_70081677,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_70081677
+commons_76939511,cat_fit,Wikimedia Commons,Egyptian Mau,known,commons_76939511
+commons_77071938,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_77071938
+commons_9315120,cat_fit,Wikimedia Commons,Munchkin cats,unknown_breed,commons_9315120
+commons_99638778,cat_fit,Wikimedia Commons,Persian,known,commons_99638778
+commons_102630626,cat_fit,Wikimedia Commons,Japanese Bobtails,unknown_breed,commons_102630626
+commons_109292546,cat_fit,Wikimedia Commons,LaPerms,unknown_breed,commons_109292546
+commons_11650272,cat_fit,Wikimedia Commons,Burmillas,unknown_breed,commons_11650272
+commons_129609186,cat_fit,Wikimedia Commons,Nebelungs,unknown_breed,commons_129609186
+commons_129641936,cat_fit,Wikimedia Commons,LaPerms,unknown_breed,commons_129641936
+commons_132125088,cat_fit,Wikimedia Commons,Snowshoe (cat),unknown_breed,commons_132125088
+commons_133355997,cat_fit,Wikimedia Commons,Snowshoe (cat),unknown_breed,commons_133355997
+commons_14659666,cat_fit,Wikimedia Commons,Singapura,unknown_breed,commons_14659666
+commons_184454103,cat_fit,Wikimedia Commons,Japanese Bobtails,unknown_breed,commons_184454103
+commons_18778353,cat_fit,Wikimedia Commons,Toyger,unknown_breed,commons_18778353
+commons_188325278,cat_fit,Wikimedia Commons,Siberian (cat),unknown_breed,commons_188325278
+commons_192571147,cat_fit,Wikimedia Commons,Siberian (cat),unknown_breed,commons_192571147
+commons_200138872,cat_fit,Wikimedia Commons,Sphynx,known,commons_200138872
+commons_204557878,cat_fit,Wikimedia Commons,Toyger,unknown_breed,commons_204557878
+commons_204558221,cat_fit,Wikimedia Commons,Toyger,unknown_breed,commons_204558221
+commons_204939630,cat_fit,Wikimedia Commons,Toyger,unknown_breed,commons_204939630
+commons_21283115,cat_fit,Wikimedia Commons,Sphynx,known,commons_21283115
+commons_2183653,cat_fit,Wikimedia Commons,LaPerms,unknown_breed,commons_2183653
+commons_27116636,cat_fit,Wikimedia Commons,Singapura,unknown_breed,commons_27116636
+commons_31189136,cat_fit,Wikimedia Commons,Japanese Bobtails,unknown_breed,commons_31189136
+commons_32874999,cat_fit,Wikimedia Commons,Burmillas,unknown_breed,commons_32874999
+commons_37829390,cat_fit,Wikimedia Commons,Snowshoe (cat),unknown_breed,commons_37829390
+commons_4103761,cat_fit,Wikimedia Commons,Japanese Bobtails,unknown_breed,commons_4103761
+commons_45567092,cat_fit,Wikimedia Commons,Sphynx,known,commons_45567092
+commons_4586673,cat_fit,Wikimedia Commons,Snowshoe (cat),unknown_breed,commons_4586673
+commons_46977067,cat_fit,Wikimedia Commons,Sphynx,known,commons_46977067
+commons_50468010,cat_fit,Wikimedia Commons,LaPerms,unknown_breed,commons_50468010
+commons_52511230,cat_fit,Wikimedia Commons,Nebelungs,unknown_breed,commons_52511230
+commons_619124,cat_fit,Wikimedia Commons,Korats,unknown_breed,commons_619124
+commons_64007308,cat_fit,Wikimedia Commons,Singapura,unknown_breed,commons_64007308
+commons_67567945,cat_fit,Wikimedia Commons,Korats,unknown_breed,commons_67567945
+commons_75924381,cat_fit,Wikimedia Commons,Tonkinese,unknown_breed,commons_75924381
+commons_788481,cat_fit,Wikimedia Commons,Peterbalds,unknown_breed,commons_788481
+commons_8723284,cat_fit,Wikimedia Commons,Japanese Bobtails,unknown_breed,commons_8723284
+commons_95843752,cat_fit,Wikimedia Commons,Snowshoe (cat),unknown_breed,commons_95843752
+commons_105220712,cat_fit,Wikimedia Commons,Ragdoll,known,commons_105220712
+commons_181654813,cat_fit,Wikimedia Commons,Persian,known,commons_181654813
+commons_18197639,cat_fit,Wikimedia Commons,Bombay,known,commons_18197639
+commons_199877287,cat_fit,Wikimedia Commons,Ragdoll,known,commons_199877287
+commons_3854640,cat_fit,Wikimedia Commons,Devon Rex,unknown_breed,commons_3854640
+commons_45211505,cat_fit,Wikimedia Commons,Bombay,known,commons_45211505
+commons_48516002,cat_fit,Wikimedia Commons,Bombay,known,commons_48516002
+commons_9004281,cat_fit,Wikimedia Commons,Persian,known,commons_9004281
+hf_35488894,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35488894
+hf_36978591,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36978591
+hf_36173408,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36173408
+hf_35270101,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35270101
+hf_35504100,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35504100
+hf_36510715,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36510715
+hf_36024139,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36024139
+hf_36216861,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36216861
+hf_35359625,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35359625
+hf_35681347,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35681347
+hf_35638187,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35638187
+hf_35783873,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35783873
+hf_36479250,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36479250
+hf_36874676,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36874676
+hf_35601453,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35601453
+hf_284301803,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284301803
+hf_285887325,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285887325
+hf_285048551,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285048551
+hf_285174940,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285174940
+hf_285871378,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285871378
+hf_285085446,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285085446
+hf_285004737,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285004737
+hf_286941648,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_286941648
+hf_285931335,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285931335
+hf_284312515,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284312515
+hf_285399576,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285399576
+hf_284287053,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284287053
+hf_285263205,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285263205
+hf_285443697,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285443697
+hf_285252541,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285252541
+hf_285021458,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285021458
+hf_345311848,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345311848
+hf_344720520,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344720520
+hf_345248874,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345248874
+hf_344708868,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344708868
+hf_344783058,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344783058
+hf_345348202,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345348202
+hf_345279153,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345279153
+hf_345031005,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345031005
+hf_345257554,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345257554
+hf_344960735,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344960735
+hf_345019655,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345019655
+hf_344824688,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344824688
+hf_344795419,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344795419
+hf_345423144,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345423144
+hf_344542206,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344542206
+hf_550867973,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_550867973
+hf_533792978,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_533792978
+hf_545225167,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_545225167
+hf_537986382,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_537986382
+hf_553221758,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_553221758
+hf_550952945,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_550952945
+hf_553035509,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_553035509
+hf_544874032,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_544874032
+hf_548987918,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_548987918
+hf_540136751,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_540136751
+hf_535946558,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_535946558
+hf_539699550,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_539699550
+hf_535383621,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_535383621
+hf_552593416,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_552593416
+hf_797260128,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797260128
+hf_797854026,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797854026
+hf_796886011,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_796886011
+hf_797201193,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797201193
+hf_798108246,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_798108246
+hf_797507564,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797507564
+hf_797988261,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797988261
+hf_797228468,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_797228468
+hf_850314395,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850314395
+hf_850151857,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850151857
+hf_854436913,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_854436913
+hf_863424543,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_863424543
+hf_863439602,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_863439602
+hf_848646326,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_848646326
+hf_866786812,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_866786812
+hf_857895425,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_857895425
+hf_847630967,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_847630967
+hf_847609153,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_847609153
+hf_852705392,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_852705392
+hf_848629715,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_848629715
+hf_864649758,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_864649758
+hf_865789620,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_865789620
+hf_865849632,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_865849632
+hf_850195149,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850195149
+hf_851906106,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_851906106
+hf_857348884,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_857348884
+hf_863475908,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_863475908
+hf_857912534,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_857912534
+hf_863036187,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_863036187
+hf_857966266,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_857966266
+hf_857276663,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_857276663
+hf_854402510,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_854402510
+hf_847578951,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_847578951
+hf_866001297,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_866001297
+hf_848611523,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_848611523
+hf_850237630,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850237630
+hf_953480729,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953480729
+hf_954116796,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954116796
+hf_953713899,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953713899
+hf_953953860,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953953860
+hf_954267488,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954267488
+hf_953697546,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953697546
+hf_953899654,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953899654
+hf_953606269,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953606269
+hf_953825454,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953825454
+hf_953413424,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953413424
+hf_953880404,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953880404
+hf_954357471,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954357471
+hf_954289395,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954289395
+hf_953787592,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953787592
+hf_953391527,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953391527
+hf_954211119,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954211119
+hf_1002597348,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002597348
+hf_1002622338,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002622338
+hf_1002191835,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002191835
+hf_1002110278,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002110278
+hf_1003080697,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1003080697
+hf_1002015546,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002015546
+hf_1002303822,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002303822
+hf_1002699632,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002699632
+hf_1002414427,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002414427
+hf_1003045850,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1003045850
+hf_1002525276,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002525276
+hf_1002356713,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002356713
+hf_1003101659,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1003101659
+hf_1002553650,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002553650
+hf_1001994276,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1001994276
+hf_1002294667,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002294667
+hf_1055865178,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055865178
+hf_1056728514,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056728514
+hf_1055127169,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055127169
+hf_1056766171,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056766171
+hf_1055365897,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055365897
+hf_1055459444,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055459444
+hf_1055388761,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055388761
+hf_1056412775,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056412775
+hf_1056713164,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056713164
+hf_1056190656,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056190656
+hf_1055497690,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055497690
+hf_1055302036,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055302036
+hf_1055892232,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055892232
+hf_1152353147,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152353147
+hf_1152569902,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152569902
+hf_1153225530,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153225530
+hf_1151911417,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1151911417
+hf_1153403301,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153403301
+hf_1152225746,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152225746
+hf_1152146346,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152146346
+hf_1152187885,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152187885
+hf_1152560058,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152560058
+hf_1153139936,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153139936
+hf_1152111572,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152111572
+hf_1153336495,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153336495
+hf_1153349134,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153349134
+hf_1153247953,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153247953
+hf_1250350517,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250350517
+hf_1253666118,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1253666118
+hf_1260787806,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1260787806
+hf_1259972804,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1259972804
+hf_1250581187,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250581187
+hf_1253289491,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1253289491
+hf_1251297646,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1251297646
+hf_1254812859,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254812859
+hf_1252497923,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1252497923
+hf_1250399697,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250399697
+hf_1253329428,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1253329428
+hf_1250528775,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250528775
+hf_1254681206,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254681206
+hf_1258648638,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1258648638
+hf_1258374844,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1258374844
+hf_1260095504,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1260095504
+hf_1259758929,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1259758929
+hf_1259476001,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1259476001
+hf_1253155527,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1253155527
+hf_1249896092,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1249896092
+hf_1254975454,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254975454
+hf_1257096538,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1257096538
+hf_1252525416,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1252525416
+hf_1250095938,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250095938
+hf_1254315060,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254315060
+hf_1252240142,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1252240142
+hf_1260449459,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1260449459
+hf_1254284400,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254284400
+hf_1251034229,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1251034229
+hf_1395084873,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1395084873
+hf_1386991509,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1386991509
+hf_1387177672,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1387177672
+hf_1395645672,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1395645672
+hf_1390584192,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390584192
+hf_1388144456,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1388144456
+hf_1383804829,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1383804829
+hf_1390954530,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390954530
+hf_1381728808,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1381728808
+hf_1394878957,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1394878957
+hf_1381505187,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1381505187
+hf_1392208777,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1392208777
+hf_1386813462,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1386813462
+hf_1391052848,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1391052848
+hf_1397805761,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1397805761
+hf_1390857575,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390857575
+hf_35900421,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35900421
+hf_36900983,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_36900983
+hf_37024862,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_37024862
+hf_35833620,cat_fit,mus4towa/cat_breeds_dataset,Abyssinian,known,hf_35833620
+hf_284201816,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284201816
+hf_285502639,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285502639
+hf_285188816,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285188816
+hf_284989757,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284989757
+hf_285096818,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_285096818
+hf_284216468,cat_fit,mus4towa/cat_breeds_dataset,Bengal,known,hf_284216468
+hf_345115189,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345115189
+hf_344602196,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_344602196
+hf_345057256,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345057256
+hf_345214242,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345214242
+hf_345009053,cat_fit,mus4towa/cat_breeds_dataset,Bombay,known,hf_345009053
+hf_546429818,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_546429818
+hf_535317832,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_535317832
+hf_535484594,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_535484594
+hf_552544519,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_552544519
+hf_542237719,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_542237719
+hf_542212346,cat_fit,mus4towa/cat_breeds_dataset,British Shorthair,known,hf_542212346
+hf_721573832,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721573832
+hf_721987827,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721987827
+hf_721852235,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721852235
+hf_721827021,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721827021
+hf_721631401,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721631401
+hf_721312679,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721312679
+hf_721421115,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721421115
+hf_720924455,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_720924455
+hf_721911396,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721911396
+hf_721131028,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721131028
+hf_721270847,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721270847
+hf_721238949,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721238949
+hf_722036142,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_722036142
+hf_721947654,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721947654
+hf_721733760,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721733760
+hf_721349677,cat_fit,mus4towa/cat_breeds_dataset,Exotic Shorthair,unknown_breed,hf_721349677
+hf_796984214,cat_fit,mus4towa/cat_breeds_dataset,Maine Coon,known,hf_796984214
+hf_850487844,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850487844
+hf_850044418,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850044418
+hf_850295341,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850295341
+hf_850129674,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850129674
+hf_850078187,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_850078187
+hf_854086000,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_854086000
+hf_854328419,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_854328419
+hf_865776306,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_865776306
+hf_862943084,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_862943084
+hf_859264580,cat_fit,mus4towa/cat_breeds_dataset,Munchkin,unknown_breed,hf_859264580
+hf_954171715,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_954171715
+hf_953495823,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953495823
+hf_953666375,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953666375
+hf_953620008,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953620008
+hf_953461415,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953461415
+hf_953854201,cat_fit,mus4towa/cat_breeds_dataset,Persian,known,hf_953854201
+hf_1002944276,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002944276
+hf_1002634541,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002634541
+hf_1002253137,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002253137
+hf_1002286739,cat_fit,mus4towa/cat_breeds_dataset,Ragdoll,known,hf_1002286739
+hf_1056690957,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056690957
+hf_1055093356,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055093356
+hf_1055206159,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1055206159
+hf_1056541079,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056541079
+hf_1056102677,cat_fit,mus4towa/cat_breeds_dataset,Russian Blue,known,hf_1056102677
+hf_1090238917,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090238917
+hf_1090021980,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090021980
+hf_1090109357,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090109357
+hf_1090145012,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090145012
+hf_1090252684,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090252684
+hf_1090010855,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090010855
+hf_1090501224,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090501224
+hf_1090476022,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090476022
+hf_1090095165,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090095165
+hf_1090199524,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090199524
+hf_1090055672,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090055672
+hf_1089838629,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1089838629
+hf_1090115863,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090115863
+hf_1090063041,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1090063041
+hf_1089969559,cat_fit,mus4towa/cat_breeds_dataset,Scottish Fold,unknown_breed,hf_1089969559
+hf_1152675513,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152675513
+hf_1152179495,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152179495
+hf_1152121385,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152121385
+hf_1152637439,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152637439
+hf_1152282669,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1152282669
+hf_1153259353,cat_fit,mus4towa/cat_breeds_dataset,Siamese,known,hf_1153259353
+hf_1251835053,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1251835053
+hf_1251141753,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1251141753
+hf_1257662282,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1257662282
+hf_1254135640,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1254135640
+hf_1259492334,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1259492334
+hf_1250915832,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1250915832
+hf_1259205714,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1259205714
+hf_1257634816,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1257634816
+hf_1258920394,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1258920394
+hf_1252008560,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1252008560
+hf_1251762226,cat_fit,mus4towa/cat_breeds_dataset,Siberian,unknown_breed,hf_1251762226
+hf_1390554484,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390554484
+hf_1394991782,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1394991782
+hf_1390790091,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390790091
+hf_1390632584,cat_fit,mus4towa/cat_breeds_dataset,Sphynx,known,hf_1390632584
+hf_1582403142,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582403142
+hf_1582804260,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582804260
+hf_1582504180,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582504180
+hf_1582824459,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582824459
+hf_1582531483,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582531483
+hf_1582755176,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582755176
+hf_1582598063,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582598063
+hf_1582637085,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582637085
+hf_1582859030,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582859030
+hf_1582879518,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582879518
+hf_1582254536,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582254536
+hf_1582078948,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582078948
+hf_1582104192,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582104192
+hf_1582307764,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582307764
+hf_1582432195,cat_fit,mus4towa/cat_breeds_dataset,Turkish Angora,unknown_breed,hf_1582432195

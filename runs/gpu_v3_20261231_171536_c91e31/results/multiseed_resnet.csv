@@ -1,0 +1,4 @@
+seed,best_epoch,val_log_loss_resnet,val_log_loss_softmax_c10,val_acc_softmax_c10,test_top1_raw,test_macro_f1_raw,elapsed_sec
+42,4,0.219881,0.182222,0.942438,,,156.14
+123,3,0.231346,0.171769,0.954853,0.949955,0.949434,197.67
+2025,3,0.22262,0.169169,0.957111,0.939945,0.939511,195.26

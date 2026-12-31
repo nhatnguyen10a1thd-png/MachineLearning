@@ -1,0 +1,12 @@
+metric,n,estimate,ci95_low,ci95_high,n_clusters
+Oxford_test_top1_raw,1099,0.9536,0.9418,0.9654,1099
+Oxford_test_top1_end_to_end,1099,0.9072,0.889,0.9236,1099
+Test1249_known_accept,1132,0.9364,0.9223,0.9505,1132
+Test1249_unknown_reject,95,0.9368,0.8842,0.9789,95
+Fresh136_known_accept,70,0.8857,0.8,0.9571,70
+Fresh136_unknown_reject,66,0.9848,0.9545,1.0,66
+Ext324_known_accept,166,0.8675,0.8133,0.9157,166
+Ext324_unknown_reject,158,0.9304,0.8861,0.9684,158
+Ext324_unknown_reject_cluster_breed,158,0.9304,0.8939,0.9574,6
+Unseen41_reject_image,41,0.8049,0.6829,0.9268,41
+Unseen41_reject_cluster_breed,41,0.8049,0.6857,0.9063,10

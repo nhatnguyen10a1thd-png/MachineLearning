@@ -1,0 +1,14 @@
+{
+  "models/clean.pt": "a154925b4865a12dda1d4ede8dcbfb3453446f216f50bc67217a8e49d5c0cbd3",
+  "models/appearance/heads.npz": "cfb1824480c965940995b386ab0883d17496e509d5d679e0ffe895c3f4cf6a9e",
+  "results/selection.json": "6cd6f8118ceeace6911ada2f66139a1ce7d58c3e71eaa05b1db771de7fe60ae4",
+  "splits.csv": "ee95292353bbe5b9732881373464b27eff8a181372e788a1ce7aabf82b45f87f",
+  "development.csv": "a9e06b6ad34a0b7aa5fa39370c9a3ceb4d07756183aea5eafbf5d770606ea9c6",
+  "models/appearance/base_heads.npz": "6b0ea2c6e091250e5aee33d2c486d76dad67b720ca7fa7884fbd1c287662a643",
+  "models/appearance/v59_heads.npz": "23e37609903ed2f9e2322d4556db13024b7d63a1a67d0f6b412a96779bd988fb",
+  "gate_development.csv": "ef3cb27f4d96e1c65499c40e62a0bfbeffc9a66e7aea44650cd57c0da3bbcec7",
+  "results/cross_validation.csv": "f823d4b5c56505735417500340fa454c3be967749c103fb4c7ec15e0fda4ba88",
+  "results/gate_calibration.csv": "6efe39d3aa70ff43fc20472a75bb8490c41e61487a7bbb3e31c3552b9e05a42b",
+  "v3_development.csv": "ce65a3533bf83367a66d7a6acf4472a73a26a4b4e2a811d7d54504b3c4bc3ef6",
+  "results/v3_cross_validation.csv": "3a9af8a2308a6684a933bd798a5caec4bc255fee77b4b1cdbafa22f826a00aa6"
+}

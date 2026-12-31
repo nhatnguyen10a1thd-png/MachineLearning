@@ -1,0 +1,137 @@
+﻿image_id,source,scope,species,breed,prediction,clip_accepted,accepted,cat_route,score,threshold,before_v59
+hf_48741962,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,4.141878134689342,0.2358558914433802,True
+hf_47918325,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,5.2568637521304495,0.2358558914433802,True
+hf_49857093,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,5.8348693913388,0.2358558914433802,True
+hf_49295896,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,3.746884446128324,0.2358558914433802,True
+hf_48891397,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,4.670170577683219,0.2358558914433802,True
+hf_47465857,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,5.306437835998562,0.2358558914433802,True
+hf_47962187,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,2.943504803732425,0.2358558914433802,True
+hf_49739905,mus4towa/cat_breeds_dataset,known,cat,Abyssinian,Abyssinian,True,True,True,4.98812629256522,0.2358558914433802,True
+hf_303423274,mus4towa/cat_breeds_dataset,known,cat,Bengal,Bengal,True,True,True,2.8893450488172285,0.2358558914433802,True
+hf_303412969,mus4towa/cat_breeds_dataset,known,cat,Bengal,Bengal,True,True,True,1.678492683452015,0.2358558914433802,True
+hf_305885362,mus4towa/cat_breeds_dataset,known,cat,Bengal,Bengal,True,True,True,1.0087292289796894,0.2358558914433802,True
+hf_303242374,mus4towa/cat_breeds_dataset,known,cat,Bengal,Bengal,True,True,True,2.022651385235274,0.2358558914433802,True
+hf_303440533,mus4towa/cat_breeds_dataset,known,cat,Bengal,Egyptian Mau,True,True,True,3.0192713534536537,0.2358558914433802,True
+hf_304169291,mus4towa/cat_breeds_dataset,known,cat,Bengal,Bengal,True,False,True,-0.6429747825792553,0.2358558914433802,False
+hf_347876125,mus4towa/cat_breeds_dataset,known,cat,Bombay,Russian Blue,True,True,True,3.229355361243238,0.2358558914433802,True
+hf_348292842,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,1.0534564517108318,0.2358558914433802,False
+hf_347855185,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,2.1071306291794425,0.2358558914433802,False
+hf_348258770,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,3.426963777077397,0.2358558914433802,True
+hf_347790061,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,False,True,True,1.5912150317369473,0.2358558914433802,False
+hf_347995118,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,4.332533669789188,0.2358558914433802,True
+hf_348469071,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,2.3805921747245904,0.2358558914433802,True
+hf_348204120,mus4towa/cat_breeds_dataset,known,cat,Bombay,Bombay,True,True,True,5.168323326080761,0.2358558914433802,True
+hf_674196124,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,British Shorthair,True,False,True,-2.1216001619075877,0.2358558914433802,False
+hf_677133738,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,British Shorthair,True,True,True,0.9183105537169638,0.2358558914433802,True
+hf_675672565,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,British Shorthair,True,True,True,0.45320285388867454,0.2358558914433802,True
+hf_676592050,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,Maine Coon,False,False,True,-2.025682725858598,0.2358558914433802,False
+hf_680341577,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,British Shorthair,True,True,True,1.4413149861152013,0.2358558914433802,True
+hf_675509793,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,Maine Coon,False,True,True,0.3003697904734992,0.2358558914433802,True
+hf_674214849,mus4towa/cat_breeds_dataset,known,cat,British Shorthair,Abyssinian,False,True,True,0.33222424149996543,0.2358558914433802,True
+hf_725863543,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Persian,False,False,True,-3.5800335906604297,0.2358558914433802,False
+hf_725567632,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,British Shorthair,False,False,True,-1.034778350797507,0.2358558914433802,True
+hf_727545585,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Persian,False,False,True,-3.7653695683975714,0.2358558914433802,False
+hf_725807014,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Maine Coon,False,False,True,-4.014267141794273,0.2358558914433802,False
+hf_725551750,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Maine Coon,False,False,True,-4.620267227922521,0.2358558914433802,False
+hf_727617834,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Maine Coon,False,False,True,-2.9765206737039605,0.2358558914433802,False
+hf_726004578,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Maine Coon,False,False,True,-4.554590350950336,0.2358558914433802,False
+hf_725750372,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Persian,False,False,True,-1.5683318786380087,0.2358558914433802,False
+hf_726872138,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Persian,False,False,True,-5.769466710733074,0.2358558914433802,False
+hf_726861404,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Persian,False,False,True,-2.8361382459274855,0.2358558914433802,False
+hf_725518324,mus4towa/cat_breeds_dataset,unknown_breed,cat,Exotic Shorthair,Maine Coon,False,False,True,-3.425289925030178,0.2358558914433802,False
+hf_818077264,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,True,True,True,2.741716843391075,0.2358558914433802,True
+hf_818511598,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,True,True,True,0.7568643621798171,0.2358558914433802,False
+hf_819056294,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,True,True,True,4.6474311209926,0.2358558914433802,True
+hf_817913069,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Bengal,False,False,True,-0.9391244117744124,0.2358558914433802,False
+hf_818249889,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,False,False,True,0.05544723859616729,0.2358558914433802,False
+hf_818013609,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,False,True,True,0.4340727054981534,0.2358558914433802,False
+hf_818573412,mus4towa/cat_breeds_dataset,known,cat,Maine Coon,Maine Coon,False,False,True,-2.1590299103377504,0.2358558914433802,False
+hf_927091070,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Bombay,False,False,True,-7.163842231282527,0.2358558914433802,False
+hf_928210867,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Ragdoll,False,False,True,-4.760053893980978,0.2358558914433802,False
+hf_925677129,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Maine Coon,False,False,True,-8.88540478657006,0.2358558914433802,False
+hf_929110032,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Ragdoll,False,False,True,-6.267365533215947,0.2358558914433802,False
+hf_928856206,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Maine Coon,False,False,True,-4.819090161879219,0.2358558914433802,False
+hf_929710255,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,British Shorthair,False,False,True,-3.0510556199864465,0.2358558914433802,True
+hf_927572488,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Maine Coon,False,False,True,-4.571826083747887,0.2358558914433802,False
+hf_928970979,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Ragdoll,False,False,True,-1.1708768893325219,0.2358558914433802,False
+hf_927096394,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Ragdoll,False,False,True,-6.697114108870974,0.2358558914433802,False
+hf_926354188,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,Ragdoll,False,False,True,-1.4573310355509084,0.2358558914433802,False
+hf_928400599,mus4towa/cat_breeds_dataset,unknown_breed,cat,Munchkin,British Shorthair,False,False,True,-1.7526948889962441,0.2358558914433802,True
+hf_974340893,mus4towa/cat_breeds_dataset,known,cat,Persian,Persian,True,True,True,1.1524687722236302,0.2358558914433802,True
+hf_968648896,mus4towa/cat_breeds_dataset,known,cat,Persian,Birman,True,False,True,-1.8045416576905935,0.2358558914433802,False
+hf_967782103,mus4towa/cat_breeds_dataset,known,cat,Persian,Persian,True,True,True,2.535609671650796,0.2358558914433802,True
+hf_970016487,mus4towa/cat_breeds_dataset,known,cat,Persian,Persian,True,True,True,1.7144060312376226,0.2358558914433802,True
+hf_973214329,mus4towa/cat_breeds_dataset,known,cat,Persian,Persian,True,True,True,1.0192447766682196,0.2358558914433802,True
+hf_970451233,mus4towa/cat_breeds_dataset,known,cat,Persian,Persian,True,False,True,0.20393999458650702,0.2358558914433802,True
+hf_1029866187,mus4towa/cat_breeds_dataset,known,cat,Ragdoll,Ragdoll,True,True,True,3.277625745534523,0.2358558914433802,True
+hf_1031604002,mus4towa/cat_breeds_dataset,known,cat,Ragdoll,Ragdoll,True,True,True,2.943515666222889,0.2358558914433802,True
+hf_1028178676,mus4towa/cat_breeds_dataset,known,cat,Ragdoll,Ragdoll,True,True,True,4.88691691090094,0.2358558914433802,True
+hf_1029255283,mus4towa/cat_breeds_dataset,known,cat,Ragdoll,Birman,True,True,True,3.1418106227142055,0.2358558914433802,True
+hf_1066718022,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,4.44479459195087,0.2358558914433802,True
+hf_1066812113,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,0.5007537011673886,0.2358558914433802,False
+hf_1067328367,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,1.7420336614056195,0.2358558914433802,True
+hf_1066920982,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,2.1465854521751306,0.2358558914433802,True
+hf_1065755505,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,1.763551889965652,0.2358558914433802,True
+hf_1066596781,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,2.0135907764342234,0.2358558914433802,True
+hf_1067143198,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,0.8900704484608999,0.2358558914433802,False
+hf_1066487699,mus4towa/cat_breeds_dataset,known,cat,Russian Blue,Russian Blue,True,True,True,3.851931519907426,0.2358558914433802,True
+hf_1144213836,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Persian,False,False,True,-4.261073633273339,0.2358558914433802,False
+hf_1143398656,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-0.022177761696268172,0.2358558914433802,True
+hf_1143342809,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-3.6781224150859444,0.2358558914433802,False
+hf_1143374198,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,False,False,True,-5.962001348853605,0.2358558914433802,False
+hf_1144203026,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Egyptian Mau,False,False,True,-3.1109429322294977,0.2358558914433802,False
+hf_1143348860,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Maine Coon,False,False,True,-5.62993363481194,0.2358558914433802,False
+hf_1144187116,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Egyptian Mau,False,False,True,-4.058158041938128,0.2358558914433802,False
+hf_1143265226,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-2.3182303779777507,0.2358558914433802,False
+hf_1143531474,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-2.303108517534344,0.2358558914433802,False
+hf_1144307906,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-3.9085232113933746,0.2358558914433802,False
+hf_1144261337,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Egyptian Mau,False,False,True,-3.8441516654926424,0.2358558914433802,False
+hf_1143387033,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Bombay,False,False,True,-5.662981928981619,0.2358558914433802,False
+hf_1143328542,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Bengal,False,False,True,-3.029860749327698,0.2358558914433802,False
+hf_1143467830,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,Russian Blue,False,False,True,-1.2758796438425979,0.2358558914433802,False
+hf_1143537150,mus4towa/cat_breeds_dataset,unknown_breed,cat,Scottish Fold,British Shorthair,True,False,True,-3.097215801480779,0.2358558914433802,False
+hf_1171553313,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,True,True,True,4.4405271884284865,0.2358558914433802,True
+hf_1171867230,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,True,True,True,2.0855398151686515,0.2358558914433802,True
+hf_1171290322,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,False,True,True,2.309620816927428,0.2358558914433802,True
+hf_1170795520,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,True,True,True,3.7384605079431714,0.2358558914433802,True
+hf_1172062901,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,True,True,True,2.8964391297257266,0.2358558914433802,True
+hf_1170940779,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,False,True,True,1.2699816616640176,0.2358558914433802,False
+hf_1171060634,mus4towa/cat_breeds_dataset,known,cat,Siamese,Birman,False,True,True,2.5648685687434787,0.2358558914433802,True
+hf_1171037069,mus4towa/cat_breeds_dataset,known,cat,Siamese,Siamese,True,True,True,3.3486858754026994,0.2358558914433802,True
+hf_1324219741,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-3.2494759218155136,0.2358558914433802,True
+hf_1323284511,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-1.2506694450417641,0.2358558914433802,False
+hf_1325613089,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Persian,True,False,True,-1.6748130899874867,0.2358558914433802,True
+hf_1323864970,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Ragdoll,False,False,True,-6.719346945097234,0.2358558914433802,False
+hf_1329074900,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-3.406369132106928,0.2358558914433802,True
+hf_1327579825,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-4.912101394628814,0.2358558914433802,False
+hf_1327426625,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-2.5399162380864433,0.2358558914433802,True
+hf_1326036799,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-6.109248044838617,0.2358558914433802,False
+hf_1329173631,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Ragdoll,True,True,True,1.4299939304037907,0.2358558914433802,True
+hf_1328634247,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-5.255149167621499,0.2358558914433802,False
+hf_1322999518,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-2.576036530104707,0.2358558914433802,True
+hf_1326229217,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-4.068722698193844,0.2358558914433802,False
+hf_1324475557,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Bengal,False,False,True,-3.7656781663771937,0.2358558914433802,False
+hf_1326909727,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Maine Coon,False,False,True,-2.9369540732631014,0.2358558914433802,False
+hf_1323657389,mus4towa/cat_breeds_dataset,unknown_breed,cat,Siberian,Persian,False,False,True,-3.659240302618046,0.2358558914433802,False
+hf_1572518714,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,3.4144465516378144,0.2358558914433802,True
+hf_1571728719,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,2.8556948922685383,0.2358558914433802,True
+hf_1571956604,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,False,True,True,2.8328242679560818,0.2358558914433802,True
+hf_1572927681,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,3.8396506851266494,0.2358558914433802,True
+hf_1572210485,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,1.4075647000376506,0.2358558914433802,True
+hf_1573043339,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,4.089828572785156,0.2358558914433802,True
+hf_1572359355,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,False,True,True,3.5080295823136023,0.2358558914433802,True
+hf_1573320283,mus4towa/cat_breeds_dataset,known,cat,Sphynx,Sphynx,True,True,True,3.1997339694458633,0.2358558914433802,True
+hf_1646376790,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-2.0713262746795014,0.2358558914433802,False
+hf_1646300689,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-3.3601664719059197,0.2358558914433802,False
+hf_1648492055,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-2.6710105186812583,0.2358558914433802,False
+hf_1646961446,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-1.8792742869023709,0.2358558914433802,False
+hf_1648710568,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-1.5744259353712884,0.2358558914433802,False
+hf_1646848010,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Maine Coon,False,False,True,-3.2691229779866786,0.2358558914433802,False
+hf_1646183512,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-5.675292864407961,0.2358558914433802,False
+hf_1646460024,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Persian,True,False,True,-0.6272134421243578,0.2358558914433802,False
+hf_1647555206,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-5.686169034236134,0.2358558914433802,False
+hf_1646277118,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Maine Coon,False,False,True,-5.329531180445091,0.2358558914433802,False
+hf_1647898110,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-1.0841767259944943,0.2358558914433802,True
+hf_1646698302,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Maine Coon,False,False,True,-1.3900989844696794,0.2358558914433802,False
+hf_1646525657,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Ragdoll,False,False,True,-2.2271827455571396,0.2358558914433802,False
+hf_1648305460,mus4towa/cat_breeds_dataset,unknown_breed,cat,Turkish Angora,Samoyed,False,False,False,0.2861350178718567,0.35059694945812225,False

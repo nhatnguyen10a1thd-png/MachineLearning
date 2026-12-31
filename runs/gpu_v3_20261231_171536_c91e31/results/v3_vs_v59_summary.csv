@@ -1,0 +1,15 @@
+﻿dataset,scope,n,v59,v3,v59_rate,v3_rate
+fresh_round2_136,known,70,55,62,0.7857,0.8857
+fresh_round2_136,unknown_breed,66,55,65,0.8333,0.9848
+prev_round1_188,known,96,81,82,0.8438,0.8542
+prev_round1_188,unknown_breed,92,68,82,0.7391,0.8913
+combined_external_324,known,166,136,144,0.8193,0.8675
+combined_external_324,unknown_breed,158,123,147,0.7785,0.9304
+ext23_wikimedia,known,9,2,5,0.2222,0.5556
+ext23_wikimedia,unknown_breed,14,11,10,0.7857,0.7143
+prior_test_1249,known,1132,1042,1060,0.9205,0.9364
+prior_test_1249,unknown_breed,95,92,89,0.9684,0.9368
+prior_cats_400,known,371,333,351,0.8976,0.9461
+prior_cats_400,unknown_breed,29,29,26,1.0,0.8966
+prior_dogs_836,known,761,709,709,0.9317,0.9317
+prior_dogs_836,unknown_breed,66,63,63,0.9545,0.9545

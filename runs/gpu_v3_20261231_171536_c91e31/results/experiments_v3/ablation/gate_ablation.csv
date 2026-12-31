@@ -1,0 +1,7 @@
+variant,test_known_accept,test_unknown_reject,ext324_known_accept,ext324_unknown_reject,unseen41_reject,unseen41_rejected_n
+A0_MaxSoftmax,0.6961,0.9789,0.488,0.8101,0.8293,34
+A1_ResNet_Logistic,0.7756,0.9579,0.6084,0.7405,0.7805,32
+A2_ResNet_CLIP,0.8834,0.8842,0.7892,0.7848,0.6098,25
+A3_CatGate_MarginOnly,0.9002,0.9158,0.8313,0.8797,0.7561,31
+A4_CatGate_VisualOnly,0.9417,0.9368,0.8554,0.8228,0.6829,28
+A5_Full_V3_Exported,0.9364,0.9368,0.8675,0.9304,0.8049,33

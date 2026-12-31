@@ -1,0 +1,8 @@
+cv_scheme,method,oof_known_accept,oof_unknown_reject,oof_ext_known_accept,oof_ext_unknown_reject,oof_roc_auc_ext,threshold
+Fixed_CLIP_Baseline,T4_CLIP,0.7858,0.8083,0.7308,0.8083,0.8269,0.487705
+StratifiedGroupKFold_component,V2_MarginOnly_C0.1,0.8463,0.829,0.8333,0.829,0.9072,0.071489
+StratifiedGroupKFold_component,V3_MarginVisual_C1_s2,0.924,0.9067,0.8932,0.9067,0.9531,0.347794
+StratifiedGroupKFold_component,VisualOnly_C1_s2,0.9171,0.8238,0.8291,0.8238,0.9014,-0.125224
+LeaveBreedsOut_norm_breed,V2_MarginOnly_C0.1,0.829,0.7927,0.7991,0.7927,0.8667,0.11114
+LeaveBreedsOut_norm_breed,V3_MarginVisual_C1_s2,0.7945,0.6839,0.7179,0.6839,0.7379,1.020667
+LeaveBreedsOut_norm_breed,VisualOnly_C1_s2,0.5924,0.456,0.453,0.456,0.4111,0.736815

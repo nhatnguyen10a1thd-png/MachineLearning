@@ -1,0 +1,16 @@
+tier,breed,n,datasets,T4_Base_Logistic_rej,T4_Base_Logistic_rate,T4_CLIP_rej,T4_CLIP_rate,V5.9_Integrated_rej,V5.9_Integrated_rate,V2_MarginOnly_rej,V2_MarginOnly_rate,V3_MarginVisual_rej,V3_MarginVisual_rate
+T1_seen_in_v3_fit,exotic shorthair,28,"v2_audit,v3_fresh",19,0.6786,24,0.8571,23,0.8214,25,0.8929,26,0.9286
+T1_seen_in_v3_fit,munchkin,27,"v2_audit,v3_fresh",22,0.8148,23,0.8519,23,0.8519,23,0.8519,26,0.963
+T1_seen_in_v3_fit,scottish fold,41,"prior_test,v2_audit,v3_fresh",29,0.7073,24,0.5854,34,0.8293,35,0.8537,39,0.9512
+T1_seen_in_v3_fit,siberian,31,"v2_audit,v3_fresh",18,0.5806,24,0.7742,17,0.5484,22,0.7097,27,0.871
+T1_seen_in_v3_fit,turkish angora,33,"v2_audit,v3_fresh",32,0.9697,32,0.9697,30,0.9091,32,0.9697,32,0.9697
+T2_unseen_in_clip_labels,balinese,3,prior_test,3,1.0,2,0.6667,3,1.0,2,0.6667,2,0.6667
+T2_unseen_in_clip_labels,burmese,1,prior_test,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+T2_unseen_in_clip_labels,chausie,5,ext23,3,0.6,1,0.2,4,0.8,4,0.8,3,0.6
+T2_unseen_in_clip_labels,ocicat,6,prior_test,4,0.6667,1,0.1667,6,1.0,2,0.3333,5,0.8333
+T2_unseen_in_clip_labels,selkirk rex,10,prior_test,9,0.9,8,0.8,10,1.0,8,0.8,9,0.9
+T3_unseen_not_in_clip_labels,british longhair,3,v2_audit,2,0.6667,2,0.6667,1,0.3333,1,0.3333,2,0.6667
+T3_unseen_not_in_clip_labels,don sphynx,4,ext23,1,0.25,1,0.25,2,0.5,2,0.5,2,0.5
+T3_unseen_not_in_clip_labels,european shorthair,4,prior_test,4,1.0,4,1.0,4,1.0,4,1.0,4,1.0
+T3_unseen_not_in_clip_labels,german rex,2,ext23,2,1.0,2,1.0,2,1.0,2,1.0,2,1.0
+T3_unseen_not_in_clip_labels,lykoi,3,ext23,3,1.0,3,1.0,3,1.0,3,1.0,3,1.0
