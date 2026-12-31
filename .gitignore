@@ -2,7 +2,13 @@
 .venv-petlens/
 __pycache__/
 .ipynb_checkpoints/
-data/
+/data/*
+!/data/appearance/
+/data/appearance/*
+!/data/appearance/images.csv
+!/data/appearance/attributes.csv
+!/data/appearance/processed/
+/data/appearance/processed/images/
 docs/Tailieu/
 .github/modernize/.runtime/
 models/candidates/
