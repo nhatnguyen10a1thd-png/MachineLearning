@@ -1,5 +1,7 @@
 # Nhận diện 37 giống chó mèo và phân đoạn thú cưng bằng học đa nhiệm
 
+> Báo cáo này ghi nhận thí nghiệm phân đoạn trước đây. Demo hiện tại nhận diện giống, đặc điểm ngoại hình và có thể từ chối ảnh ngoài phạm vi. Xem [phương pháp và bộ dữ liệu mới](KE_HOACH_NHAN_DIEN_DAC_DIEM.md) và [bảng đánh giá mới](../results/appearance/metrics.csv).
+
 ## 1. Bài toán
 
 PetLens nhận một ảnh RGB có một con chó hoặc mèo thuộc 37 giống trong Oxford-IIIT Pet. Sản phẩm trả ba dự đoán giống có xác suất cao nhất và một mặt nạ nhị phân để tách thú cưng. Hai đầu ra có thể dùng khi lập danh mục ảnh thú cưng. Mục tiêu chính là **Top-1 Accuracy trên 90%** trên tập test chính thức.

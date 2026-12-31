@@ -1,12 +1,12 @@
 # PetLens
 
-Đồ án học đa nhiệm nhận diện 37 giống chó mèo và tách thú cưng khỏi nền. Hai đầu ra áp dụng Softmax Regression của Buổi 8 và Logistic Regression của Buổi 7. Mô hình đã được huấn luyện trên Google Colab với GPU Tesla T4.
+PetLens dự đoán 37 giống chó mèo, dáng tai, độ dài lông và mảng lông trắng. Mô hình học từ ảnh Oxford-IIIT Pet và dùng thêm ảnh Wikimedia Commons để học cách từ chối ảnh ngoài phạm vi.
 
-**Kết quả test với ResNet-50 + ResNet-101** đạt 94,11% Accuracy (3.453/3.669 ảnh), 93,99% Macro-F1 và 96,48% IoU vùng thú cưng. [Xem báo cáo](docs/BAO_CAO.md)
+Ảnh qua bước kiểm tra phạm vi sẽ có ba dự đoán giống. Mỗi đặc điểm có thể hiện “Chưa đủ chắc”. Nếu PetLens từ chối ảnh, ứng dụng chỉ hiện thông báo. [Kết quả đo](results/appearance/metrics.csv) · [Dữ liệu và cách đánh giá](docs/KE_HOACH_NHAN_DIEN_DAC_DIEM.md)
 
 ## Chạy demo trên Windows
 
-Hai checkpoint `models/clean.pt` và `models/deep.pt` được lưu bằng Git LFS. Khi lấy dự án từ GitHub, cài Git LFS trước khi clone hoặc chạy `git lfs pull` trong thư mục dự án đã clone để tải checkpoint.
+Demo dùng `models/clean.pt` (ResNet-50, Git LFS) và `models/appearance/heads.npz` (các bộ phân loại và ngưỡng). Khi lấy dự án từ GitHub, cài Git LFS trước khi clone hoặc chạy `git lfs pull` trong thư mục đã clone.
 
 Tại thư mục dự án, chạy lệnh dưới đây nếu Python hiện tại đã có các gói trong [requirements.txt](requirements.txt).
 
@@ -24,14 +24,33 @@ python -m venv .venv-petlens
 
 Mở [PetLens trên máy](http://127.0.0.1:5000). Chọn ảnh mẫu hoặc tải ảnh JPG, PNG, WebP dưới 12 MB và tối đa 25 megapixel. Ảnh được xử lý trong bộ nhớ trên máy. Dùng Ctrl+C để dừng máy chủ.
 
-Khi chuyển demo sang máy khác, mang theo [app.py](app.py), [petlens/](petlens), [requirements.txt](requirements.txt), [models/](models) và [results/](results) từ cùng bản dự án. [selected.json](results/selected.json) liệt kê các checkpoint mà demo sẽ tải.
+Khi chuyển demo sang máy khác, mang theo [app.py](app.py), [petlens/](petlens), [requirements.txt](requirements.txt), hai tệp trọng số trên, [danh sách mẫu](results/examples.csv) và [ảnh mẫu](results/examples).
+
+## Dữ liệu và huấn luyện bản ngoại hình
+
+1. Kiểm tra [ảnh đầu vào](data/appearance/images.csv) và [nhãn theo từng ảnh](data/appearance/attributes.csv). Chọn một `image_id` để truy vết ảnh qua từng bước.
+2. Chạy các lệnh sau trong thư mục dự án. Lệnh đầu tải các ảnh còn thiếu. Lệnh thứ hai dùng GPU nếu có, hoặc chạy trên CPU. Lệnh cuối huấn luyện lại, ghi trọng số và các bảng kết quả.
+
+```powershell
+python -m petlens.prepare_appearance --download
+python -m petlens.prepare_appearance
+python -m petlens.train_appearance
+```
+
+3. Mở [bảng đối soát](data/appearance/processed/manifest.csv) để lấy đường dẫn PNG 256 × 256, thông tin ảnh gốc và lỗi. Các tệp `data/appearance/features/{train,val,test}.npz` chứa ID, ma trận `X` và điểm `max_breed_score` sau bước huấn luyện. [Cấu hình đã chọn](results/appearance/selection.json) · [Dự đoán từng ảnh](results/appearance/predictions.csv)
+
+Để chạy trên Colab, mở [PetLens_Appearance.ipynb](notebooks/PetLens_Appearance.ipynb), chọn GPU T4 và tải lên `data/petlens-input.zip` khi được hỏi. Có thể tạo lại gói từ thư mục dự án với lệnh dưới đây.
+
+```powershell
+python -m petlens.prepare_appearance --pack
+```
 
 ## Cấu trúc dự án
 
 | Vị trí | Nội dung |
 | --- | --- |
 | [app.py](app.py), [petlens/](petlens) | Điểm chạy demo, mã huấn luyện và đánh giá, giao diện Flask trong petlens/templates và petlens/static |
-| [notebooks/](notebooks) | Ba notebook độc lập cho Colab, từ khảo sát dữ liệu đến huấn luyện đầy đủ |
+| [notebooks/](notebooks) | Notebook ngoại hình và ba notebook thí nghiệm trước đây |
 | [docs/](docs) | [Báo cáo](docs/BAO_CAO.md), [rubric](docs/RUBRIC_CHAM_DIEM.md) và [quy trình](docs/Quy_trinh_thuc_hien_de_tai_hoc_may.md). Tài liệu học tập được lưu cục bộ trong `docs/Tailieu/`. |
 | [data/](data) | Nhãn gốc và dữ liệu Oxford-IIIT Pet tải về khi huấn luyện |
 | [models/](models) | Checkpoint dùng cho demo và trọng số đối chiếu Logistic/Softmax |
@@ -70,19 +89,19 @@ Trong vòng lặp train, gradient thay đổi W và b. Validation chỉ so sánh
 | Buổi 7 · Logistic Regression, IoU vùng thú cưng | 92,06% | 92,88% |
 | Buổi 8 · Softmax Regression, Accuracy giống | 92,61% | 92,40% |
 
-Hai bản dùng chung ResNet-50 cố định để trích đặc trưng. Phần tự viết gồm xác suất, hàm mất mát, gradient, cập nhật W và b, chọn epoch và dự đoán. Phần thư viện dùng `LogisticRegression.fit` với L-BFGS. Mạng đa nhiệm của ứng dụng được huấn luyện riêng bằng PyTorch.
+Hai bản dùng chung ResNet-50 cố định để trích đặc trưng. Phần tự viết gồm xác suất, hàm mất mát, gradient, cập nhật W và b, chọn epoch và dự đoán. Phần thư viện dùng `LogisticRegression.fit` với L-BFGS. Mạng đa nhiệm của thí nghiệm phân đoạn được huấn luyện riêng bằng PyTorch.
 
 Ô **Xem dữ liệu huấn luyện Logistic và Softmax** hiển thị ID ảnh, các cột đặc trưng và nhãn thật. Em có thể đổi dòng hoặc cột trong ô để xem thêm dữ liệu. Phần học trên ảnh dùng CuPy và CUDA có sẵn trong phiên Colab T4 đã thử. Scikit-learn chạy trên CPU của Colab.
 
 [Bảng đối chiếu](results/compare/test.csv) · [Từng ảnh](results/compare/predictions.csv) · [Đường loss](results/compare/learning.png) · [Ví dụ tách nền](results/compare/examples.png) · [Bốn bộ trọng số](models/compare)
 
-![Giao diện PetLens](results/demo.png)
+![Giao diện thí nghiệm phân đoạn trước đây](results/demo.png)
 
-## Huấn luyện lại bằng GPU
+## Huấn luyện lại thí nghiệm đa nhiệm có phân đoạn
 
 1. Vào [Google Colab](https://colab.research.google.com/), chọn **File → Upload notebook** và mở [Pet37_Colab.ipynb](notebooks/Pet37_Colab.ipynb).
 2. Chọn **Runtime → Change runtime type → T4 GPU** rồi **Run all**. Notebook có đủ mã nguồn, dùng PyTorch CUDA cài sẵn trong Colab và tải bộ dữ liệu tự động.
-3. Ô cuối tải xuống `pet37.zip`. Lưu vào thư mục riêng cho từng lần chạy để giữ các kết quả cũ. Dùng cặp thư mục `models` và `results` của cùng một lần chạy khi đổi mô hình demo.
+3. Ô cuối tải xuống `pet37.zip`. Lưu vào thư mục riêng cho từng lần chạy. Khi thay `clean.pt`, cần tạo lại đặc trưng và huấn luyện lại các bộ phân loại ngoại hình.
 
 ## Đọc mã và kết quả
 
@@ -114,4 +133,4 @@ python -m petlens.figures
 
 Lệnh đầu kiểm chứng một bước Logistic và Softmax trên ví dụ tính tay. Lệnh cuối vẽ lại biểu đồ từ CSV hiện có.
 
-Giá trị Accuracy là tỷ lệ đoán đúng giống ở vị trí đầu tiên. IoU tính riêng cho vùng thú cưng, lấy trung bình trên ảnh và bỏ qua điểm ảnh có nhãn 3. Xác suất trên giao diện thể hiện mức ưu tiên trong 37 giống đã học. Ảnh giống lai, giống mới hoặc nhiều thú cưng nằm ngoài phạm vi đánh giá.
+Giá trị Accuracy là tỷ lệ đoán đúng giống ở vị trí đầu tiên. IoU của thí nghiệm phân đoạn tính riêng cho vùng thú cưng, lấy trung bình trên ảnh và bỏ qua điểm ảnh có nhãn 3. Xác suất trên giao diện thể hiện mức ưu tiên trong 37 giống đã học. Bộ kiểm tra phạm vi được đánh giá thêm trên ảnh giống lai, giống mới và ảnh không có chó mèo. Phạm vi của demo là một thú cưng chính trong ảnh.
