@@ -35,7 +35,7 @@ def load_clip():
 
 @torch.inference_mode()
 def encode_clip(model, tensors):
-    return model.encode_image(torch.stack(tensors), normalize=True).numpy()
+    return model.encode_image(torch.stack(tensors).to(next(model.parameters()).device), normalize=True).cpu().numpy()
 
 
 @torch.inference_mode()
@@ -44,8 +44,8 @@ def text_vectors(model, labels):
 
     templates = ["a photo of a {}.", "a close-up photo of a {}.", "a photo of the pet {}."]
     tokens = open_clip.tokenize([t.format(label) for t in templates for label in labels])
-    vectors = torch.cat([model.encode_text(b, normalize=True) for b in tokens.split(32)])
-    return unit_vectors(vectors.reshape(len(templates), len(labels), -1).mean(0).numpy())
+    vectors = torch.cat([model.encode_text(b.to(next(model.parameters()).device), normalize=True) for b in tokens.split(32)])
+    return unit_vectors(vectors.reshape(len(templates), len(labels), -1).mean(0).cpu().numpy())
 
 
 def thresholds(scores, cat, scope):

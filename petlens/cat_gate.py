@@ -1,5 +1,6 @@
 """Huấn luyện bộ lọc mèo từ đặc trưng đóng băng, giữ nguyên nhánh chó."""
 import hashlib
+import os
 from pathlib import Path
 
 import numpy as np
@@ -10,7 +11,7 @@ from torchvision.transforms.functional import pil_to_tensor
 
 from .appearance import DATA, unit_vectors
 
-SIGLIP = DATA.parent / "cat_extra/siglip2"
+SIGLIP = Path(os.environ.get("PETLENS_SIGLIP", DATA.parent / "cat_extra/siglip2"))
 
 
 def load_siglip():
@@ -25,7 +26,7 @@ def prepare_cat(image):
 
 @torch.inference_mode()
 def encode_cat(model, tensors):
-    features = model.get_image_features(pixel_values=torch.stack(tensors).float() / 127.5 - 1)
+    features = model.get_image_features(pixel_values=torch.stack(tensors).to(next(model.parameters()).device).float() / 127.5 - 1)
     return torch.nn.functional.normalize(features, dim=1).cpu().numpy()
 
 
@@ -36,9 +37,9 @@ def describe(model, labels):
     templates = ["a photo of a {}.", "a close-up photo of a {}.", "a photo of the pet {}."]
     texts = [t.format(n.lower()) for t in templates for n in labels]
     tokens = tokenizer(texts, padding="max_length", max_length=64, truncation=True, return_tensors="pt")
-    vectors = [model.get_text_features(input_ids=batch) for batch in tokens.input_ids.split(16)]
+    vectors = [model.get_text_features(input_ids=batch.to(next(model.parameters()).device)) for batch in tokens.input_ids.split(16)]
     z = torch.nn.functional.normalize(torch.cat(vectors), dim=1)
-    return unit_vectors(z.reshape(len(templates), len(labels), -1).mean(0).numpy())
+    return unit_vectors(z.reshape(len(templates), len(labels), -1).mean(0).cpu().numpy())
 
 
 def training_rows(run, manifest):
@@ -86,7 +87,34 @@ def signals(old_score, clip, sig, text):
     return np.column_stack([old_score, gap]), np.column_stack([clip, sig])
 
 
+def margin_features(old_score, clip, sig, weights):
+    """So độ khớp 12 giống mèo trong Oxford với các mô tả ngoài phạm vi."""
+    a = clip @ weights["clip_text"][weights["cat_labels"]].T
+    b = sig @ weights["cat_text"].T
+
+    def margin(scores):
+        return scores[:, :12].max(1) - scores[:, 12:].max(1)
+
+    def normalize(scores):
+        return (scores - scores.mean(1, keepdims=True)) / np.maximum(scores.std(1, keepdims=True), 1e-7)
+
+    joint = normalize(a) + normalize(b)
+    # Sáu mô tả cuối là kiểu lông hoặc mèo nhà, có thể đúng với cả giống quen.
+    agreement = a[:, :12].argmax(1) == b[:, :12].argmax(1)
+    return np.column_stack([margin(b), margin(a), margin(joint), old_score,
+                            joint[:, :12].max(1), joint[:, 12:].max(1),
+                            margin(b[:, :-6]), margin(a[:, :-6]), margin(joint[:, :-6]),
+                            agreement])
+
+
 def cat_score(old_score, clip, sig, weights):
+    if "cat_margin_w" in weights:
+        values = margin_features(old_score, clip, sig, weights)
+        scores = values @ weights["cat_margin_w"] + weights["cat_b"]
+        if "cat_image_w" in weights:
+            vectors = np.column_stack([clip, sig])
+            scores += unit_vectors(vectors - weights["cat_center"]) @ weights["cat_image_w"]
+        return scores
     pair, vectors = signals(old_score, clip, sig, weights["cat_text"])
     features = np.column_stack([(pair - weights["cat_mean"]) / weights["cat_scale"],
                                 .5 * unit_vectors(vectors - weights["cat_center"])])
@@ -130,6 +158,17 @@ def fit(rows, old_score, clip, sig, text, labels):
     return gate
 
 
+def extract_images(rows, siglip):
+    batches = []
+    for start in range(0, len(rows), 16):
+        images = []
+        for path in rows.raw_path.iloc[start:start+16]:
+            with Image.open(path) as im:
+                images.append(prepare_cat(im))
+        batches.append(encode_cat(siglip, images))
+    return np.concatenate(batches)
+
+
 def main():
     import argparse
     import shutil
@@ -159,14 +198,7 @@ def main():
     probabilities, old_score, _, _ = predict_batch(features, weights, clip)
     siglip = load_siglip()
     text = describe(siglip, [s for s in labels if s.endswith(" cat")])
-    batches = []
-    for start in range(0, len(rows), 16):
-        images = []
-        for path in rows.raw_path.iloc[start:start+16]:
-            with Image.open(path) as im:
-                images.append(prepare_cat(im))
-        batches.append(encode_cat(siglip, images))
-    sig = np.concatenate(batches)
+    sig = extract_images(rows, siglip)
     gate = fit(rows, old_score, clip, sig, text, mask)
     weights.update(gate)
     selected = route(probabilities.argmax(1), clip, weights)

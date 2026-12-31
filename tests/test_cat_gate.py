@@ -4,9 +4,16 @@ import pandas as pd
 
 from petlens.appearance import TRAITS, predict_batch
 from petlens.cat_gate import cat_score, cutoff, fit, route
+from petlens.gate_study import audit, train
 
 
 class CatGateTests(unittest.TestCase):
+    def test_study_rejects_test_before_reading_features(self):
+        rows = pd.DataFrame([dict(image_id="a", species="cat", role="test", scope="known",
+                                  breed="A", source="Oxford", component="a")])
+        with self.assertRaisesRegex(ValueError, "role"):
+            train(rows, None, None, None, {}, None, None, None)
+
     def test_held_out_rows_rejected(self):
         rows = pd.DataFrame(dict(species=["cat"], role=["test"], image_id=["a"], scope=["known"]))
         with self.assertRaises(ValueError):
@@ -60,3 +67,21 @@ class CatGateTests(unittest.TestCase):
             np.testing.assert_array_equal(old[i][~selected], current[i][~selected])
         for name in TRAITS:
             np.testing.assert_array_equal(old[3][name], current[3][name])
+
+        w["names"] = np.arange(13).astype(str)
+        rows = pd.DataFrame(dict(image_id=list("abcd"), source="test", breed="A",
+                                 species=["dog", "dog", "cat", ""],
+                                 scope=["known", "mixed", "unknown_breed", "non_pet"]))
+        report, metrics = audit(rows, features, clip, np.eye(13)[:1], w)
+        np.testing.assert_array_equal(report.cat_route, selected)
+        self.assertEqual(metrics["known_total"], 1)
+        self.assertEqual(metrics["novel_total"], 1)
+        self.assertEqual(metrics["dogs_changed"], 0)
+        self.assertTrue(metrics["meets_goals"])
+        with self.assertRaises(ValueError):
+            audit(rows, features, clip, np.eye(13)[:2], w)
+        rows.loc[2, "species"] = "dog"
+        report2, metrics = audit(rows, features, clip, np.eye(13)[:1], w)
+        np.testing.assert_array_equal(report.accepted, report2.accepted)
+        self.assertEqual(metrics["dogs_changed"], 1)
+        self.assertFalse(metrics["meets_goals"])
