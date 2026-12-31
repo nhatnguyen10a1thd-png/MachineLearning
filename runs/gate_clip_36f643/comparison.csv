@@ -1,0 +1,13 @@
+model,species,metric,hits,total,percent
+T4,all,accept_known,878,1132,77.5618
+T4,all,reject_unknown_breed,91,95,95.7895
+T4,dog,accept_known,617,761,81.0775
+T4,dog,reject_unknown_breed,65,66,98.4848
+T4,cat,accept_known,261,371,70.3504
+T4,cat,reject_unknown_breed,26,29,89.6552
+T4 + CLIP,all,accept_known,1000,1132,88.3392
+T4 + CLIP,all,reject_unknown_breed,84,95,88.4211
+T4 + CLIP,dog,accept_known,709,761,93.1669
+T4 + CLIP,dog,reject_unknown_breed,63,66,95.4545
+T4 + CLIP,cat,accept_known,291,371,78.4367
+T4 + CLIP,cat,reject_unknown_breed,21,29,72.4138

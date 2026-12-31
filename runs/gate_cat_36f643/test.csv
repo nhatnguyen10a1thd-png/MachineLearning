@@ -1,0 +1,1250 @@
+﻿image_id,source,scope,breed,prediction,score,threshold,accepted,species,cat_route,before
+Abyssinian_103,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.163274037713795,0.8158261211570543,True,cat,True,True
+Abyssinian_116,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.6466638510403495,0.8158261211570543,True,cat,True,True
+Abyssinian_119,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.7597498710571986,0.8158261211570543,True,cat,True,True
+Abyssinian_133,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.21039426475093337,0.8158261211570543,False,cat,True,False
+Abyssinian_137,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.9229391797324782,0.8158261211570543,True,cat,True,False
+Abyssinian_138,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.2451228529967884,0.8158261211570543,True,cat,True,True
+Abyssinian_140,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.424626916152759,0.8158261211570543,True,cat,True,True
+Abyssinian_142,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.342692556990298,0.8158261211570543,True,cat,True,True
+Abyssinian_145,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,4.389388211064521,0.8158261211570543,True,cat,True,True
+Abyssinian_146,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.1556126983305923,0.8158261211570543,True,cat,True,False
+Abyssinian_151,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.2738640519541633,0.8158261211570543,True,cat,True,True
+Abyssinian_153,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.43389713764190674,0.4877055287361145,False,cat,False,False
+Abyssinian_157,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.6564341838951124,0.8158261211570543,True,cat,True,True
+Abyssinian_158,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.3131949493632935,0.8158261211570543,True,cat,True,False
+Abyssinian_165,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.170089371836709,0.8158261211570543,True,cat,True,True
+Abyssinian_182,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.00035415225841539666,0.8158261211570543,False,cat,True,False
+Abyssinian_183,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.9967404826233623,0.8158261211570543,True,cat,True,True
+Abyssinian_2,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.2729444448088443,0.8158261211570543,True,cat,True,True
+Abyssinian_215,Oxford-IIIT Pet,known,Abyssinian,Ragdoll,-0.6009650859497229,0.8158261211570543,False,cat,True,False
+Abyssinian_22,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,3.7392086996008613,0.8158261211570543,True,cat,True,True
+Abyssinian_43,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.870349347870924,0.8158261211570543,True,cat,True,True
+Abyssinian_45,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,3.069434701571054,0.8158261211570543,True,cat,True,True
+Abyssinian_5,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.313316237663796,0.8158261211570543,True,cat,True,True
+Abyssinian_57,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,0.14451223182518858,0.8158261211570543,False,cat,True,False
+Abyssinian_62,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,3.6339102139587673,0.8158261211570543,True,cat,True,True
+Abyssinian_79,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,-0.9393907851086212,0.8158261211570543,False,cat,True,True
+Abyssinian_84,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,2.2397089142430806,0.8158261211570543,True,cat,True,True
+Abyssinian_87,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,1.57862109657829,0.8158261211570543,True,cat,True,True
+Abyssinian_99,Oxford-IIIT Pet,known,Abyssinian,Abyssinian,3.7260497904276755,0.8158261211570543,True,cat,True,True
+Bengal_103,Oxford-IIIT Pet,known,Bengal,Bengal,1.833893687611935,0.8158261211570543,True,cat,True,True
+Bengal_128,Oxford-IIIT Pet,known,Bengal,Bengal,0.9998692152162605,0.8158261211570543,True,cat,True,True
+Bengal_133,Oxford-IIIT Pet,known,Bengal,Bengal,-0.33729236452239064,0.8158261211570543,False,cat,True,False
+Bengal_137,Oxford-IIIT Pet,known,Bengal,Bengal,0.9991349720193814,0.8158261211570543,True,cat,True,False
+Bengal_138,Oxford-IIIT Pet,known,Bengal,Bengal,0.6541078994999119,0.8158261211570543,False,cat,True,False
+Bengal_149,Oxford-IIIT Pet,known,Bengal,Bengal,0.9714958500368545,0.8158261211570543,True,cat,True,False
+Bengal_158,Oxford-IIIT Pet,known,Bengal,Bengal,0.9864868735514569,0.8158261211570543,True,cat,True,False
+Bengal_160,Oxford-IIIT Pet,known,Bengal,Bengal,0.9257471525921368,0.8158261211570543,True,cat,True,False
+Bengal_161,Oxford-IIIT Pet,known,Bengal,Bengal,1.9534832928242833,0.8158261211570543,True,cat,True,False
+Bengal_165,Oxford-IIIT Pet,known,Bengal,Bengal,-0.4695696988924194,0.8158261211570543,False,cat,True,False
+Bengal_173,Oxford-IIIT Pet,known,Bengal,Bengal,1.6594567611453614,0.8158261211570543,True,cat,True,False
+Bengal_180,Oxford-IIIT Pet,known,Bengal,Bengal,2.504185232668057,0.8158261211570543,True,cat,True,False
+Bengal_188,Oxford-IIIT Pet,known,Bengal,Bengal,1.4991707720109684,0.8158261211570543,True,cat,True,True
+Bengal_191,Oxford-IIIT Pet,known,Bengal,Bengal,3.1213650313225654,0.8158261211570543,True,cat,True,True
+Bengal_192,Oxford-IIIT Pet,known,Bengal,Bengal,1.6121654110119927,0.8158261211570543,True,cat,True,False
+Bengal_193,Oxford-IIIT Pet,known,Bengal,Egyptian Mau,2.4052356748957067,0.8158261211570543,True,cat,True,True
+Bengal_200,Oxford-IIIT Pet,known,Bengal,Bengal,2.7744134848663338,0.8158261211570543,True,cat,True,True
+Bengal_35,Oxford-IIIT Pet,known,Bengal,Bengal,3.259083617139254,0.8158261211570543,True,cat,True,False
+Bengal_4,Oxford-IIIT Pet,known,Bengal,Bengal,3.698461870872422,0.8158261211570543,True,cat,True,True
+Bengal_50,Oxford-IIIT Pet,known,Bengal,Bengal,1.2612782387012524,0.8158261211570543,True,cat,True,False
+Bengal_57,Oxford-IIIT Pet,known,Bengal,Bengal,5.205538553936995,0.8158261211570543,True,cat,True,True
+Bengal_62,Oxford-IIIT Pet,known,Bengal,Bengal,1.8553000975985825,0.8158261211570543,True,cat,True,True
+Bengal_65,Oxford-IIIT Pet,known,Bengal,Bengal,3.4915195637521697,0.8158261211570543,True,cat,True,True
+Bengal_74,Oxford-IIIT Pet,known,Bengal,Bengal,0.5709685000461533,0.8158261211570543,False,cat,True,False
+Bengal_75,Oxford-IIIT Pet,known,Bengal,Bengal,1.486380541161916,0.8158261211570543,True,cat,True,True
+Bengal_77,Oxford-IIIT Pet,known,Bengal,Bengal,0.8493744332724148,0.8158261211570543,True,cat,True,False
+Bengal_84,Oxford-IIIT Pet,known,Bengal,Bengal,3.404666465974013,0.8158261211570543,True,cat,True,False
+Bengal_86,Oxford-IIIT Pet,known,Bengal,Bengal,1.83289196177945,0.8158261211570543,True,cat,True,True
+Bengal_89,Oxford-IIIT Pet,known,Bengal,Bengal,2.2749011268346444,0.8158261211570543,True,cat,True,False
+Bengal_9,Oxford-IIIT Pet,known,Bengal,Abyssinian,2.450596899329747,0.8158261211570543,True,cat,True,True
+Birman_1,Oxford-IIIT Pet,known,Birman,Ragdoll,2.1021392062643023,0.8158261211570543,True,cat,True,True
+Birman_107,Oxford-IIIT Pet,known,Birman,Birman,2.6567033319269027,0.8158261211570543,True,cat,True,True
+Birman_109,Oxford-IIIT Pet,known,Birman,Birman,3.295653686746423,0.8158261211570543,True,cat,True,True
+Birman_116,Oxford-IIIT Pet,known,Birman,Birman,2.7522260215910195,0.8158261211570543,True,cat,True,True
+Birman_147,Oxford-IIIT Pet,known,Birman,Birman,3.201606269002082,0.8158261211570543,True,cat,True,True
+Birman_149,Oxford-IIIT Pet,known,Birman,Birman,3.036659237358128,0.8158261211570543,True,cat,True,True
+Birman_151,Oxford-IIIT Pet,known,Birman,Birman,3.3049358563551023,0.8158261211570543,True,cat,True,True
+Birman_152,Oxford-IIIT Pet,known,Birman,Birman,3.081488387213244,0.8158261211570543,True,cat,True,True
+Birman_155,Oxford-IIIT Pet,known,Birman,Birman,3.083246290093869,0.8158261211570543,True,cat,True,True
+Birman_16,Oxford-IIIT Pet,known,Birman,Birman,2.429280334467357,0.8158261211570543,True,cat,True,True
+Birman_160,Oxford-IIIT Pet,known,Birman,Birman,1.9723780729643472,0.8158261211570543,True,cat,True,True
+Birman_162,Oxford-IIIT Pet,known,Birman,Birman,2.3052508420064273,0.8158261211570543,True,cat,True,True
+Birman_164,Oxford-IIIT Pet,known,Birman,Birman,3.459713555091932,0.8158261211570543,True,cat,True,True
+Birman_174,Oxford-IIIT Pet,known,Birman,Birman,3.9414545365818623,0.8158261211570543,True,cat,True,True
+Birman_176,Oxford-IIIT Pet,known,Birman,Birman,2.5264387235877646,0.8158261211570543,True,cat,True,True
+Birman_185,Oxford-IIIT Pet,known,Birman,Birman,5.093268077987357,0.8158261211570543,True,cat,True,True
+Birman_20,Oxford-IIIT Pet,known,Birman,Birman,3.1387672058431044,0.8158261211570543,True,cat,True,True
+Birman_39,Oxford-IIIT Pet,known,Birman,Birman,4.474199313657401,0.8158261211570543,True,cat,True,True
+Birman_46,Oxford-IIIT Pet,known,Birman,Birman,3.7659577742486965,0.8158261211570543,True,cat,True,True
+Birman_54,Oxford-IIIT Pet,known,Birman,Birman,2.89622555655133,0.8158261211570543,True,cat,True,True
+Birman_57,Oxford-IIIT Pet,known,Birman,Birman,1.72528165738158,0.8158261211570543,True,cat,True,True
+Birman_63,Oxford-IIIT Pet,known,Birman,Birman,1.6345472805407248,0.8158261211570543,True,cat,True,True
+Birman_66,Oxford-IIIT Pet,known,Birman,Birman,0.8792928667244431,0.8158261211570543,True,cat,True,True
+Birman_67,Oxford-IIIT Pet,known,Birman,Birman,4.386761304216894,0.8158261211570543,True,cat,True,True
+Birman_76,Oxford-IIIT Pet,known,Birman,Birman,3.1444642363334525,0.8158261211570543,True,cat,True,True
+Birman_83,Oxford-IIIT Pet,known,Birman,Birman,3.5342331708323487,0.8158261211570543,True,cat,True,True
+Birman_89,Oxford-IIIT Pet,known,Birman,Birman,2.11808823072428,0.8158261211570543,True,cat,True,True
+Birman_9,Oxford-IIIT Pet,known,Birman,Birman,2.6231078235005505,0.8158261211570543,True,cat,True,True
+Birman_94,Oxford-IIIT Pet,known,Birman,Ragdoll,0.5403841526812734,0.8158261211570543,False,cat,True,False
+Birman_96,Oxford-IIIT Pet,known,Birman,Birman,1.9200325554992306,0.8158261211570543,True,cat,True,True
+Bombay_105,Oxford-IIIT Pet,known,Bombay,Bombay,4.348637491477179,0.8158261211570543,True,cat,True,True
+Bombay_107,Oxford-IIIT Pet,known,Bombay,Bombay,4.623002703586521,0.8158261211570543,True,cat,True,True
+Bombay_109,Oxford-IIIT Pet,known,Bombay,Bombay,4.726551100302643,0.8158261211570543,True,cat,True,True
+Bombay_110,Oxford-IIIT Pet,known,Bombay,Bombay,4.569706227105359,0.8158261211570543,True,cat,True,True
+Bombay_112,Oxford-IIIT Pet,known,Bombay,Bombay,3.713736764842667,0.8158261211570543,True,cat,True,True
+Bombay_115,Oxford-IIIT Pet,known,Bombay,Bombay,2.9850397261413475,0.8158261211570543,True,cat,True,True
+Bombay_117,Oxford-IIIT Pet,known,Bombay,Bombay,3.7080177517628443,0.8158261211570543,True,cat,True,True
+Bombay_122,Oxford-IIIT Pet,known,Bombay,Bombay,2.2099859502195307,0.8158261211570543,True,cat,True,False
+Bombay_125,Oxford-IIIT Pet,known,Bombay,Bombay,5.033835406515381,0.8158261211570543,True,cat,True,True
+Bombay_131,Oxford-IIIT Pet,known,Bombay,Bombay,3.2786721429346675,0.8158261211570543,True,cat,True,True
+Bombay_132,Oxford-IIIT Pet,known,Bombay,Bombay,4.00106328786812,0.8158261211570543,True,cat,True,True
+Bombay_16,Oxford-IIIT Pet,known,Bombay,Bombay,4.534621797759517,0.8158261211570543,True,cat,True,True
+Bombay_164,Oxford-IIIT Pet,known,Bombay,Bombay,4.058981767205228,0.8158261211570543,True,cat,True,True
+Bombay_178,Oxford-IIIT Pet,known,Bombay,Bombay,4.331469056975672,0.8158261211570543,True,cat,True,True
+Bombay_188,Oxford-IIIT Pet,known,Bombay,Bombay,3.1293394649644926,0.8158261211570543,True,cat,True,True
+Bombay_19,Oxford-IIIT Pet,known,Bombay,Bombay,3.9619606532294687,0.8158261211570543,True,cat,True,True
+Bombay_191,Oxford-IIIT Pet,known,Bombay,Bombay,3.0811876121687805,0.8158261211570543,True,cat,True,True
+Bombay_198,Oxford-IIIT Pet,known,Bombay,Bombay,4.332922854328392,0.8158261211570543,True,cat,True,True
+Bombay_215,Oxford-IIIT Pet,known,Bombay,Bombay,2.4029757172651443,0.8158261211570543,True,cat,True,True
+Bombay_24,Oxford-IIIT Pet,known,Bombay,Bombay,4.101362465764639,0.8158261211570543,True,cat,True,True
+Bombay_25,Oxford-IIIT Pet,known,Bombay,Bombay,0.8647016382068436,0.8158261211570543,True,cat,True,True
+Bombay_33,Oxford-IIIT Pet,known,Bombay,Bombay,1.8785088472966613,0.8158261211570543,True,cat,True,True
+Bombay_40,Oxford-IIIT Pet,known,Bombay,Bombay,4.432159637470355,0.8158261211570543,True,cat,True,True
+Bombay_41,Oxford-IIIT Pet,known,Bombay,Bombay,4.939500364234181,0.8158261211570543,True,cat,True,True
+Bombay_42,Oxford-IIIT Pet,known,Bombay,Bombay,3.377065613004197,0.8158261211570543,True,cat,True,True
+Bombay_5,Oxford-IIIT Pet,known,Bombay,Bombay,3.485247620683788,0.8158261211570543,True,cat,True,True
+Bombay_72,Oxford-IIIT Pet,known,Bombay,Bombay,3.6399830804373043,0.8158261211570543,True,cat,True,True
+Bombay_87,Oxford-IIIT Pet,known,Bombay,Bombay,4.6930670344661625,0.8158261211570543,True,cat,True,True
+British_Shorthair_114,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,4.449142943787445,0.8158261211570543,True,cat,True,True
+British_Shorthair_116,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.8801605304807474,0.8158261211570543,True,cat,True,True
+British_Shorthair_117,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.410538152134528,0.8158261211570543,True,cat,True,True
+British_Shorthair_134,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.488881389182017,0.8158261211570543,True,cat,True,True
+British_Shorthair_157,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.1673797587334946,0.8158261211570543,True,cat,True,True
+British_Shorthair_164,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,5.070058515542753,0.8158261211570543,True,cat,True,True
+British_Shorthair_170,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.025962768474109,0.8158261211570543,True,cat,True,True
+British_Shorthair_175,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.530598379033642,0.8158261211570543,True,cat,True,True
+British_Shorthair_188,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.038312879752519,0.8158261211570543,True,cat,True,True
+British_Shorthair_193,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.327533061339028,0.8158261211570543,True,cat,True,True
+British_Shorthair_197,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.180750243016324,0.8158261211570543,True,cat,True,True
+British_Shorthair_199,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.0320963831910674,0.8158261211570543,True,cat,True,True
+British_Shorthair_201,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.7060071307065476,0.8158261211570543,True,cat,True,True
+British_Shorthair_210,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.147631205803825,0.8158261211570543,True,cat,True,True
+British_Shorthair_218,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.3959914522611325,0.8158261211570543,True,cat,True,True
+British_Shorthair_223,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.3216855172759505,0.8158261211570543,True,cat,True,False
+British_Shorthair_25,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,4.194637694774638,0.8158261211570543,True,cat,True,True
+British_Shorthair_26,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.512255832586066,0.8158261211570543,True,cat,True,True
+British_Shorthair_275,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.814088017759838,0.8158261211570543,True,cat,True,True
+British_Shorthair_277,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.6938287732202626,0.8158261211570543,True,cat,True,True
+British_Shorthair_29,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.2440017821213143,0.8158261211570543,True,cat,True,True
+British_Shorthair_3,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.672987420665144,0.8158261211570543,True,cat,True,True
+British_Shorthair_37,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,1.7134083050872975,0.8158261211570543,True,cat,True,True
+British_Shorthair_53,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.6484108974603,0.8158261211570543,True,cat,True,False
+British_Shorthair_54,Oxford-IIIT Pet,known,British Shorthair,Ragdoll,1.7043247166262026,0.8158261211570543,True,cat,True,False
+British_Shorthair_72,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.5201741277801215,0.8158261211570543,True,cat,True,True
+British_Shorthair_77,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,2.865875389672099,0.8158261211570543,True,cat,True,True
+British_Shorthair_84,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,3.463498943773369,0.8158261211570543,True,cat,True,True
+British_Shorthair_87,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,4.300871050094534,0.8158261211570543,True,cat,True,False
+British_Shorthair_88,Oxford-IIIT Pet,known,British Shorthair,British Shorthair,4.218464674687891,0.8158261211570543,True,cat,True,False
+Egyptian_Mau_10,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,4.4867601258179235,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_107,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,4.48713750117768,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_115,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,0.3093222490162113,0.8158261211570543,False,cat,True,False
+Egyptian_Mau_132,Oxford-IIIT Pet,known,Egyptian Mau,Russian Blue,2.604532671230507,0.8158261211570543,True,cat,True,False
+Egyptian_Mau_133,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.258403173649884,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_134,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,4.012798259646182,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_153,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.711895341677418,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_157,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,1.606889404697213,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_175,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,1.8258251480255336,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_184,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,1.2847957845029905,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_197,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,2.4899793853970795,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_20,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,0.34683124574147417,0.8158261211570543,False,cat,True,False
+Egyptian_Mau_201,Oxford-IIIT Pet,known,Egyptian Mau,Russian Blue,2.087848857643828,0.8158261211570543,True,cat,True,False
+Egyptian_Mau_204,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.2438716855344287,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_26,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.0766954659662322,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_35,Oxford-IIIT Pet,known,Egyptian Mau,Bengal,-0.4458938282309788,0.8158261211570543,False,cat,True,False
+Egyptian_Mau_4,Oxford-IIIT Pet,known,Egyptian Mau,Bengal,-0.7568044409236183,0.8158261211570543,False,cat,True,False
+Egyptian_Mau_40,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,2.5685655086106984,0.8158261211570543,True,cat,True,False
+Egyptian_Mau_44,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,2.480841937332439,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_46,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,1.3640689806072466,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_52,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.5814688821803253,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_62,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.1918818394713178,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_77,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,0.738501922906218,0.8158261211570543,False,cat,True,True
+Egyptian_Mau_8,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.3284913405024077,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_80,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,4.413278443709791,0.8158261211570543,True,cat,True,True
+Egyptian_Mau_85,Oxford-IIIT Pet,known,Egyptian Mau,Bengal,1.0434567572913622,0.8158261211570543,True,cat,True,False
+Egyptian_Mau_98,Oxford-IIIT Pet,known,Egyptian Mau,Egyptian Mau,3.071062833796196,0.8158261211570543,True,cat,True,True
+Maine_Coon_102,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.8300613386950024,0.8158261211570543,True,cat,True,True
+Maine_Coon_103,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,4.984013879058072,0.8158261211570543,True,cat,True,False
+Maine_Coon_109,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.322124079627291,0.8158261211570543,True,cat,True,False
+Maine_Coon_127,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.6836595019734788,0.8158261211570543,True,cat,True,False
+Maine_Coon_128,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,3.1418136673580284,0.8158261211570543,True,cat,True,True
+Maine_Coon_131,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,2.8411971420132804,0.8158261211570543,True,cat,True,True
+Maine_Coon_132,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,2.8950947880892963,0.8158261211570543,True,cat,True,True
+Maine_Coon_145,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,0.8159377340093038,0.8158261211570543,True,cat,True,False
+Maine_Coon_153,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,3.784616920174315,0.8158261211570543,True,cat,True,True
+Maine_Coon_159,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,5.730879171299325,0.8158261211570543,True,cat,True,True
+Maine_Coon_162,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.4613613959243659,0.8158261211570543,True,cat,True,False
+Maine_Coon_164,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,3.323499368936541,0.8158261211570543,True,cat,True,True
+Maine_Coon_169,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,0.6556334479142505,0.8158261211570543,False,cat,True,True
+Maine_Coon_171,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,4.656180656014936,0.8158261211570543,True,cat,True,True
+Maine_Coon_180,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.0337715637784728,0.8158261211570543,True,cat,True,False
+Maine_Coon_196,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.2296509828140585,0.8158261211570543,True,cat,True,True
+Maine_Coon_204,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,5.288892963086995,0.8158261211570543,True,cat,True,False
+Maine_Coon_206,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,0.5645787215226923,0.8158261211570543,False,cat,True,True
+Maine_Coon_227,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,2.6438774432666023,0.8158261211570543,True,cat,True,True
+Maine_Coon_23,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,4.908145195990036,0.8158261211570543,True,cat,True,True
+Maine_Coon_242,Oxford-IIIT Pet,known,Maine Coon,Bengal,1.968999312881574,0.8158261211570543,True,cat,True,False
+Maine_Coon_246,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,0.16280498965642987,0.8158261211570543,False,cat,True,False
+Maine_Coon_247,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,0.3157772673825734,0.8158261211570543,False,cat,True,False
+Maine_Coon_264,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,5.1947417691625155,0.8158261211570543,True,cat,True,True
+Maine_Coon_271,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,-1.5124224880520054,0.8158261211570543,False,cat,True,False
+Maine_Coon_37,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,2.987319671205437,0.8158261211570543,True,cat,True,False
+Maine_Coon_39,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,3.392225951761799,0.8158261211570543,True,cat,True,True
+Maine_Coon_60,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.3784515196056064,0.8158261211570543,True,cat,True,False
+Maine_Coon_63,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,1.2404792914746035,0.8158261211570543,True,cat,True,True
+Maine_Coon_91,Oxford-IIIT Pet,known,Maine Coon,Maine Coon,4.000605529364336,0.8158261211570543,True,cat,True,True
+Persian_100,Oxford-IIIT Pet,known,Persian,Persian,3.979763650628189,0.8158261211570543,True,cat,True,True
+Persian_132,Oxford-IIIT Pet,known,Persian,Persian,2.7211933825542607,0.8158261211570543,True,cat,True,True
+Persian_143,Oxford-IIIT Pet,known,Persian,Ragdoll,2.506806234541152,0.8158261211570543,True,cat,True,False
+Persian_144,Oxford-IIIT Pet,known,Persian,Ragdoll,3.4327715068063234,0.8158261211570543,True,cat,True,False
+Persian_156,Oxford-IIIT Pet,known,Persian,Persian,3.235437562965205,0.8158261211570543,True,cat,True,True
+Persian_163,Oxford-IIIT Pet,known,Persian,Persian,3.6643774779595715,0.8158261211570543,True,cat,True,True
+Persian_168,Oxford-IIIT Pet,known,Persian,Persian,2.8741406447013005,0.8158261211570543,True,cat,True,False
+Persian_171,Oxford-IIIT Pet,known,Persian,Persian,2.3011558059605917,0.8158261211570543,True,cat,True,True
+Persian_173,Oxford-IIIT Pet,known,Persian,Persian,2.3715554285520652,0.8158261211570543,True,cat,True,True
+Persian_174,Oxford-IIIT Pet,known,Persian,Persian,4.865808409364314,0.8158261211570543,True,cat,True,True
+Persian_194,Oxford-IIIT Pet,known,Persian,Persian,4.435098608548948,0.8158261211570543,True,cat,True,True
+Persian_200,Oxford-IIIT Pet,known,Persian,Persian,4.480571172525627,0.8158261211570543,True,cat,True,True
+Persian_201,Oxford-IIIT Pet,known,Persian,Persian,5.501232520648715,0.8158261211570543,True,cat,True,True
+Persian_21,Oxford-IIIT Pet,known,Persian,Persian,2.030334897926041,0.8158261211570543,True,cat,True,True
+Persian_233,Oxford-IIIT Pet,known,Persian,Persian,3.5410059431820473,0.8158261211570543,True,cat,True,True
+Persian_260,Oxford-IIIT Pet,known,Persian,Persian,4.024387184848237,0.8158261211570543,True,cat,True,True
+Persian_266,Oxford-IIIT Pet,known,Persian,Ragdoll,-0.50923540459755,0.8158261211570543,False,cat,True,False
+Persian_267,Oxford-IIIT Pet,known,Persian,Persian,4.012019117523555,0.8158261211570543,True,cat,True,True
+Persian_29,Oxford-IIIT Pet,known,Persian,Persian,1.4850640495421712,0.8158261211570543,True,cat,True,False
+Persian_4,Oxford-IIIT Pet,known,Persian,Persian,2.0268217329262868,0.8158261211570543,True,cat,True,False
+Persian_40,Oxford-IIIT Pet,known,Persian,Persian,4.459731233415516,0.8158261211570543,True,cat,True,True
+Persian_41,Oxford-IIIT Pet,known,Persian,Persian,2.7570486727906953,0.8158261211570543,True,cat,True,True
+Persian_45,Oxford-IIIT Pet,known,Persian,Persian,3.051543548660999,0.8158261211570543,True,cat,True,True
+Persian_56,Oxford-IIIT Pet,known,Persian,Persian,5.0196061549673106,0.8158261211570543,True,cat,True,True
+Persian_70,Oxford-IIIT Pet,known,Persian,Persian,4.651636481654809,0.8158261211570543,True,cat,True,True
+Persian_72,Oxford-IIIT Pet,known,Persian,Persian,3.8215899264704722,0.8158261211570543,True,cat,True,True
+Persian_84,Oxford-IIIT Pet,known,Persian,Persian,3.0248401973345875,0.8158261211570543,True,cat,True,True
+Persian_88,Oxford-IIIT Pet,known,Persian,Persian,2.515538413784256,0.8158261211570543,True,cat,True,True
+Persian_95,Oxford-IIIT Pet,known,Persian,Persian,4.086335879254349,0.8158261211570543,True,cat,True,True
+Ragdoll_106,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,4.061607664758332,0.8158261211570543,True,cat,True,False
+Ragdoll_111,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,4.659549336503985,0.8158261211570543,True,cat,True,True
+Ragdoll_115,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.310762174919402,0.8158261211570543,True,cat,True,True
+Ragdoll_116,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.249538648788981,0.8158261211570543,True,cat,True,True
+Ragdoll_12,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,5.497877273509296,0.8158261211570543,True,cat,True,True
+Ragdoll_125,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,0.26480849552311936,0.8158261211570543,False,cat,True,False
+Ragdoll_140,Oxford-IIIT Pet,known,Ragdoll,Birman,3.436557543711096,0.8158261211570543,True,cat,True,True
+Ragdoll_141,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,4.014848347790104,0.8158261211570543,True,cat,True,True
+Ragdoll_142,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.128271008829441,0.8158261211570543,True,cat,True,True
+Ragdoll_151,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.0870095230414227,0.8158261211570543,True,cat,True,False
+Ragdoll_156,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.4005521998173163,0.8158261211570543,True,cat,True,True
+Ragdoll_162,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.4989615133731538,0.8158261211570543,True,cat,True,False
+Ragdoll_166,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,-0.9420390767254134,0.8158261211570543,False,cat,True,False
+Ragdoll_178,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.950753559531867,0.8158261211570543,True,cat,True,True
+Ragdoll_181,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.994160658713753,0.8158261211570543,True,cat,True,True
+Ragdoll_188,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.5591309903344373,0.8158261211570543,True,cat,True,True
+Ragdoll_191,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.233454441484474,0.8158261211570543,True,cat,True,True
+Ragdoll_198,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.573304874966258,0.8158261211570543,True,cat,True,True
+Ragdoll_199,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,4.094080057078265,0.8158261211570543,True,cat,True,True
+Ragdoll_204,Oxford-IIIT Pet,known,Ragdoll,Birman,3.689893970523032,0.8158261211570543,True,cat,True,True
+Ragdoll_252,Oxford-IIIT Pet,known,Ragdoll,Birman,2.9395330244643167,0.8158261211570543,True,cat,True,True
+Ragdoll_26,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,1.3185976505898596,0.8158261211570543,True,cat,True,True
+Ragdoll_5,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.305510492626902,0.8158261211570543,True,cat,True,True
+Ragdoll_57,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,4.113050579910323,0.8158261211570543,True,cat,True,True
+Ragdoll_58,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,5.063454657579419,0.8158261211570543,True,cat,True,True
+Ragdoll_67,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,3.864368778648847,0.8158261211570543,True,cat,True,True
+Ragdoll_74,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.690465392193832,0.8158261211570543,True,cat,True,True
+Ragdoll_86,Oxford-IIIT Pet,known,Ragdoll,Birman,4.370556054704618,0.8158261211570543,True,cat,True,True
+Ragdoll_92,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.4621944576545807,0.8158261211570543,True,cat,True,True
+Ragdoll_96,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,1.9609941275467906,0.8158261211570543,True,cat,True,True
+Ragdoll_97,Oxford-IIIT Pet,known,Ragdoll,Ragdoll,2.3455109034185617,0.8158261211570543,True,cat,True,True
+Russian_Blue_104,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.555057292950964,0.8158261211570543,True,cat,True,True
+Russian_Blue_108,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.6087652596603559,0.8158261211570543,True,cat,True,True
+Russian_Blue_114,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.1195176862145093,0.8158261211570543,True,cat,True,True
+Russian_Blue_116,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.334971310421342,0.8158261211570543,True,cat,True,True
+Russian_Blue_13,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.5787499166505716,0.8158261211570543,True,cat,True,True
+Russian_Blue_130,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.5146337248148316,0.8158261211570543,True,cat,True,True
+Russian_Blue_131,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.7379063656141518,0.8158261211570543,True,cat,True,True
+Russian_Blue_139,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.176983333585768,0.8158261211570543,True,cat,True,True
+Russian_Blue_150,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.101935912330793,0.8158261211570543,True,cat,True,True
+Russian_Blue_155,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.2975382863041447,0.8158261211570543,True,cat,True,True
+Russian_Blue_172,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.2855462821207606,0.8158261211570543,True,cat,True,True
+Russian_Blue_177,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.3466255106462284,0.8158261211570543,True,cat,True,True
+Russian_Blue_184,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.6536045659542857,0.8158261211570543,True,cat,True,True
+Russian_Blue_193,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.068939684615679,0.8158261211570543,True,cat,True,True
+Russian_Blue_203,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.397913269825692,0.8158261211570543,True,cat,True,True
+Russian_Blue_207,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.8541270087732316,0.8158261211570543,True,cat,True,True
+Russian_Blue_212,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.603953734979955,0.8158261211570543,True,cat,True,True
+Russian_Blue_216,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.1850169241598008,0.8158261211570543,True,cat,True,True
+Russian_Blue_232,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.8100593035313166,0.8158261211570543,True,cat,True,True
+Russian_Blue_239,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.8117292804380267,0.8158261211570543,True,cat,True,False
+Russian_Blue_24,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.7245701941986358,0.8158261211570543,True,cat,True,True
+Russian_Blue_43,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.172085145791142,0.8158261211570543,True,cat,True,True
+Russian_Blue_49,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.809880277480329,0.8158261211570543,True,cat,True,False
+Russian_Blue_62,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,3.5384016610774895,0.8158261211570543,True,cat,True,True
+Russian_Blue_67,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.735320216460149,0.8158261211570543,True,cat,True,True
+Russian_Blue_75,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.9696702447844685,0.8158261211570543,True,cat,True,True
+Russian_Blue_79,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.6076612198038944,0.8158261211570543,True,cat,True,True
+Russian_Blue_80,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.7030807312414806,0.8158261211570543,True,cat,True,True
+Russian_Blue_84,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,2.0119405428847785,0.8158261211570543,True,cat,True,False
+Russian_Blue_86,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.8138476988650098,0.8158261211570543,True,cat,True,False
+Russian_Blue_89,Oxford-IIIT Pet,known,Russian Blue,Russian Blue,1.756731799161725,0.8158261211570543,True,cat,True,True
+Siamese_108,Oxford-IIIT Pet,known,Siamese,Siamese,3.977807386010516,0.8158261211570543,True,cat,True,True
+Siamese_115,Oxford-IIIT Pet,known,Siamese,Siamese,2.737013919615234,0.8158261211570543,True,cat,True,True
+Siamese_122,Oxford-IIIT Pet,known,Siamese,Siamese,3.22219247989767,0.8158261211570543,True,cat,True,True
+Siamese_130,Oxford-IIIT Pet,known,Siamese,Siamese,2.35832518742027,0.8158261211570543,True,cat,True,True
+Siamese_144,Oxford-IIIT Pet,known,Siamese,Siamese,1.5267555861635986,0.8158261211570543,True,cat,True,True
+Siamese_153,Oxford-IIIT Pet,known,Siamese,Siamese,2.996011668947499,0.8158261211570543,True,cat,True,True
+Siamese_155,Oxford-IIIT Pet,known,Siamese,Siamese,2.8331124834921058,0.8158261211570543,True,cat,True,True
+Siamese_160,Oxford-IIIT Pet,known,Siamese,Siamese,3.2850356284960434,0.8158261211570543,True,cat,True,True
+Siamese_163,Oxford-IIIT Pet,known,Siamese,Siamese,3.3132899435364696,0.8158261211570543,True,cat,True,True
+Siamese_167,Oxford-IIIT Pet,known,Siamese,Siamese,3.05958345650369,0.8158261211570543,True,cat,True,True
+Siamese_17,Oxford-IIIT Pet,known,Siamese,Siamese,4.540484760352434,0.8158261211570543,True,cat,True,True
+Siamese_179,Oxford-IIIT Pet,known,Siamese,Siamese,2.09156906251278,0.8158261211570543,True,cat,True,True
+Siamese_206,Oxford-IIIT Pet,known,Siamese,Siamese,2.3685588507243556,0.8158261211570543,True,cat,True,False
+Siamese_210,Oxford-IIIT Pet,known,Siamese,Siamese,2.74821591556589,0.8158261211570543,True,cat,True,True
+Siamese_240,Oxford-IIIT Pet,known,Siamese,Ragdoll,2.9778935733272207,0.8158261211570543,True,cat,True,True
+Siamese_247,Oxford-IIIT Pet,known,Siamese,Siamese,3.2154879526033966,0.8158261211570543,True,cat,True,True
+Siamese_249,Oxford-IIIT Pet,known,Siamese,Siamese,3.587948624484744,0.8158261211570543,True,cat,True,True
+Siamese_25,Oxford-IIIT Pet,known,Siamese,Siamese,3.2502476655596824,0.8158261211570543,True,cat,True,True
+Siamese_41,Oxford-IIIT Pet,known,Siamese,Siamese,2.9562138042139274,0.8158261211570543,True,cat,True,True
+Siamese_49,Oxford-IIIT Pet,known,Siamese,Siamese,2.53695144417677,0.8158261211570543,True,cat,True,True
+Siamese_52,Oxford-IIIT Pet,known,Siamese,Siamese,3.970232914214659,0.8158261211570543,True,cat,True,True
+Siamese_57,Oxford-IIIT Pet,known,Siamese,Birman,2.558746338844883,0.8158261211570543,True,cat,True,True
+Siamese_71,Oxford-IIIT Pet,known,Siamese,Siamese,3.131915843564892,0.8158261211570543,True,cat,True,True
+Siamese_72,Oxford-IIIT Pet,known,Siamese,Siamese,3.0161294308276667,0.8158261211570543,True,cat,True,True
+Siamese_76,Oxford-IIIT Pet,known,Siamese,Siamese,3.807298811641254,0.8158261211570543,True,cat,True,True
+Siamese_81,Oxford-IIIT Pet,known,Siamese,Siamese,2.5512423027824,0.8158261211570543,True,cat,True,True
+Siamese_83,Oxford-IIIT Pet,known,Siamese,Siamese,2.9273583258334717,0.8158261211570543,True,cat,True,True
+Siamese_87,Oxford-IIIT Pet,known,Siamese,Siamese,3.1373863098557617,0.8158261211570543,True,cat,True,True
+Siamese_91,Oxford-IIIT Pet,known,Siamese,Siamese,3.7017902827857063,0.8158261211570543,True,cat,True,True
+Siamese_93,Oxford-IIIT Pet,known,Siamese,Siamese,3.5807112590581287,0.8158261211570543,True,cat,True,True
+Sphynx_102,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.9031779131905882,0.8158261211570543,True,cat,True,True
+Sphynx_105,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.5172048674090046,0.8158261211570543,True,cat,True,True
+Sphynx_111,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.8019484713036995,0.8158261211570543,True,cat,True,True
+Sphynx_116,Oxford-IIIT Pet,known,Sphynx,Sphynx,4.81740988464834,0.8158261211570543,True,cat,True,True
+Sphynx_119,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.530940760088047,0.8158261211570543,True,cat,True,True
+Sphynx_12,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.5615852785319175,0.8158261211570543,True,cat,True,True
+Sphynx_122,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.3751621038166038,0.8158261211570543,True,cat,True,True
+Sphynx_127,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.617242158264501,0.8158261211570543,True,cat,True,True
+Sphynx_137,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.664369636898215,0.8158261211570543,True,cat,True,True
+Sphynx_141,Oxford-IIIT Pet,known,Sphynx,Sphynx,6.4202929212952276,0.8158261211570543,True,cat,True,True
+Sphynx_143,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.153838951646226,0.8158261211570543,True,cat,True,True
+Sphynx_145,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.3418216911659595,0.8158261211570543,True,cat,True,True
+Sphynx_165,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.420990415732968,0.8158261211570543,True,cat,True,True
+Sphynx_186,Oxford-IIIT Pet,known,Sphynx,Sphynx,0.48958141052505133,0.8158261211570543,False,cat,True,True
+Sphynx_190,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.9186447349648836,0.8158261211570543,True,cat,True,True
+Sphynx_202,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.4637099743426587,0.8158261211570543,True,cat,True,True
+Sphynx_206,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.428355979013963,0.8158261211570543,True,cat,True,True
+Sphynx_211,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.5200778453134371,0.8158261211570543,True,cat,True,False
+Sphynx_228,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.1505196162045213,0.8158261211570543,True,cat,True,True
+Sphynx_233,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.9919326438107154,0.8158261211570543,True,cat,True,True
+Sphynx_237,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.9096646181200372,0.8158261211570543,True,cat,True,True
+Sphynx_239,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.245299499163499,0.8158261211570543,True,cat,True,True
+Sphynx_248,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.429464755779576,0.8158261211570543,True,cat,True,True
+Sphynx_251,Oxford-IIIT Pet,known,Sphynx,Sphynx,-0.09990833816014111,0.8158261211570543,False,cat,True,False
+Sphynx_36,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.8539585702587482,0.8158261211570543,True,cat,True,True
+Sphynx_39,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.3144422003393474,0.8158261211570543,True,cat,True,True
+Sphynx_44,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.680552421118678,0.8158261211570543,True,cat,True,True
+Sphynx_75,Oxford-IIIT Pet,known,Sphynx,Sphynx,2.111196789218725,0.8158261211570543,True,cat,True,True
+Sphynx_76,Oxford-IIIT Pet,known,Sphynx,Sphynx,3.4790184217259896,0.8158261211570543,True,cat,True,True
+Sphynx_77,Oxford-IIIT Pet,known,Sphynx,Sphynx,1.9734274520951018,0.8158261211570543,True,cat,True,True
+american_bulldog_100,Oxford-IIIT Pet,known,American Bulldog,Staffordshire Bull Terrier,0.5115929841995239,0.350598394870758,True,dog,False,True
+american_bulldog_104,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5745890140533447,0.350598394870758,True,dog,False,True
+american_bulldog_136,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8159645795822144,0.350598394870758,True,dog,False,True
+american_bulldog_138,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8756086230278015,0.350598394870758,True,dog,False,True
+american_bulldog_152,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5048487186431885,0.350598394870758,True,dog,False,True
+american_bulldog_158,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5621357560157776,0.350598394870758,True,dog,False,True
+american_bulldog_180,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8039574027061462,0.350598394870758,True,dog,False,True
+american_bulldog_185,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5246781706809998,0.350598394870758,True,dog,False,True
+american_bulldog_192,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7411187887191772,0.350598394870758,True,dog,False,True
+american_bulldog_20,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7257891893386841,0.350598394870758,True,dog,False,True
+american_bulldog_202,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7520584464073181,0.350598394870758,True,dog,False,True
+american_bulldog_23,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.6035619974136353,0.350598394870758,True,dog,False,True
+american_bulldog_40,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8325515985488892,0.350598394870758,True,dog,False,True
+american_bulldog_41,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7437182068824768,0.350598394870758,True,dog,False,True
+american_bulldog_43,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7847551107406616,0.350598394870758,True,dog,False,True
+american_bulldog_50,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.7418314814567566,0.350598394870758,True,dog,False,True
+american_bulldog_51,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.6623896360397339,0.350598394870758,True,dog,False,True
+american_bulldog_59,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5094696283340454,0.350598394870758,True,dog,False,True
+american_bulldog_6,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5377575755119324,0.350598394870758,True,dog,False,True
+american_bulldog_65,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.5543850660324097,0.350598394870758,True,dog,False,True
+american_bulldog_68,Oxford-IIIT Pet,known,American Bulldog,Saint Bernard,0.29434725642204285,0.350598394870758,False,dog,False,False
+american_bulldog_7,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8552152514457703,0.350598394870758,True,dog,False,True
+american_bulldog_71,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8765360713005066,0.350598394870758,True,dog,False,True
+american_bulldog_73,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.6180264949798584,0.350598394870758,True,dog,False,True
+american_bulldog_79,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.8272644877433777,0.350598394870758,True,dog,False,True
+american_bulldog_8,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.3974316716194153,0.350598394870758,True,dog,False,True
+american_bulldog_82,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.9019492268562317,0.350598394870758,True,dog,False,True
+american_bulldog_9,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,0.944398045539856,0.350598394870758,True,dog,False,True
+american_bulldog_93,Oxford-IIIT Pet,known,American Bulldog,American Bulldog,1.0285718441009521,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_101,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.3410433530807495,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_143,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5091887712478638,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_144,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.27887803316116333,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_154,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.35232409834861755,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_158,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.17915278673171997,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_172,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5863157510757446,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_181,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6262795925140381,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_184,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.34829482436180115,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_188,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.24196544289588928,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_19,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6036278009414673,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_193,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6957634687423706,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_201,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.639177680015564,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_28,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Bulldog,0.7780320644378662,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_33,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.387877881526947,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_48,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.692947506904602,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_50,Oxford-IIIT Pet,known,American Pit Bull Terrier,Staffordshire Bull Terrier,0.49161285161972046,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_55,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5371724367141724,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_57,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5833731293678284,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_60,Oxford-IIIT Pet,known,American Pit Bull Terrier,Boxer,0.35203391313552856,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_64,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5878733396530151,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_7,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6718480587005615,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_76,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5910401344299316,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_77,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6308174133300781,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_78,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.4863712191581726,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_81,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6145492196083069,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_87,Oxford-IIIT Pet,known,American Pit Bull Terrier,Staffordshire Bull Terrier,0.14727288484573364,0.350598394870758,False,dog,False,False
+american_pit_bull_terrier_89,Oxford-IIIT Pet,known,American Pit Bull Terrier,Staffordshire Bull Terrier,0.36185628175735474,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_90,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.6136195659637451,0.350598394870758,True,dog,False,True
+american_pit_bull_terrier_95,Oxford-IIIT Pet,known,American Pit Bull Terrier,American Pit Bull Terrier,0.5967850685119629,0.350598394870758,True,dog,False,True
+basset_hound_105,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.733636200428009,0.350598394870758,True,dog,False,True
+basset_hound_115,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9409672021865845,0.350598394870758,True,dog,False,True
+basset_hound_117,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8550373315811157,0.350598394870758,True,dog,False,True
+basset_hound_128,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8282961845397949,0.350598394870758,True,dog,False,True
+basset_hound_134,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.47554653882980347,0.350598394870758,True,dog,False,True
+basset_hound_137,Oxford-IIIT Pet,known,Basset Hound,Beagle,0.3143969476222992,0.350598394870758,False,dog,False,False
+basset_hound_141,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.5248134732246399,0.350598394870758,True,dog,False,True
+basset_hound_145,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.3521384000778198,0.350598394870758,True,dog,False,True
+basset_hound_153,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,1.0037239789962769,0.350598394870758,True,dog,False,True
+basset_hound_155,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9142411947250366,0.350598394870758,True,dog,False,True
+basset_hound_17,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.6940121650695801,0.350598394870758,True,dog,False,True
+basset_hound_179,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9603312611579895,0.350598394870758,True,dog,False,True
+basset_hound_189,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9132170081138611,0.350598394870758,True,dog,False,True
+basset_hound_19,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9930905103683472,0.350598394870758,True,dog,False,True
+basset_hound_199,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.7428116798400879,0.350598394870758,True,dog,False,True
+basset_hound_28,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.7985451817512512,0.350598394870758,True,dog,False,True
+basset_hound_32,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.6488040685653687,0.350598394870758,True,dog,False,True
+basset_hound_37,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,1.0015652179718018,0.350598394870758,True,dog,False,True
+basset_hound_40,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9023985862731934,0.350598394870758,True,dog,False,True
+basset_hound_41,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.445529580116272,0.350598394870758,True,dog,False,True
+basset_hound_46,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.7437583804130554,0.350598394870758,True,dog,False,True
+basset_hound_48,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.6008750200271606,0.350598394870758,True,dog,False,True
+basset_hound_6,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8566463589668274,0.350598394870758,True,dog,False,True
+basset_hound_61,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8755980730056763,0.350598394870758,True,dog,False,True
+basset_hound_65,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8321632742881775,0.350598394870758,True,dog,False,True
+basset_hound_67,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8317972421646118,0.350598394870758,True,dog,False,True
+basset_hound_78,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8085559606552124,0.350598394870758,True,dog,False,True
+basset_hound_82,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.9052232503890991,0.350598394870758,True,dog,False,True
+basset_hound_87,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.8287518620491028,0.350598394870758,True,dog,False,True
+basset_hound_92,Oxford-IIIT Pet,known,Basset Hound,Basset Hound,0.7870149612426758,0.350598394870758,True,dog,False,True
+beagle_107,Oxford-IIIT Pet,known,Beagle,Beagle,0.8093772530555725,0.350598394870758,True,dog,False,True
+beagle_111,Oxford-IIIT Pet,known,Beagle,Beagle,0.9663229584693909,0.350598394870758,True,dog,False,True
+beagle_120,Oxford-IIIT Pet,known,Beagle,Beagle,0.7055233716964722,0.350598394870758,True,dog,False,True
+beagle_121,Oxford-IIIT Pet,known,Beagle,Beagle,0.7272995710372925,0.350598394870758,True,dog,False,True
+beagle_124,Oxford-IIIT Pet,known,Beagle,Beagle,0.6246132850646973,0.350598394870758,True,dog,False,True
+beagle_136,Oxford-IIIT Pet,known,Beagle,Beagle,0.6192643642425537,0.350598394870758,True,dog,False,True
+beagle_144,Oxford-IIIT Pet,known,Beagle,Beagle,0.8933148384094238,0.350598394870758,True,dog,False,True
+beagle_146,Oxford-IIIT Pet,known,Beagle,Beagle,0.38721948862075806,0.350598394870758,True,dog,False,True
+beagle_148,Oxford-IIIT Pet,known,Beagle,Beagle,0.7417052984237671,0.350598394870758,True,dog,False,True
+beagle_163,Oxford-IIIT Pet,known,Beagle,Beagle,0.44864243268966675,0.350598394870758,True,dog,False,True
+beagle_165,Oxford-IIIT Pet,known,Beagle,Beagle,0.44314849376678467,0.350598394870758,True,dog,False,True
+beagle_171,Oxford-IIIT Pet,known,Beagle,Beagle,0.5615836977958679,0.350598394870758,True,dog,False,True
+beagle_18,Oxford-IIIT Pet,known,Beagle,Beagle,0.4084751009941101,0.350598394870758,True,dog,False,True
+beagle_181,Oxford-IIIT Pet,known,Beagle,Beagle,0.642676591873169,0.350598394870758,True,dog,False,True
+beagle_182,Oxford-IIIT Pet,known,Beagle,Beagle,0.7928313612937927,0.350598394870758,True,dog,False,True
+beagle_193,Oxford-IIIT Pet,known,Beagle,Beagle,0.7868413925170898,0.350598394870758,True,dog,False,True
+beagle_194,Oxford-IIIT Pet,known,Beagle,Beagle,0.6036164164543152,0.350598394870758,True,dog,False,True
+beagle_195,Oxford-IIIT Pet,known,Beagle,Beagle,0.33973661065101624,0.350598394870758,False,dog,False,False
+beagle_196,Oxford-IIIT Pet,known,Beagle,Beagle,0.5931143164634705,0.350598394870758,True,dog,False,True
+beagle_202,Oxford-IIIT Pet,known,Beagle,Beagle,0.8015733361244202,0.350598394870758,True,dog,False,True
+beagle_204,Oxford-IIIT Pet,known,Beagle,Beagle,0.7433860898017883,0.350598394870758,True,dog,False,True
+beagle_27,Oxford-IIIT Pet,known,Beagle,Beagle,0.8151007294654846,0.350598394870758,True,dog,False,True
+beagle_33,Oxford-IIIT Pet,known,Beagle,Beagle,0.4441503882408142,0.350598394870758,True,dog,False,True
+beagle_37,Oxford-IIIT Pet,known,Beagle,Beagle,0.6760764718055725,0.350598394870758,True,dog,False,True
+beagle_41,Oxford-IIIT Pet,known,Beagle,Beagle,0.8255229592323303,0.350598394870758,True,dog,False,True
+beagle_46,Oxford-IIIT Pet,known,Beagle,Beagle,0.9159263968467712,0.350598394870758,True,dog,False,True
+beagle_47,Oxford-IIIT Pet,known,Beagle,Beagle,0.7877545952796936,0.350598394870758,True,dog,False,True
+beagle_63,Oxford-IIIT Pet,known,Beagle,Beagle,0.756034791469574,0.350598394870758,True,dog,False,True
+beagle_75,Oxford-IIIT Pet,known,Beagle,Beagle,0.7989930510520935,0.350598394870758,True,dog,False,True
+beagle_9,Oxford-IIIT Pet,known,Beagle,Beagle,0.7476184964179993,0.350598394870758,True,dog,False,True
+beagle_93,Oxford-IIIT Pet,known,Beagle,Beagle,0.8355463743209839,0.350598394870758,True,dog,False,True
+boxer_10,Oxford-IIIT Pet,known,Boxer,Boxer,0.8577103018760681,0.350598394870758,True,dog,False,True
+boxer_102,Oxford-IIIT Pet,known,Boxer,Boxer,1.0110702514648438,0.350598394870758,True,dog,False,True
+boxer_104,Oxford-IIIT Pet,known,Boxer,Boxer,0.8738210797309875,0.350598394870758,True,dog,False,True
+boxer_107,Oxford-IIIT Pet,known,Boxer,Boxer,0.9169636368751526,0.350598394870758,True,dog,False,True
+boxer_11,Oxford-IIIT Pet,known,Boxer,Boxer,0.8450836539268494,0.350598394870758,True,dog,False,True
+boxer_122,Oxford-IIIT Pet,known,Boxer,Boxer,0.0669897198677063,0.350598394870758,False,dog,False,False
+boxer_125,Oxford-IIIT Pet,known,Boxer,Boxer,0.9014080166816711,0.350598394870758,True,dog,False,True
+boxer_128,Oxford-IIIT Pet,known,Boxer,Boxer,0.6033293008804321,0.350598394870758,True,dog,False,True
+boxer_13,Oxford-IIIT Pet,known,Boxer,Boxer,0.807266891002655,0.350598394870758,True,dog,False,True
+boxer_134,Oxford-IIIT Pet,known,Boxer,Boxer,0.6751536726951599,0.350598394870758,True,dog,False,True
+boxer_145,Oxford-IIIT Pet,known,Boxer,Boxer,0.3781256079673767,0.350598394870758,True,dog,False,True
+boxer_158,Oxford-IIIT Pet,known,Boxer,Boxer,0.6801925301551819,0.350598394870758,True,dog,False,True
+boxer_16,Oxford-IIIT Pet,known,Boxer,Boxer,0.7638688087463379,0.350598394870758,True,dog,False,True
+boxer_177,Oxford-IIIT Pet,known,Boxer,Boxer,0.6826300621032715,0.350598394870758,True,dog,False,True
+boxer_184,Oxford-IIIT Pet,known,Boxer,Boxer,0.28255078196525574,0.350598394870758,False,dog,False,False
+boxer_189,Oxford-IIIT Pet,known,Boxer,Chihuahua,-0.3139966130256653,0.350598394870758,False,dog,False,False
+boxer_190,Oxford-IIIT Pet,known,Boxer,Boxer,0.8255793452262878,0.350598394870758,True,dog,False,True
+boxer_195,Oxford-IIIT Pet,known,Boxer,Boxer,0.467771053314209,0.350598394870758,True,dog,False,True
+boxer_198,Oxford-IIIT Pet,known,Boxer,American Bulldog,0.6461703777313232,0.350598394870758,True,dog,False,True
+boxer_3,Oxford-IIIT Pet,known,Boxer,Boxer,0.4583752751350403,0.350598394870758,True,dog,False,True
+boxer_39,Oxford-IIIT Pet,known,Boxer,Boxer,0.9056994318962097,0.350598394870758,True,dog,False,True
+boxer_58,Oxford-IIIT Pet,known,Boxer,Boxer,0.8394654393196106,0.350598394870758,True,dog,False,True
+boxer_59,Oxford-IIIT Pet,known,Boxer,American Bulldog,0.847492516040802,0.350598394870758,True,dog,False,True
+boxer_6,Oxford-IIIT Pet,known,Boxer,Boxer,0.7696821689605713,0.350598394870758,True,dog,False,True
+boxer_60,Oxford-IIIT Pet,known,Boxer,Boxer,0.5193396806716919,0.350598394870758,True,dog,False,True
+boxer_74,Oxford-IIIT Pet,known,Boxer,Boxer,0.9237328767776489,0.350598394870758,True,dog,False,True
+boxer_8,Oxford-IIIT Pet,known,Boxer,Boxer,0.683832585811615,0.350598394870758,True,dog,False,True
+boxer_80,Oxford-IIIT Pet,known,Boxer,Boxer,0.8425511121749878,0.350598394870758,True,dog,False,True
+boxer_9,Oxford-IIIT Pet,known,Boxer,Boxer,0.9231535196304321,0.350598394870758,True,dog,False,True
+boxer_96,Oxford-IIIT Pet,known,Boxer,Boxer,0.9089359045028687,0.350598394870758,True,dog,False,True
+chihuahua_105,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.22109097242355347,0.350598394870758,False,dog,False,False
+chihuahua_110,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.4582206606864929,0.350598394870758,True,dog,False,True
+chihuahua_124,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7245392799377441,0.350598394870758,True,dog,False,True
+chihuahua_126,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7446121573448181,0.350598394870758,True,dog,False,True
+chihuahua_128,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,1.110334873199463,0.350598394870758,True,dog,False,True
+chihuahua_132,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.3731224238872528,0.350598394870758,True,dog,False,True
+chihuahua_134,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.5321051478385925,0.350598394870758,True,dog,False,True
+chihuahua_137,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.8941788673400879,0.350598394870758,True,dog,False,True
+chihuahua_143,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.8464509844779968,0.350598394870758,True,dog,False,True
+chihuahua_146,Oxford-IIIT Pet,known,Chihuahua,Miniature Pinscher,0.5393669009208679,0.350598394870758,True,dog,False,True
+chihuahua_148,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.4570162892341614,0.350598394870758,True,dog,False,True
+chihuahua_15,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.46242520213127136,0.350598394870758,True,dog,False,True
+chihuahua_155,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7577041983604431,0.350598394870758,True,dog,False,True
+chihuahua_156,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.3988131284713745,0.350598394870758,True,dog,False,True
+chihuahua_167,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7550757527351379,0.350598394870758,True,dog,False,True
+chihuahua_179,Oxford-IIIT Pet,known,Chihuahua,Miniature Pinscher,0.47779130935668945,0.350598394870758,True,dog,False,True
+chihuahua_191,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.8321821689605713,0.350598394870758,True,dog,False,True
+chihuahua_21,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,1.0416091680526733,0.350598394870758,True,dog,False,True
+chihuahua_24,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.19477450847625732,0.350598394870758,False,dog,False,False
+chihuahua_3,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.6118632555007935,0.350598394870758,True,dog,False,True
+chihuahua_36,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,1.0118968486785889,0.350598394870758,True,dog,False,True
+chihuahua_40,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7957634925842285,0.350598394870758,True,dog,False,True
+chihuahua_47,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.9694468975067139,0.350598394870758,True,dog,False,True
+chihuahua_48,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.9634326100349426,0.350598394870758,True,dog,False,True
+chihuahua_60,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.7132580280303955,0.350598394870758,True,dog,False,True
+chihuahua_61,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.8318762183189392,0.350598394870758,True,dog,False,True
+chihuahua_68,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,1.0579451322555542,0.350598394870758,True,dog,False,True
+chihuahua_77,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.5349718332290649,0.350598394870758,True,dog,False,True
+chihuahua_83,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.9810993075370789,0.350598394870758,True,dog,False,True
+chihuahua_95,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.8570846319198608,0.350598394870758,True,dog,False,True
+chihuahua_96,Oxford-IIIT Pet,known,Chihuahua,Chihuahua,0.5842709541320801,0.350598394870758,True,dog,False,True
+commons_100496909,Wikimedia Commons,known,Samoyed,Samoyed,0.7663671374320984,0.350598394870758,True,dog,False,True
+commons_10109216,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Miniature Pinscher,-0.026597946882247925,0.350598394870758,False,dog,False,False
+commons_101576343,Wikimedia Commons,non_pet,,Havanese,-0.588133692741394,0.350598394870758,False,,False,False
+commons_102987755,Wikimedia Commons,unknown_breed,Great Dane,Boxer,0.36274832487106323,0.350598394870758,True,dog,False,True
+commons_108616532,Wikimedia Commons,non_pet,,Bengal,-0.49021339416503906,0.4877055287361145,False,,False,False
+commons_108616811,Wikimedia Commons,non_pet,,Bengal,-0.5840839147567749,0.4877055287361145,False,,False,False
+commons_108617476,Wikimedia Commons,non_pet,,Bengal,-0.8142191767692566,0.4877055287361145,False,,False,False
+commons_111629715,Wikimedia Commons,known,Russian Blue,Russian Blue,0.6901768415614722,0.8158261211570543,False,cat,True,False
+commons_112600893,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,-0.2353157103061676,0.350598394870758,False,dog,False,False
+commons_113998546,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,Basset Hound,-0.38288483023643494,0.350598394870758,False,dog,False,False
+commons_1140545,Wikimedia Commons,unknown_breed,Great Dane,Boxer,0.381614625453949,0.350598394870758,True,dog,False,True
+commons_115232894,Wikimedia Commons,known,Shiba Inu,Shiba Inu,0.259487509727478,0.350598394870758,False,dog,False,False
+commons_115294787,Wikimedia Commons,known,Shiba Inu,Shiba Inu,0.6447890400886536,0.350598394870758,True,dog,False,True
+commons_115396471,Wikimedia Commons,known,Shiba Inu,Shiba Inu,0.8013771772384644,0.350598394870758,True,dog,False,True
+commons_11794095,Wikimedia Commons,unknown_breed,Whippet,Boxer,0.04122605919837952,0.350598394870758,False,dog,False,False
+commons_122369272,Wikimedia Commons,unknown_breed,Selkirk Rex,Maine Coon,-7.413780382690886,0.8158261211570543,False,cat,True,False
+commons_1254011,Wikimedia Commons,unknown_breed,Irish Setter,English Setter,-0.16616898775100708,0.350598394870758,False,dog,False,False
+commons_127085654,Wikimedia Commons,mixed,,Beagle,0.349215030670166,0.350598394870758,False,dog,False,False
+commons_128206405,Wikimedia Commons,known,Russian Blue,Russian Blue,0.8759249836260347,0.8158261211570543,True,cat,True,True
+commons_129579803,Wikimedia Commons,known,Shiba Inu,Shiba Inu,0.727135181427002,0.350598394870758,True,dog,False,True
+commons_130466740,Wikimedia Commons,non_pet,,Basset Hound,-0.37232422828674316,0.350598394870758,False,,False,False
+commons_130729206,Wikimedia Commons,known,British Shorthair,Ragdoll,-2.1575525605946115,0.8158261211570543,False,cat,True,False
+commons_1352232,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,-0.18815112113952637,0.350598394870758,False,dog,False,False
+commons_136697394,Wikimedia Commons,unknown_breed,Ocicats,Bengal,-0.48517637165687244,0.8158261211570543,False,cat,True,True
+commons_138471015,Wikimedia Commons,mixed,,Leonberger,-0.08488628268241882,0.350598394870758,False,dog,False,False
+commons_138899640,Wikimedia Commons,known,Persian,Persian,0.45730078618609626,0.8158261211570543,False,cat,True,True
+commons_143417527,Wikimedia Commons,unknown_breed,Ocicats,Egyptian Mau,-0.9106685175722697,0.8158261211570543,False,cat,True,False
+commons_143965027,Wikimedia Commons,known,Persian,Persian,3.0511356390819575,0.8158261211570543,True,cat,True,True
+commons_144023851,Wikimedia Commons,unknown_breed,Balinese cats,Siamese,0.24973657192295184,0.8158261211570543,False,cat,True,False
+commons_14676752,Wikimedia Commons,unknown_breed,Selkirk Rex,Persian,0.20033527233397752,0.8158261211570543,False,cat,True,False
+commons_148653205,Wikimedia Commons,known,Ragdoll,Ragdoll,1.9489228917304477,0.8158261211570543,True,cat,True,True
+commons_155466564,Wikimedia Commons,unknown_breed,Ocicats,Bengal,-1.7238623706514113,0.8158261211570543,False,cat,True,True
+commons_155466568,Wikimedia Commons,unknown_breed,Ocicats,Bengal,-1.9211650942803606,0.8158261211570543,False,cat,True,True
+commons_155466573,Wikimedia Commons,unknown_breed,Ocicats,Bengal,-1.341903649946889,0.8158261211570543,False,cat,True,True
+commons_159039385,Wikimedia Commons,unknown_breed,Whippet,Staffordshire Bull Terrier,-0.042984843254089355,0.350598394870758,False,dog,False,False
+commons_159039628,Wikimedia Commons,unknown_breed,Whippet,German Shorthaired,-0.32313209772109985,0.350598394870758,False,dog,False,False
+commons_159544464,Wikimedia Commons,known,Persian,Maine Coon,-1.6831944715276963,0.8158261211570543,False,cat,True,False
+commons_1600084,Wikimedia Commons,unknown_breed,Weimaraner,Staffordshire Bull Terrier,-0.018042266368865967,0.350598394870758,False,dog,False,False
+commons_161132852,Wikimedia Commons,unknown_breed,Scottish Fold cats,Abyssinian,-2.537801363848372,0.8158261211570543,False,cat,True,False
+commons_167943569,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Shiba Inu,-0.19465653598308563,0.350598394870758,False,dog,False,False
+commons_1716606,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.1464083194732666,0.350598394870758,False,dog,False,False
+commons_17212005,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.10058510303497314,0.350598394870758,False,dog,False,False
+commons_17385646,Wikimedia Commons,known,Pug,Pug,1.070207118988037,0.350598394870758,True,dog,False,True
+commons_176174045,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,English Setter,-0.4102313220500946,0.350598394870758,False,dog,False,False
+commons_176174046,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,English Setter,-0.15347127616405487,0.350598394870758,False,dog,False,False
+commons_176776013,Wikimedia Commons,unknown_breed,Ocicats,Egyptian Mau,-0.5922665720328206,0.8158261211570543,False,cat,True,True
+commons_18125357,Wikimedia Commons,non_pet,,Beagle,-0.17434453964233398,0.350598394870758,False,,False,False
+commons_18125358,Wikimedia Commons,non_pet,,Beagle,-0.27191099524497986,0.350598394870758,False,,False,False
+commons_18125359,Wikimedia Commons,non_pet,,Shiba Inu,-0.15980887413024902,0.350598394870758,False,,False,False
+commons_182018186,Wikimedia Commons,known,Siamese,Siamese,-2.068343178066241,0.8158261211570543,False,cat,True,False
+commons_185081499,Wikimedia Commons,unknown_breed,Burmese cats,Abyssinian,-1.4258444296011574,0.8158261211570543,False,cat,True,False
+commons_1870367,Wikimedia Commons,mixed,,Wheaten Terrier,0.5724724531173706,0.350598394870758,True,dog,False,True
+commons_187046668,Wikimedia Commons,known,Bengal,Ragdoll,-2.0150391935688816,0.8158261211570543,False,cat,True,False
+commons_18822965,Wikimedia Commons,unknown_breed,Selkirk Rex,British Shorthair,-0.17035688929851367,0.8158261211570543,False,cat,True,False
+commons_189867790,Wikimedia Commons,known,Siamese,Siamese,0.5261954278730236,0.8158261211570543,False,cat,True,True
+commons_192666582,Wikimedia Commons,known,British Shorthair,British Shorthair,0.7606192982792221,0.8158261211570543,False,cat,True,True
+commons_194018620,Wikimedia Commons,unknown_breed,European Shorthair cats,Maine Coon,-3.02365111553065,0.8158261211570543,False,cat,True,False
+commons_194399882,Wikimedia Commons,mixed,,German Shorthaired,-0.5185620784759521,0.350598394870758,False,dog,False,False
+commons_195949593,Wikimedia Commons,unknown_breed,Scottish Fold cats,Bengal,-4.126852008425558,0.8158261211570543,False,cat,True,False
+commons_196422646,Wikimedia Commons,known,Siamese,Russian Blue,-2.7237638651194613,0.8158261211570543,False,cat,True,False
+commons_196570780,Wikimedia Commons,unknown_breed,Scottish Fold cats,Maine Coon,-3.623508785927976,0.8158261211570543,False,cat,True,False
+commons_199694238,Wikimedia Commons,known,Ragdoll,Ragdoll,0.25873714685440063,0.4877055287361145,False,cat,False,False
+commons_201544174,Wikimedia Commons,known,Persian,Persian,1.5241898726158067,0.8158261211570543,True,cat,True,False
+commons_201716579,Wikimedia Commons,known,Bengal,Bengal,0.051353069384729944,0.8158261211570543,False,cat,True,False
+commons_203421692,Wikimedia Commons,unknown_breed,Scottish Fold cats,British Shorthair,-1.6982574419889378,0.8158261211570543,False,cat,True,False
+commons_203944308,Wikimedia Commons,unknown_breed,Jack Russell Terrier,Chihuahua,-0.04214072227478027,0.350598394870758,False,dog,False,False
+commons_21577839,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,0.13167360424995422,0.350598394870758,False,dog,False,False
+commons_21606870,Wikimedia Commons,unknown_breed,Selkirk Rex,British Shorthair,-2.805176010412074,0.8158261211570543,False,cat,True,True
+commons_2293634,Wikimedia Commons,mixed,,Pomeranian,-0.04806634783744812,0.350598394870758,False,dog,False,False
+commons_27039662,Wikimedia Commons,unknown_breed,Weimaraner,Boxer,0.024506598711013794,0.350598394870758,False,dog,False,False
+commons_27882868,Wikimedia Commons,known,Russian Blue,Russian Blue,0.3765184420325811,0.8158261211570543,False,cat,True,True
+commons_2943456,Wikimedia Commons,unknown_breed,Scottish Fold cats,British Shorthair,-1.8581221502097556,0.8158261211570543,False,cat,True,False
+commons_30149034,Wikimedia Commons,unknown_breed,Jack Russell Terrier,Shiba Inu,-0.10472744703292847,0.350598394870758,False,dog,False,False
+commons_30271819,Wikimedia Commons,unknown_breed,Selkirk Rex,Persian,-6.374797088345529,0.8158261211570543,False,cat,True,False
+commons_30271820,Wikimedia Commons,unknown_breed,Selkirk Rex,Persian,-2.3299381843590767,0.8158261211570543,False,cat,True,True
+commons_30271821,Wikimedia Commons,unknown_breed,Selkirk Rex,Ragdoll,-5.325298949861027,0.8158261211570543,False,cat,True,False
+commons_30271823,Wikimedia Commons,unknown_breed,Selkirk Rex,Maine Coon,0.3862505257129669,0.4877055287361145,False,cat,False,False
+commons_30820462,Wikimedia Commons,unknown_breed,Great Dane,Boxer,-0.10036629438400269,0.350598394870758,False,dog,False,False
+commons_31412860,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,-0.0017133653163909912,0.350598394870758,False,dog,False,False
+commons_31427540,Wikimedia Commons,known,Shiba Inu,Shiba Inu,0.6186246275901794,0.350598394870758,True,dog,False,True
+commons_31675980,Wikimedia Commons,unknown_breed,Chow Chow,Keeshond,-0.18643859028816223,0.350598394870758,False,dog,False,False
+commons_31676018,Wikimedia Commons,unknown_breed,Chow Chow,Keeshond,-0.3275662362575531,0.350598394870758,False,dog,False,False
+commons_31676136,Wikimedia Commons,unknown_breed,Chow Chow,Keeshond,-0.23534095287322998,0.350598394870758,False,dog,False,False
+commons_31676282,Wikimedia Commons,unknown_breed,Chow Chow,Keeshond,-0.15213802456855774,0.350598394870758,False,dog,False,False
+commons_31691476,Wikimedia Commons,unknown_breed,Chow Chow,Pomeranian,0.10778990387916565,0.350598394870758,False,dog,False,False
+commons_31691501,Wikimedia Commons,unknown_breed,Chow Chow,Maine Coon,0.006356358528137207,0.4877055287361145,False,dog,False,False
+commons_31843220,Wikimedia Commons,known,Boxer,Boxer,0.6041448712348938,0.350598394870758,True,dog,False,True
+commons_31843346,Wikimedia Commons,known,Boxer,Boxer,0.6893450021743774,0.350598394870758,True,dog,False,True
+commons_3280118,Wikimedia Commons,unknown_breed,European Shorthair cats,Egyptian Mau,-0.4500241319367406,0.8158261211570543,False,cat,True,False
+commons_3280130,Wikimedia Commons,unknown_breed,European Shorthair cats,Bengal,-1.1893629473497502,0.8158261211570543,False,cat,True,False
+commons_32824130,Wikimedia Commons,unknown_breed,Whippet,Staffordshire Bull Terrier,-0.16689378023147583,0.350598394870758,False,dog,False,False
+commons_32973370,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,-0.04101639986038208,0.350598394870758,False,dog,False,False
+commons_3352175,Wikimedia Commons,unknown_breed,Great Dane,American Pit Bull Terrier,0.05886882543563843,0.350598394870758,False,dog,False,False
+commons_34928622,Wikimedia Commons,non_pet,,Bengal,-0.7496411800384521,0.4877055287361145,False,,False,False
+commons_36366023,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,0.08620065450668335,0.350598394870758,False,dog,False,False
+commons_37808647,Wikimedia Commons,unknown_breed,Selkirk Rex,Persian,-2.3797439893248438,0.8158261211570543,False,cat,True,False
+commons_37808673,Wikimedia Commons,unknown_breed,Selkirk Rex,British Shorthair,-5.173865299913057,0.8158261211570543,False,cat,True,False
+commons_38613115,Wikimedia Commons,unknown_breed,Jack Russell Terrier,American Bulldog,0.23816269636154175,0.350598394870758,False,dog,False,False
+commons_39128831,Wikimedia Commons,unknown_breed,Great Dane,American Pit Bull Terrier,-0.09052985906600952,0.350598394870758,False,dog,False,False
+commons_39128835,Wikimedia Commons,unknown_breed,Great Dane,American Pit Bull Terrier,-0.11670124530792236,0.350598394870758,False,dog,False,False
+commons_39129162,Wikimedia Commons,known,Samoyed,Samoyed,0.8264933228492737,0.350598394870758,True,dog,False,True
+commons_39129171,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,-0.18308240175247192,0.350598394870758,False,dog,False,False
+commons_40589730,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,English Setter,0.022673875093460083,0.350598394870758,False,dog,False,False
+commons_40590534,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,Shiba Inu,-0.0793052613735199,0.350598394870758,False,dog,False,False
+commons_4059863,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,0.12103694677352905,0.350598394870758,False,dog,False,False
+commons_42073765,Wikimedia Commons,unknown_breed,Jack Russell Terrier,American Bulldog,0.20115497708320618,0.350598394870758,False,dog,False,False
+commons_43253740,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,0.19657406210899353,0.350598394870758,False,dog,False,False
+commons_43976532,Wikimedia Commons,non_pet,,American Bulldog,-0.31117644906044006,0.350598394870758,False,,False,False
+commons_46927839,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,Shiba Inu,-0.28758299350738525,0.350598394870758,False,dog,False,False
+commons_47122900,Wikimedia Commons,mixed,,Wheaten Terrier,0.40684470534324646,0.350598394870758,True,dog,False,True
+commons_47669118,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,0.31408214569091797,0.350598394870758,False,dog,False,False
+commons_47879325,Wikimedia Commons,unknown_breed,Weimaraner,American Pit Bull Terrier,0.2169121503829956,0.350598394870758,False,dog,False,False
+commons_47920412,Wikimedia Commons,unknown_breed,Balinese cats,Siamese,-1.3670819467736766,0.8158261211570543,False,cat,True,True
+commons_49867251,Wikimedia Commons,non_pet,,Basset Hound,-0.5539830923080444,0.350598394870758,False,,False,False
+commons_505817,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,0.06942513585090637,0.350598394870758,False,dog,False,False
+commons_5224214,Wikimedia Commons,unknown_breed,Whippet,American Pit Bull Terrier,-0.08798116445541382,0.350598394870758,False,dog,False,False
+commons_53525073,Wikimedia Commons,unknown_breed,Whippet,Miniature Pinscher,-0.1039106547832489,0.350598394870758,False,dog,False,False
+commons_53611133,Wikimedia Commons,non_pet,,Basset Hound,-0.8596703410148621,0.350598394870758,False,,False,False
+commons_5469538,Wikimedia Commons,unknown_breed,Jack Russell Terrier,Beagle,0.046302735805511475,0.350598394870758,False,dog,False,False
+commons_57529349,Wikimedia Commons,mixed,,Havanese,0.24481990933418274,0.350598394870758,False,dog,False,False
+commons_59475696,Wikimedia Commons,known,Pug,Pug,0.9356358051300049,0.350598394870758,True,dog,False,True
+commons_5999084,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Staffordshire Bull Terrier,0.06818042695522308,0.350598394870758,False,dog,False,False
+commons_5999133,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Shiba Inu,-0.011118859052658081,0.350598394870758,False,dog,False,False
+commons_5999144,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Miniature Pinscher,-0.03157922625541687,0.350598394870758,False,dog,False,False
+commons_5999269,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Shiba Inu,-0.11257627606391907,0.350598394870758,False,dog,False,False
+commons_5999285,Wikimedia Commons,unknown_breed,Australian Cattle Dog,German Shorthaired,-0.37090128660202026,0.350598394870758,False,dog,False,False
+commons_60036228,Wikimedia Commons,known,Pug,Pug,0.6154956221580505,0.350598394870758,True,dog,False,True
+commons_62174511,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.299564391374588,0.350598394870758,False,dog,False,False
+commons_62174665,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.12149587273597717,0.350598394870758,False,dog,False,False
+commons_62174887,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.06109204888343811,0.350598394870758,False,dog,False,False
+commons_68291187,Wikimedia Commons,non_pet,,Beagle,-0.5051383376121521,0.350598394870758,False,,False,False
+commons_69223576,Wikimedia Commons,unknown_breed,European Shorthair cats,Egyptian Mau,-1.1219447000684633,0.8158261211570543,False,cat,True,False
+commons_70357589,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,0.21757283806800842,0.350598394870758,False,dog,False,False
+commons_7129802,Wikimedia Commons,known,Pug,Pug,1.1691137552261353,0.350598394870758,True,dog,False,True
+commons_72995239,Wikimedia Commons,unknown_breed,Balinese cats,Ragdoll,-0.762386271314357,0.8158261211570543,False,cat,True,False
+commons_73896751,Wikimedia Commons,known,Boxer,Boxer,0.48363959789276123,0.350598394870758,True,dog,False,True
+commons_7406059,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Miniature Pinscher,0.658105731010437,0.350598394870758,True,dog,False,True
+commons_76527981,Wikimedia Commons,unknown_breed,Whippet,American Pit Bull Terrier,0.20070040225982666,0.350598394870758,False,dog,False,False
+commons_7710319,Wikimedia Commons,unknown_breed,Irish Setter,English Cocker Spaniel,-0.090861976146698,0.350598394870758,False,dog,False,False
+commons_77365947,Wikimedia Commons,known,Boxer,Boxer,0.5937436819076538,0.350598394870758,True,dog,False,True
+commons_77976842,Wikimedia Commons,known,Boxer,Boxer,0.8318901062011719,0.350598394870758,True,dog,False,True
+commons_78767753,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,English Cocker Spaniel,0.15080058574676514,0.350598394870758,False,dog,False,False
+commons_82551910,Wikimedia Commons,known,Pug,Basset Hound,0.08229869604110718,0.350598394870758,False,dog,False,False
+commons_8837014,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Miniature Pinscher,-0.03621503710746765,0.350598394870758,False,dog,False,False
+commons_9014792,Wikimedia Commons,unknown_breed,Australian Cattle Dog,Shiba Inu,0.06757348775863647,0.350598394870758,False,dog,False,False
+commons_90725743,Wikimedia Commons,unknown_breed,Whippet,Beagle,-0.07708221673965454,0.350598394870758,False,dog,False,False
+commons_9520162,Wikimedia Commons,mixed,,Havanese,-0.2592296004295349,0.350598394870758,False,dog,False,False
+commons_9579523,Wikimedia Commons,mixed,,Havanese,0.3555143177509308,0.350598394870758,True,dog,False,True
+commons_96049889,Wikimedia Commons,unknown_breed,Jack Russell Terrier,American Bulldog,-0.1291271150112152,0.350598394870758,False,dog,False,False
+commons_96212998,Wikimedia Commons,unknown_breed,Chow Chow,Shiba Inu,0.2171192169189453,0.350598394870758,False,dog,False,False
+english_cocker_spaniel_109,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6680825352668762,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_110,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.19384905695915222,0.350598394870758,False,dog,False,False
+english_cocker_spaniel_119,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.4588562548160553,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_124,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.5801243185997009,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_132,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6572772860527039,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_136,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.4655792713165283,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_138,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.8216010928153992,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_142,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.49678561091423035,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_153,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6764343976974487,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_166,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.657264769077301,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_167,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.030126571655273438,0.350598394870758,False,dog,False,False
+english_cocker_spaniel_168,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.38116785883903503,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_182,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.2292042374610901,0.350598394870758,False,dog,False,False
+english_cocker_spaniel_186,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.5102105736732483,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_192,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.5342118740081787,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_200,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.7453381419181824,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_24,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.5776889324188232,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_32,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6561755537986755,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_56,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6843580007553101,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_58,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6468614339828491,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_6,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.7413763403892517,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_64,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.5837143659591675,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_67,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6939612627029419,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_76,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.49745285511016846,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_78,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.23783385753631592,0.350598394870758,False,dog,False,False
+english_cocker_spaniel_83,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.600827157497406,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_94,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6110195517539978,0.350598394870758,True,dog,False,True
+english_cocker_spaniel_96,Oxford-IIIT Pet,known,English Cocker Spaniel,English Cocker Spaniel,0.6798942685127258,0.350598394870758,True,dog,False,True
+english_setter_105,Oxford-IIIT Pet,known,English Setter,English Setter,0.40792903304100037,0.350598394870758,True,dog,False,True
+english_setter_119,Oxford-IIIT Pet,known,English Setter,English Setter,0.838548481464386,0.350598394870758,True,dog,False,True
+english_setter_130,Oxford-IIIT Pet,known,English Setter,English Setter,0.6837431788444519,0.350598394870758,True,dog,False,True
+english_setter_135,Oxford-IIIT Pet,known,English Setter,English Setter,0.8175548315048218,0.350598394870758,True,dog,False,True
+english_setter_137,Oxford-IIIT Pet,known,English Setter,English Setter,0.6027753353118896,0.350598394870758,True,dog,False,True
+english_setter_142,Oxford-IIIT Pet,known,English Setter,English Setter,0.9480147957801819,0.350598394870758,True,dog,False,True
+english_setter_156,Oxford-IIIT Pet,known,English Setter,English Setter,0.037870824337005615,0.350598394870758,False,dog,False,False
+english_setter_165,Oxford-IIIT Pet,known,English Setter,English Setter,0.4626280665397644,0.350598394870758,True,dog,False,True
+english_setter_166,Oxford-IIIT Pet,known,English Setter,English Setter,0.45743680000305176,0.350598394870758,True,dog,False,True
+english_setter_175,Oxford-IIIT Pet,known,English Setter,English Setter,0.6881946325302124,0.350598394870758,True,dog,False,True
+english_setter_183,Oxford-IIIT Pet,known,English Setter,English Setter,0.7540010809898376,0.350598394870758,True,dog,False,True
+english_setter_189,Oxford-IIIT Pet,known,English Setter,English Setter,0.9235135912895203,0.350598394870758,True,dog,False,True
+english_setter_193,Oxford-IIIT Pet,known,English Setter,English Setter,0.8116163015365601,0.350598394870758,True,dog,False,True
+english_setter_200,Oxford-IIIT Pet,known,English Setter,English Setter,0.7651954293251038,0.350598394870758,True,dog,False,True
+english_setter_21,Oxford-IIIT Pet,known,English Setter,English Setter,0.923088788986206,0.350598394870758,True,dog,False,True
+english_setter_25,Oxford-IIIT Pet,known,English Setter,English Setter,0.9097946882247925,0.350598394870758,True,dog,False,True
+english_setter_26,Oxford-IIIT Pet,known,English Setter,English Setter,0.7031371593475342,0.350598394870758,True,dog,False,True
+english_setter_27,Oxford-IIIT Pet,known,English Setter,English Setter,0.7044939398765564,0.350598394870758,True,dog,False,True
+english_setter_37,Oxford-IIIT Pet,known,English Setter,English Cocker Spaniel,0.5834588408470154,0.350598394870758,True,dog,False,True
+english_setter_47,Oxford-IIIT Pet,known,English Setter,English Setter,0.28698158264160156,0.350598394870758,False,dog,False,False
+english_setter_51,Oxford-IIIT Pet,known,English Setter,English Setter,0.875004231929779,0.350598394870758,True,dog,False,True
+english_setter_52,Oxford-IIIT Pet,known,English Setter,English Setter,0.8357475399971008,0.350598394870758,True,dog,False,True
+english_setter_56,Oxford-IIIT Pet,known,English Setter,English Setter,0.8105738162994385,0.350598394870758,True,dog,False,True
+english_setter_60,Oxford-IIIT Pet,known,English Setter,English Setter,0.6128159165382385,0.350598394870758,True,dog,False,True
+english_setter_65,Oxford-IIIT Pet,known,English Setter,English Setter,0.8095532059669495,0.350598394870758,True,dog,False,True
+english_setter_70,Oxford-IIIT Pet,known,English Setter,English Setter,0.6932727098464966,0.350598394870758,True,dog,False,True
+english_setter_71,Oxford-IIIT Pet,known,English Setter,English Setter,0.47755688428878784,0.350598394870758,True,dog,False,True
+english_setter_78,Oxford-IIIT Pet,known,English Setter,English Setter,0.8090999722480774,0.350598394870758,True,dog,False,True
+english_setter_86,Oxford-IIIT Pet,known,English Setter,English Setter,0.5970869064331055,0.350598394870758,True,dog,False,True
+english_setter_88,Oxford-IIIT Pet,known,English Setter,English Setter,0.5590038299560547,0.350598394870758,True,dog,False,True
+english_setter_98,Oxford-IIIT Pet,known,English Setter,English Setter,0.8317888975143433,0.350598394870758,True,dog,False,True
+german_shorthaired_101,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,1.0138126611709595,0.350598394870758,True,dog,False,True
+german_shorthaired_113,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,1.0143784284591675,0.350598394870758,True,dog,False,True
+german_shorthaired_115,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,1.0068111419677734,0.350598394870758,True,dog,False,True
+german_shorthaired_12,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9073724150657654,0.350598394870758,True,dog,False,True
+german_shorthaired_133,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.63469398021698,0.350598394870758,True,dog,False,True
+german_shorthaired_136,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.6326863169670105,0.350598394870758,True,dog,False,True
+german_shorthaired_144,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.7559086680412292,0.350598394870758,True,dog,False,True
+german_shorthaired_161,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.47631406784057617,0.350598394870758,True,dog,False,True
+german_shorthaired_172,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.7149912118911743,0.350598394870758,True,dog,False,True
+german_shorthaired_176,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.4186779856681824,0.350598394870758,True,dog,False,True
+german_shorthaired_181,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.7872193455696106,0.350598394870758,True,dog,False,True
+german_shorthaired_2,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.23461487889289856,0.350598394870758,False,dog,False,False
+german_shorthaired_21,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9645349383354187,0.350598394870758,True,dog,False,True
+german_shorthaired_27,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.8330236077308655,0.350598394870758,True,dog,False,True
+german_shorthaired_28,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.658536434173584,0.350598394870758,True,dog,False,True
+german_shorthaired_30,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.8177533745765686,0.350598394870758,True,dog,False,True
+german_shorthaired_33,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.6871792078018188,0.350598394870758,True,dog,False,True
+german_shorthaired_38,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.8693035244941711,0.350598394870758,True,dog,False,True
+german_shorthaired_41,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.6552543044090271,0.350598394870758,True,dog,False,True
+german_shorthaired_6,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,1.0643699169158936,0.350598394870758,True,dog,False,True
+german_shorthaired_62,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9283460378646851,0.350598394870758,True,dog,False,True
+german_shorthaired_65,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9878952503204346,0.350598394870758,True,dog,False,True
+german_shorthaired_66,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,1.0147279500961304,0.350598394870758,True,dog,False,True
+german_shorthaired_68,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.8597972393035889,0.350598394870758,True,dog,False,True
+german_shorthaired_7,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.4913461208343506,0.350598394870758,True,dog,False,True
+german_shorthaired_71,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9339509606361389,0.350598394870758,True,dog,False,True
+german_shorthaired_86,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9960079193115234,0.350598394870758,True,dog,False,True
+german_shorthaired_87,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.7982797026634216,0.350598394870758,True,dog,False,True
+german_shorthaired_88,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.8447712659835815,0.350598394870758,True,dog,False,True
+german_shorthaired_92,Oxford-IIIT Pet,known,German Shorthaired,German Shorthaired,0.9773828983306885,0.350598394870758,True,dog,False,True
+great_pyrenees_106,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.719207227230072,0.350598394870758,True,dog,False,True
+great_pyrenees_109,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5055219531059265,0.350598394870758,True,dog,False,True
+great_pyrenees_118,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5534734129905701,0.350598394870758,True,dog,False,True
+great_pyrenees_126,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.637787401676178,0.350598394870758,True,dog,False,True
+great_pyrenees_136,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7630271911621094,0.350598394870758,True,dog,False,True
+great_pyrenees_142,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.645449161529541,0.350598394870758,True,dog,False,True
+great_pyrenees_155,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.700175404548645,0.350598394870758,True,dog,False,True
+great_pyrenees_157,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.726782500743866,0.350598394870758,True,dog,False,True
+great_pyrenees_158,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7372632026672363,0.350598394870758,True,dog,False,True
+great_pyrenees_162,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7045419812202454,0.350598394870758,True,dog,False,True
+great_pyrenees_166,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7529299855232239,0.350598394870758,True,dog,False,True
+great_pyrenees_168,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.6025481224060059,0.350598394870758,True,dog,False,True
+great_pyrenees_171,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5827909111976624,0.350598394870758,True,dog,False,True
+great_pyrenees_184,Oxford-IIIT Pet,known,Great Pyrenees,Pomeranian,0.41675233840942383,0.350598394870758,True,dog,False,True
+great_pyrenees_185,Oxford-IIIT Pet,known,Great Pyrenees,Samoyed,0.5745276212692261,0.350598394870758,True,dog,False,True
+great_pyrenees_187,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.8041233420372009,0.350598394870758,True,dog,False,True
+great_pyrenees_195,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5450828075408936,0.350598394870758,True,dog,False,True
+great_pyrenees_198,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7304388284683228,0.350598394870758,True,dog,False,True
+great_pyrenees_27,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.6625856161117554,0.350598394870758,True,dog,False,True
+great_pyrenees_29,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5223092436790466,0.350598394870758,True,dog,False,True
+great_pyrenees_3,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7101366519927979,0.350598394870758,True,dog,False,True
+great_pyrenees_32,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.6970043778419495,0.350598394870758,True,dog,False,True
+great_pyrenees_39,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7556421756744385,0.350598394870758,True,dog,False,True
+great_pyrenees_52,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.7361572980880737,0.350598394870758,True,dog,False,True
+great_pyrenees_58,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.6209243535995483,0.350598394870758,True,dog,False,True
+great_pyrenees_73,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5834822654724121,0.350598394870758,True,dog,False,True
+great_pyrenees_8,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.6523741483688354,0.350598394870758,True,dog,False,True
+great_pyrenees_90,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.5211207866668701,0.350598394870758,True,dog,False,True
+great_pyrenees_97,Oxford-IIIT Pet,known,Great Pyrenees,Great Pyrenees,0.8799869418144226,0.350598394870758,True,dog,False,True
+havanese_10,Oxford-IIIT Pet,known,Havanese,Havanese,0.4921264052391052,0.350598394870758,True,dog,False,True
+havanese_107,Oxford-IIIT Pet,known,Havanese,Havanese,0.5674368143081665,0.350598394870758,True,dog,False,True
+havanese_117,Oxford-IIIT Pet,known,Havanese,Havanese,0.8344758152961731,0.350598394870758,True,dog,False,True
+havanese_122,Oxford-IIIT Pet,known,Havanese,Havanese,-0.011346876621246338,0.350598394870758,False,dog,False,False
+havanese_124,Oxford-IIIT Pet,known,Havanese,Havanese,0.2264377772808075,0.350598394870758,False,dog,False,False
+havanese_128,Oxford-IIIT Pet,known,Havanese,Scottish Terrier,0.5217241048812866,0.350598394870758,True,dog,False,True
+havanese_135,Oxford-IIIT Pet,known,Havanese,Havanese,0.6323155760765076,0.350598394870758,True,dog,False,True
+havanese_149,Oxford-IIIT Pet,known,Havanese,Havanese,0.3300606310367584,0.350598394870758,False,dog,False,False
+havanese_15,Oxford-IIIT Pet,known,Havanese,Havanese,0.6855081915855408,0.350598394870758,True,dog,False,True
+havanese_158,Oxford-IIIT Pet,known,Havanese,Havanese,0.7283017635345459,0.350598394870758,True,dog,False,True
+havanese_16,Oxford-IIIT Pet,known,Havanese,Havanese,0.5475891828536987,0.350598394870758,True,dog,False,True
+havanese_160,Oxford-IIIT Pet,known,Havanese,Havanese,0.7243145704269409,0.350598394870758,True,dog,False,True
+havanese_165,Oxford-IIIT Pet,known,Havanese,Havanese,0.7402375936508179,0.350598394870758,True,dog,False,True
+havanese_168,Oxford-IIIT Pet,known,Havanese,Havanese,0.6492669582366943,0.350598394870758,True,dog,False,True
+havanese_197,Oxford-IIIT Pet,known,Havanese,Havanese,0.7463156580924988,0.350598394870758,True,dog,False,True
+havanese_199,Oxford-IIIT Pet,known,Havanese,Havanese,0.10498788952827454,0.350598394870758,False,dog,False,False
+havanese_25,Oxford-IIIT Pet,known,Havanese,Havanese,0.6954135298728943,0.350598394870758,True,dog,False,True
+havanese_35,Oxford-IIIT Pet,known,Havanese,Havanese,0.6618502736091614,0.350598394870758,True,dog,False,True
+havanese_54,Oxford-IIIT Pet,known,Havanese,Havanese,0.5781712532043457,0.350598394870758,True,dog,False,True
+havanese_59,Oxford-IIIT Pet,known,Havanese,Havanese,0.5792747735977173,0.350598394870758,True,dog,False,True
+havanese_61,Oxford-IIIT Pet,known,Havanese,Havanese,0.5333056449890137,0.350598394870758,True,dog,False,True
+havanese_64,Oxford-IIIT Pet,known,Havanese,Havanese,0.5256949067115784,0.350598394870758,True,dog,False,True
+havanese_65,Oxford-IIIT Pet,known,Havanese,Havanese,0.5966379642486572,0.350598394870758,True,dog,False,True
+havanese_69,Oxford-IIIT Pet,known,Havanese,Havanese,0.1001618504524231,0.350598394870758,False,dog,False,False
+havanese_81,Oxford-IIIT Pet,known,Havanese,Havanese,0.635725200176239,0.350598394870758,True,dog,False,True
+havanese_88,Oxford-IIIT Pet,known,Havanese,Havanese,0.743776798248291,0.350598394870758,True,dog,False,True
+havanese_9,Oxford-IIIT Pet,known,Havanese,Havanese,0.8033278584480286,0.350598394870758,True,dog,False,True
+havanese_91,Oxford-IIIT Pet,known,Havanese,Havanese,0.6145217418670654,0.350598394870758,True,dog,False,True
+havanese_97,Oxford-IIIT Pet,known,Havanese,Havanese,0.7101735472679138,0.350598394870758,True,dog,False,True
+japanese_chin_10,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7617471814155579,0.350598394870758,True,dog,False,True
+japanese_chin_100,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.667236864566803,0.350598394870758,True,dog,False,True
+japanese_chin_108,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7487908005714417,0.350598394870758,True,dog,False,True
+japanese_chin_11,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6118452548980713,0.350598394870758,True,dog,False,True
+japanese_chin_119,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7701497077941895,0.350598394870758,True,dog,False,True
+japanese_chin_120,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7585585117340088,0.350598394870758,True,dog,False,True
+japanese_chin_136,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8742021322250366,0.350598394870758,True,dog,False,True
+japanese_chin_139,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.9112133979797363,0.350598394870758,True,dog,False,True
+japanese_chin_144,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6825989484786987,0.350598394870758,True,dog,False,True
+japanese_chin_153,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8590369820594788,0.350598394870758,True,dog,False,True
+japanese_chin_163,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.5887798070907593,0.350598394870758,True,dog,False,True
+japanese_chin_167,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6128759980201721,0.350598394870758,True,dog,False,True
+japanese_chin_17,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7963706254959106,0.350598394870758,True,dog,False,True
+japanese_chin_194,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6319764852523804,0.350598394870758,True,dog,False,True
+japanese_chin_198,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.4985429644584656,0.350598394870758,True,dog,False,True
+japanese_chin_21,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7526359558105469,0.350598394870758,True,dog,False,True
+japanese_chin_29,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6547049283981323,0.350598394870758,True,dog,False,True
+japanese_chin_42,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8800410628318787,0.350598394870758,True,dog,False,True
+japanese_chin_43,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8805636167526245,0.350598394870758,True,dog,False,True
+japanese_chin_62,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.9164236783981323,0.350598394870758,True,dog,False,True
+japanese_chin_65,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8278141021728516,0.350598394870758,True,dog,False,True
+japanese_chin_72,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.8701007962226868,0.350598394870758,True,dog,False,True
+japanese_chin_74,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.7573370933532715,0.350598394870758,True,dog,False,True
+japanese_chin_79,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6302980780601501,0.350598394870758,True,dog,False,True
+japanese_chin_81,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6646833419799805,0.350598394870758,True,dog,False,True
+japanese_chin_82,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6061467528343201,0.350598394870758,True,dog,False,True
+japanese_chin_97,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.3439745306968689,0.350598394870758,False,dog,False,False
+japanese_chin_98,Oxford-IIIT Pet,known,Japanese Chin,Japanese Chin,0.6986123323440552,0.350598394870758,True,dog,False,True
+keeshond_101,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.024247407913208,0.350598394870758,True,dog,False,True
+keeshond_104,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.9275967478752136,0.350598394870758,True,dog,False,True
+keeshond_113,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.6877623796463013,0.350598394870758,True,dog,False,True
+keeshond_115,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.9734293222427368,0.350598394870758,True,dog,False,True
+keeshond_124,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.8441281318664551,0.350598394870758,True,dog,False,True
+keeshond_144,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.0461983680725098,0.350598394870758,True,dog,False,True
+keeshond_149,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.9999297857284546,0.350598394870758,True,dog,False,True
+keeshond_162,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.0289174318313599,0.350598394870758,True,dog,False,True
+keeshond_170,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.926139771938324,0.350598394870758,True,dog,False,True
+keeshond_172,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.151967167854309,0.350598394870758,True,dog,False,True
+keeshond_177,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.0732372999191284,0.350598394870758,True,dog,False,True
+keeshond_183,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.037954330444336,0.350598394870758,True,dog,False,True
+keeshond_187,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.9642653465270996,0.350598394870758,True,dog,False,True
+keeshond_193,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.723675012588501,0.350598394870758,True,dog,False,True
+keeshond_196,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.0717729330062866,0.350598394870758,True,dog,False,True
+keeshond_198,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.1612849235534668,0.350598394870758,True,dog,False,True
+keeshond_22,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.916635274887085,0.350598394870758,True,dog,False,True
+keeshond_24,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.048172950744629,0.350598394870758,True,dog,False,True
+keeshond_32,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.8177745342254639,0.350598394870758,True,dog,False,True
+keeshond_34,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.8006111979484558,0.350598394870758,True,dog,False,True
+keeshond_37,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.243229866027832,0.350598394870758,True,dog,False,True
+keeshond_52,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.8335167765617371,0.350598394870758,True,dog,False,True
+keeshond_56,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.13179612159729,0.350598394870758,True,dog,False,True
+keeshond_60,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.0093095302581787,0.350598394870758,True,dog,False,True
+keeshond_62,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.1165659427642822,0.350598394870758,True,dog,False,True
+keeshond_8,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.8977075815200806,0.350598394870758,True,dog,False,True
+keeshond_80,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.3103885352611542,0.350598394870758,False,dog,False,False
+keeshond_86,Oxford-IIIT Pet,known,Keeshond,Keeshond,1.1184321641921997,0.350598394870758,True,dog,False,True
+keeshond_97,Oxford-IIIT Pet,known,Keeshond,Keeshond,0.9573961496353149,0.350598394870758,True,dog,False,True
+leonberger_101,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.7648600339889526,0.350598394870758,True,dog,False,True
+leonberger_114,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.9936947226524353,0.350598394870758,True,dog,False,True
+leonberger_12,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8614135980606079,0.350598394870758,True,dog,False,True
+leonberger_121,Oxford-IIIT Pet,known,Leonberger,Leonberger,1.0819023847579956,0.350598394870758,True,dog,False,True
+leonberger_122,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.09625405073165894,0.350598394870758,False,dog,False,False
+leonberger_125,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.7912482619285583,0.350598394870758,True,dog,False,True
+leonberger_129,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.957202136516571,0.350598394870758,True,dog,False,True
+leonberger_138,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8699139356613159,0.350598394870758,True,dog,False,True
+leonberger_150,Oxford-IIIT Pet,known,Leonberger,Leonberger,1.0531907081604004,0.350598394870758,True,dog,False,True
+leonberger_155,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.29069432616233826,0.350598394870758,False,dog,False,False
+leonberger_158,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.09025070071220398,0.350598394870758,False,dog,False,False
+leonberger_159,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.7826659679412842,0.350598394870758,True,dog,False,True
+leonberger_163,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8295391798019409,0.350598394870758,True,dog,False,True
+leonberger_180,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.6163251399993896,0.350598394870758,True,dog,False,True
+leonberger_181,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8741505146026611,0.350598394870758,True,dog,False,True
+leonberger_2,Oxford-IIIT Pet,known,Leonberger,Leonberger,1.1514315605163574,0.350598394870758,True,dog,False,True
+leonberger_22,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8256615400314331,0.350598394870758,True,dog,False,True
+leonberger_25,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.877449095249176,0.350598394870758,True,dog,False,True
+leonberger_35,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8185533285140991,0.350598394870758,True,dog,False,True
+leonberger_36,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8996508121490479,0.350598394870758,True,dog,False,True
+leonberger_37,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.4950472414493561,0.350598394870758,True,dog,False,True
+leonberger_5,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8385841250419617,0.350598394870758,True,dog,False,True
+leonberger_52,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.6197092533111572,0.350598394870758,True,dog,False,True
+leonberger_56,Oxford-IIIT Pet,known,Leonberger,Leonberger,1.0476181507110596,0.350598394870758,True,dog,False,True
+leonberger_61,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.7532918453216553,0.350598394870758,True,dog,False,True
+leonberger_69,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.8472128510475159,0.350598394870758,True,dog,False,True
+leonberger_70,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.6174468994140625,0.350598394870758,True,dog,False,True
+leonberger_75,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.9546462893486023,0.350598394870758,True,dog,False,True
+leonberger_91,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.9061189889907837,0.350598394870758,True,dog,False,True
+leonberger_96,Oxford-IIIT Pet,known,Leonberger,Leonberger,0.6606293320655823,0.350598394870758,True,dog,False,True
+miniature_pinscher_102,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5337228178977966,0.350598394870758,True,dog,False,True
+miniature_pinscher_112,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.48931825160980225,0.350598394870758,True,dog,False,True
+miniature_pinscher_136,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.4942798614501953,0.350598394870758,True,dog,False,True
+miniature_pinscher_137,Oxford-IIIT Pet,known,Miniature Pinscher,Chihuahua,0.28271982073783875,0.350598394870758,False,dog,False,False
+miniature_pinscher_142,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6826713681221008,0.350598394870758,True,dog,False,True
+miniature_pinscher_15,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5465872287750244,0.350598394870758,True,dog,False,True
+miniature_pinscher_154,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.7596439123153687,0.350598394870758,True,dog,False,True
+miniature_pinscher_158,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6746646761894226,0.350598394870758,True,dog,False,True
+miniature_pinscher_163,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.45184844732284546,0.350598394870758,True,dog,False,True
+miniature_pinscher_164,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6357200145721436,0.350598394870758,True,dog,False,True
+miniature_pinscher_167,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5258322358131409,0.350598394870758,True,dog,False,True
+miniature_pinscher_168,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.45919501781463623,0.350598394870758,True,dog,False,True
+miniature_pinscher_173,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.7294604778289795,0.350598394870758,True,dog,False,True
+miniature_pinscher_181,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.49849146604537964,0.350598394870758,True,dog,False,True
+miniature_pinscher_184,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5341182351112366,0.350598394870758,True,dog,False,True
+miniature_pinscher_192,Oxford-IIIT Pet,known,Miniature Pinscher,Chihuahua,0.39712053537368774,0.350598394870758,True,dog,False,True
+miniature_pinscher_198,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.2618856430053711,0.350598394870758,False,dog,False,False
+miniature_pinscher_27,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6271617412567139,0.350598394870758,True,dog,False,True
+miniature_pinscher_30,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6604347825050354,0.350598394870758,True,dog,False,True
+miniature_pinscher_42,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.3438638746738434,0.350598394870758,False,dog,False,False
+miniature_pinscher_43,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.29925137758255005,0.350598394870758,False,dog,False,False
+miniature_pinscher_46,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5866515636444092,0.350598394870758,True,dog,False,True
+miniature_pinscher_56,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.625808596611023,0.350598394870758,True,dog,False,True
+miniature_pinscher_61,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.5675379633903503,0.350598394870758,True,dog,False,True
+miniature_pinscher_80,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.48851507902145386,0.350598394870758,True,dog,False,True
+miniature_pinscher_82,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.43388891220092773,0.350598394870758,True,dog,False,True
+miniature_pinscher_86,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.652915894985199,0.350598394870758,True,dog,False,True
+miniature_pinscher_90,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.4447069764137268,0.350598394870758,True,dog,False,True
+miniature_pinscher_98,Oxford-IIIT Pet,known,Miniature Pinscher,Miniature Pinscher,0.6942059993743896,0.350598394870758,True,dog,False,True
+newfoundland_103,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.9541504979133606,0.350598394870758,True,dog,False,True
+newfoundland_111,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.9604995846748352,0.350598394870758,True,dog,False,True
+newfoundland_124,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.740334153175354,0.350598394870758,True,dog,False,True
+newfoundland_131,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.5559207797050476,0.350598394870758,True,dog,False,True
+newfoundland_133,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.704855740070343,0.350598394870758,True,dog,False,True
+newfoundland_15,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.8290367722511292,0.350598394870758,True,dog,False,True
+newfoundland_157,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.601425051689148,0.350598394870758,True,dog,False,True
+newfoundland_160,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.9833941459655762,0.350598394870758,True,dog,False,True
+newfoundland_173,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.7074400186538696,0.350598394870758,True,dog,False,True
+newfoundland_175,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.8340200185775757,0.350598394870758,True,dog,False,True
+newfoundland_179,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.3632252812385559,0.350598394870758,True,dog,False,True
+newfoundland_185,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.5062046051025391,0.350598394870758,True,dog,False,True
+newfoundland_187,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.49832141399383545,0.350598394870758,True,dog,False,True
+newfoundland_191,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.32367247343063354,0.350598394870758,False,dog,False,False
+newfoundland_2,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.5988705158233643,0.350598394870758,True,dog,False,True
+newfoundland_37,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.47361278533935547,0.350598394870758,True,dog,False,True
+newfoundland_39,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.6968685984611511,0.350598394870758,True,dog,False,True
+newfoundland_41,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.9665610790252686,0.350598394870758,True,dog,False,True
+newfoundland_49,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.7993540167808533,0.350598394870758,True,dog,False,True
+newfoundland_52,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.5144979953765869,0.350598394870758,True,dog,False,True
+newfoundland_53,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.9791299700737,0.350598394870758,True,dog,False,True
+newfoundland_57,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.8251898288726807,0.350598394870758,True,dog,False,True
+newfoundland_58,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.8742231726646423,0.350598394870758,True,dog,False,True
+newfoundland_59,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,1.0479819774627686,0.350598394870758,True,dog,False,True
+newfoundland_60,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,1.0514183044433594,0.350598394870758,True,dog,False,True
+newfoundland_62,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.4117244482040405,0.350598394870758,True,dog,False,True
+newfoundland_64,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.7216030359268188,0.350598394870758,True,dog,False,True
+newfoundland_68,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.4967420995235443,0.350598394870758,True,dog,False,True
+newfoundland_72,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.5073229670524597,0.350598394870758,True,dog,False,True
+newfoundland_9,Oxford-IIIT Pet,known,Newfoundland,Newfoundland,0.721963107585907,0.350598394870758,True,dog,False,True
+pomeranian_100,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.990419328212738,0.350598394870758,True,dog,False,True
+pomeranian_103,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9061041474342346,0.350598394870758,True,dog,False,True
+pomeranian_139,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9638728499412537,0.350598394870758,True,dog,False,True
+pomeranian_147,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.34457969665527344,0.350598394870758,False,dog,False,False
+pomeranian_154,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.770034909248352,0.350598394870758,True,dog,False,True
+pomeranian_155,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8609241843223572,0.350598394870758,True,dog,False,True
+pomeranian_156,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8580194115638733,0.350598394870758,True,dog,False,True
+pomeranian_158,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9397794604301453,0.350598394870758,True,dog,False,True
+pomeranian_16,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8464787602424622,0.350598394870758,True,dog,False,True
+pomeranian_163,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.7842198014259338,0.350598394870758,True,dog,False,True
+pomeranian_173,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,1.0493366718292236,0.350598394870758,True,dog,False,True
+pomeranian_174,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,1.0225163698196411,0.350598394870758,True,dog,False,True
+pomeranian_198,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9449872970581055,0.350598394870758,True,dog,False,True
+pomeranian_20,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9065383672714233,0.350598394870758,True,dog,False,True
+pomeranian_22,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,1.0377660989761353,0.350598394870758,True,dog,False,True
+pomeranian_30,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.7600523233413696,0.350598394870758,True,dog,False,True
+pomeranian_41,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.7228759527206421,0.350598394870758,True,dog,False,True
+pomeranian_45,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8295908570289612,0.350598394870758,True,dog,False,True
+pomeranian_49,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.997982919216156,0.350598394870758,True,dog,False,True
+pomeranian_51,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9175371527671814,0.350598394870758,True,dog,False,True
+pomeranian_6,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,1.0138208866119385,0.350598394870758,True,dog,False,True
+pomeranian_77,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.839608907699585,0.350598394870758,True,dog,False,True
+pomeranian_8,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.9682043194770813,0.350598394870758,True,dog,False,True
+pomeranian_80,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.5084525346755981,0.350598394870758,True,dog,False,True
+pomeranian_84,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8575242757797241,0.350598394870758,True,dog,False,True
+pomeranian_85,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.920732319355011,0.350598394870758,True,dog,False,True
+pomeranian_89,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.7598605751991272,0.350598394870758,True,dog,False,True
+pomeranian_91,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.8134517073631287,0.350598394870758,True,dog,False,True
+pomeranian_96,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,0.869240939617157,0.350598394870758,True,dog,False,True
+pomeranian_98,Oxford-IIIT Pet,known,Pomeranian,Pomeranian,1.0014946460723877,0.350598394870758,True,dog,False,True
+pug_100,Oxford-IIIT Pet,known,Pug,Pug,1.1622507572174072,0.350598394870758,True,dog,False,True
+pug_118,Oxford-IIIT Pet,known,Pug,Pug,1.1040968894958496,0.350598394870758,True,dog,False,True
+pug_119,Oxford-IIIT Pet,known,Pug,Pug,0.9849516153335571,0.350598394870758,True,dog,False,True
+pug_12,Oxford-IIIT Pet,known,Pug,Pug,1.1646850109100342,0.350598394870758,True,dog,False,True
+pug_126,Oxford-IIIT Pet,known,Pug,Pug,1.1059882640838623,0.350598394870758,True,dog,False,True
+pug_133,Oxford-IIIT Pet,known,Pug,Pug,1.0020021200180054,0.350598394870758,True,dog,False,True
+pug_14,Oxford-IIIT Pet,known,Pug,Pug,1.1409363746643066,0.350598394870758,True,dog,False,True
+pug_147,Oxford-IIIT Pet,known,Pug,Pug,1.2010576725006104,0.350598394870758,True,dog,False,True
+pug_149,Oxford-IIIT Pet,known,Pug,Pug,0.8672211766242981,0.350598394870758,True,dog,False,True
+pug_15,Oxford-IIIT Pet,known,Pug,Pug,1.0419577360153198,0.350598394870758,True,dog,False,True
+pug_159,Oxford-IIIT Pet,known,Pug,Pug,0.9872710704803467,0.350598394870758,True,dog,False,True
+pug_189,Oxford-IIIT Pet,known,Pug,American Pit Bull Terrier,0.3033885359764099,0.350598394870758,False,dog,False,False
+pug_198,Oxford-IIIT Pet,known,Pug,Pug,1.1199491024017334,0.350598394870758,True,dog,False,True
+pug_199,Oxford-IIIT Pet,known,Pug,Pug,1.0316641330718994,0.350598394870758,True,dog,False,True
+pug_2,Oxford-IIIT Pet,known,Pug,Pug,1.0710089206695557,0.350598394870758,True,dog,False,True
+pug_28,Oxford-IIIT Pet,known,Pug,Pug,1.1662938594818115,0.350598394870758,True,dog,False,True
+pug_29,Oxford-IIIT Pet,known,Pug,Pug,1.2090604305267334,0.350598394870758,True,dog,False,True
+pug_39,Oxford-IIIT Pet,known,Pug,Pug,1.107142686843872,0.350598394870758,True,dog,False,True
+pug_45,Oxford-IIIT Pet,known,Pug,Pug,1.05645751953125,0.350598394870758,True,dog,False,True
+pug_60,Oxford-IIIT Pet,known,Pug,Pug,1.0098365545272827,0.350598394870758,True,dog,False,True
+pug_68,Oxford-IIIT Pet,known,Pug,Pug,0.9741678237915039,0.350598394870758,True,dog,False,True
+pug_69,Oxford-IIIT Pet,known,Pug,Pug,1.113722562789917,0.350598394870758,True,dog,False,True
+pug_7,Oxford-IIIT Pet,known,Pug,Pug,0.8934831619262695,0.350598394870758,True,dog,False,True
+pug_76,Oxford-IIIT Pet,known,Pug,Pug,0.9493280053138733,0.350598394870758,True,dog,False,True
+pug_77,Oxford-IIIT Pet,known,Pug,Pug,0.8373083472251892,0.350598394870758,True,dog,False,True
+pug_8,Oxford-IIIT Pet,known,Pug,Pug,1.176234483718872,0.350598394870758,True,dog,False,True
+pug_87,Oxford-IIIT Pet,known,Pug,Pug,1.1583020687103271,0.350598394870758,True,dog,False,True
+pug_9,Oxford-IIIT Pet,known,Pug,Pug,0.5530737638473511,0.350598394870758,True,dog,False,True
+pug_95,Oxford-IIIT Pet,known,Pug,Pug,1.1562557220458984,0.350598394870758,True,dog,False,True
+pug_97,Oxford-IIIT Pet,known,Pug,Pug,1.1142687797546387,0.350598394870758,True,dog,False,True
+saint_bernard_100,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.902014434337616,0.350598394870758,True,dog,False,True
+saint_bernard_105,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8925685882568359,0.350598394870758,True,dog,False,True
+saint_bernard_111,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.6452445387840271,0.350598394870758,True,dog,False,True
+saint_bernard_120,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.628019392490387,0.350598394870758,True,dog,False,True
+saint_bernard_124,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.121819257736206,0.350598394870758,True,dog,False,True
+saint_bernard_127,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9855049252510071,0.350598394870758,True,dog,False,True
+saint_bernard_128,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9586333632469177,0.350598394870758,True,dog,False,True
+saint_bernard_135,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.859670877456665,0.350598394870758,True,dog,False,True
+saint_bernard_140,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8986629247665405,0.350598394870758,True,dog,False,True
+saint_bernard_141,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9570392370223999,0.350598394870758,True,dog,False,True
+saint_bernard_153,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.0894792079925537,0.350598394870758,True,dog,False,True
+saint_bernard_154,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8438212871551514,0.350598394870758,True,dog,False,True
+saint_bernard_156,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9260465502738953,0.350598394870758,True,dog,False,True
+saint_bernard_164,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.0713691711425781,0.350598394870758,True,dog,False,True
+saint_bernard_167,Oxford-IIIT Pet,known,Saint Bernard,English Setter,-0.10880473256111145,0.350598394870758,False,dog,False,False
+saint_bernard_182,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9278329014778137,0.350598394870758,True,dog,False,True
+saint_bernard_191,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.9258632063865662,0.350598394870758,True,dog,False,True
+saint_bernard_193,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8586322069168091,0.350598394870758,True,dog,False,True
+saint_bernard_2,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8793240785598755,0.350598394870758,True,dog,False,True
+saint_bernard_27,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8295606970787048,0.350598394870758,True,dog,False,True
+saint_bernard_29,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.693899929523468,0.350598394870758,True,dog,False,True
+saint_bernard_31,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.0187606811523438,0.350598394870758,True,dog,False,True
+saint_bernard_40,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.0612273216247559,0.350598394870758,True,dog,False,True
+saint_bernard_42,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.6093524694442749,0.350598394870758,True,dog,False,True
+saint_bernard_5,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.7911699414253235,0.350598394870758,True,dog,False,True
+saint_bernard_55,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.0810949802398682,0.350598394870758,True,dog,False,True
+saint_bernard_56,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.8973167538642883,0.350598394870758,True,dog,False,True
+saint_bernard_59,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.6108859777450562,0.350598394870758,True,dog,False,True
+saint_bernard_82,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,0.7688748240470886,0.350598394870758,True,dog,False,True
+saint_bernard_84,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.014666199684143,0.350598394870758,True,dog,False,True
+saint_bernard_87,Oxford-IIIT Pet,known,Saint Bernard,Saint Bernard,1.1338920593261719,0.350598394870758,True,dog,False,True
+samoyed_107,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7730511426925659,0.350598394870758,True,dog,False,True
+samoyed_113,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7947201728820801,0.350598394870758,True,dog,False,True
+samoyed_116,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8728166818618774,0.350598394870758,True,dog,False,True
+samoyed_119,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6992893218994141,0.350598394870758,True,dog,False,True
+samoyed_121,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7178858518600464,0.350598394870758,True,dog,False,True
+samoyed_123,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8570652604103088,0.350598394870758,True,dog,False,True
+samoyed_125,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7616111636161804,0.350598394870758,True,dog,False,True
+samoyed_128,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6190072298049927,0.350598394870758,True,dog,False,True
+samoyed_13,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6446535587310791,0.350598394870758,True,dog,False,True
+samoyed_139,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6714412569999695,0.350598394870758,True,dog,False,True
+samoyed_140,Oxford-IIIT Pet,known,Samoyed,Pomeranian,0.5427499413490295,0.350598394870758,True,dog,False,True
+samoyed_141,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.5542375445365906,0.350598394870758,True,dog,False,True
+samoyed_144,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.94366854429245,0.350598394870758,True,dog,False,True
+samoyed_152,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8882506489753723,0.350598394870758,True,dog,False,True
+samoyed_16,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7446306943893433,0.350598394870758,True,dog,False,True
+samoyed_165,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6361220479011536,0.350598394870758,True,dog,False,True
+samoyed_167,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7567309737205505,0.350598394870758,True,dog,False,True
+samoyed_171,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6310938000679016,0.350598394870758,True,dog,False,True
+samoyed_199,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8346078991889954,0.350598394870758,True,dog,False,True
+samoyed_22,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7636256217956543,0.350598394870758,True,dog,False,True
+samoyed_31,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7662588357925415,0.350598394870758,True,dog,False,True
+samoyed_41,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8962705731391907,0.350598394870758,True,dog,False,True
+samoyed_55,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7442574501037598,0.350598394870758,True,dog,False,True
+samoyed_71,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7488946318626404,0.350598394870758,True,dog,False,True
+samoyed_76,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.8083316683769226,0.350598394870758,True,dog,False,True
+samoyed_77,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7895452976226807,0.350598394870758,True,dog,False,True
+samoyed_8,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.5498327612876892,0.350598394870758,True,dog,False,True
+samoyed_84,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.6865990161895752,0.350598394870758,True,dog,False,True
+samoyed_85,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7347420454025269,0.350598394870758,True,dog,False,True
+samoyed_94,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.5545421838760376,0.350598394870758,True,dog,False,True
+samoyed_98,Oxford-IIIT Pet,known,Samoyed,Samoyed,0.7059547901153564,0.350598394870758,True,dog,False,True
+scottish_terrier_102,Oxford-IIIT Pet,known,Scottish Terrier,Chihuahua,0.05189386010169983,0.350598394870758,False,dog,False,False
+scottish_terrier_112,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.8899720311164856,0.350598394870758,True,dog,False,True
+scottish_terrier_115,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9113621711730957,0.350598394870758,True,dog,False,True
+scottish_terrier_129,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.7541425228118896,0.350598394870758,True,dog,False,True
+scottish_terrier_132,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9595434069633484,0.350598394870758,True,dog,False,True
+scottish_terrier_136,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.4149744510650635,0.350598394870758,True,dog,False,True
+scottish_terrier_142,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.7807164192199707,0.350598394870758,True,dog,False,True
+scottish_terrier_144,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.586419403553009,0.350598394870758,True,dog,False,True
+scottish_terrier_151,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.8391999006271362,0.350598394870758,True,dog,False,True
+scottish_terrier_158,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9755378365516663,0.350598394870758,True,dog,False,True
+scottish_terrier_163,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.907005250453949,0.350598394870758,True,dog,False,True
+scottish_terrier_166,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.7283309698104858,0.350598394870758,True,dog,False,True
+scottish_terrier_178,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.4831639528274536,0.350598394870758,True,dog,False,True
+scottish_terrier_193,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.6569423079490662,0.350598394870758,True,dog,False,True
+scottish_terrier_194,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,1.0221699476242065,0.350598394870758,True,dog,False,True
+scottish_terrier_199,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.5267977714538574,0.350598394870758,True,dog,False,True
+scottish_terrier_22,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9164841175079346,0.350598394870758,True,dog,False,True
+scottish_terrier_27,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.5484732985496521,0.350598394870758,True,dog,False,True
+scottish_terrier_28,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.8718047738075256,0.350598394870758,True,dog,False,True
+scottish_terrier_33,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.7144557237625122,0.350598394870758,True,dog,False,True
+scottish_terrier_57,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.7893168926239014,0.350598394870758,True,dog,False,True
+scottish_terrier_63,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.8551545739173889,0.350598394870758,True,dog,False,True
+scottish_terrier_65,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9077557325363159,0.350598394870758,True,dog,False,True
+scottish_terrier_74,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.4051715135574341,0.350598394870758,True,dog,False,True
+scottish_terrier_75,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.3009926676750183,0.350598394870758,False,dog,False,False
+scottish_terrier_80,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.9661127328872681,0.350598394870758,True,dog,False,True
+scottish_terrier_85,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.42483532428741455,0.350598394870758,True,dog,False,True
+scottish_terrier_86,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.5822648406028748,0.350598394870758,True,dog,False,True
+scottish_terrier_88,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.8900707364082336,0.350598394870758,True,dog,False,True
+scottish_terrier_95,Oxford-IIIT Pet,known,Scottish Terrier,Scottish Terrier,0.6572988033294678,0.350598394870758,True,dog,False,True
+shiba_inu_1,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.36317652463912964,0.350598394870758,True,dog,False,True
+shiba_inu_101,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.45004287362098694,0.350598394870758,True,dog,False,True
+shiba_inu_105,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.5812786221504211,0.350598394870758,True,dog,False,True
+shiba_inu_113,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.7417678833007812,0.350598394870758,True,dog,False,True
+shiba_inu_114,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8327562808990479,0.350598394870758,True,dog,False,True
+shiba_inu_118,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6437843441963196,0.350598394870758,True,dog,False,True
+shiba_inu_12,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.7012473940849304,0.350598394870758,True,dog,False,True
+shiba_inu_125,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8560937643051147,0.350598394870758,True,dog,False,True
+shiba_inu_130,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6264729499816895,0.350598394870758,True,dog,False,True
+shiba_inu_152,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.2549692392349243,0.350598394870758,False,dog,False,False
+shiba_inu_168,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6893011331558228,0.350598394870758,True,dog,False,True
+shiba_inu_171,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6461868286132812,0.350598394870758,True,dog,False,True
+shiba_inu_182,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8641293048858643,0.350598394870758,True,dog,False,True
+shiba_inu_186,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6015086770057678,0.350598394870758,True,dog,False,True
+shiba_inu_193,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.4574551582336426,0.350598394870758,True,dog,False,True
+shiba_inu_205,Oxford-IIIT Pet,known,Shiba Inu,Samoyed,0.36644235253334045,0.350598394870758,True,dog,False,True
+shiba_inu_208,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8771148920059204,0.350598394870758,True,dog,False,True
+shiba_inu_212,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.4130038321018219,0.350598394870758,True,dog,False,True
+shiba_inu_25,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.5078518390655518,0.350598394870758,True,dog,False,True
+shiba_inu_37,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.7512125372886658,0.350598394870758,True,dog,False,True
+shiba_inu_46,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.7297011613845825,0.350598394870758,True,dog,False,True
+shiba_inu_51,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.4162873923778534,0.350598394870758,True,dog,False,True
+shiba_inu_58,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8652222156524658,0.350598394870758,True,dog,False,True
+shiba_inu_59,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8670110106468201,0.350598394870758,True,dog,False,True
+shiba_inu_64,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8925161957740784,0.350598394870758,True,dog,False,True
+shiba_inu_7,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8097809553146362,0.350598394870758,True,dog,False,True
+shiba_inu_71,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8968039155006409,0.350598394870758,True,dog,False,True
+shiba_inu_83,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.6251911520957947,0.350598394870758,True,dog,False,True
+shiba_inu_89,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8032083511352539,0.350598394870758,True,dog,False,True
+shiba_inu_9,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.8413727879524231,0.350598394870758,True,dog,False,True
+shiba_inu_97,Oxford-IIIT Pet,known,Shiba Inu,Shiba Inu,0.7240440249443054,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_105,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,American Pit Bull Terrier,0.43246978521347046,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_110,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5946638584136963,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_111,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.2688988745212555,0.350598394870758,False,dog,False,False
+staffordshire_bull_terrier_130,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6928037405014038,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_133,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,American Bulldog,0.3142813444137573,0.350598394870758,False,dog,False,False
+staffordshire_bull_terrier_144,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.3934532403945923,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_145,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.4731060862541199,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_149,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.4054297208786011,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_156,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.41276293992996216,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_162,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5700441002845764,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_184,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7222550511360168,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_19,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.14036449790000916,0.350598394870758,False,dog,False,False
+staffordshire_bull_terrier_199,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6851791739463806,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_201,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.7038361430168152,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_25,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5983914136886597,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_27,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,American Pit Bull Terrier,0.5267601013183594,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_30,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5637490749359131,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_46,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6534043550491333,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_49,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6805853247642517,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_58,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5253768563270569,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_70,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.44759249687194824,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_80,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5378383994102478,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_81,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.687549352645874,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_82,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.5790983438491821,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_83,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.46887311339378357,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_9,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,American Bulldog,0.46510690450668335,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_92,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6037878394126892,0.350598394870758,True,dog,False,True
+staffordshire_bull_terrier_93,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,American Bulldog,0.4902794361114502,0.350598394870758,True,dog,False,True
+wheaten_terrier_112,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.8660776615142822,0.350598394870758,True,dog,False,True
+wheaten_terrier_12,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.8188040256500244,0.350598394870758,True,dog,False,True
+wheaten_terrier_120,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.5232782363891602,0.350598394870758,True,dog,False,True
+wheaten_terrier_134,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.544869601726532,0.350598394870758,True,dog,False,True
+wheaten_terrier_141,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7208369374275208,0.350598394870758,True,dog,False,True
+wheaten_terrier_149,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.8134011030197144,0.350598394870758,True,dog,False,True
+wheaten_terrier_150,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7825070023536682,0.350598394870758,True,dog,False,True
+wheaten_terrier_152,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.6435654163360596,0.350598394870758,True,dog,False,True
+wheaten_terrier_17,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.6154828667640686,0.350598394870758,True,dog,False,True
+wheaten_terrier_176,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7746763229370117,0.350598394870758,True,dog,False,True
+wheaten_terrier_177,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7892279028892517,0.350598394870758,True,dog,False,True
+wheaten_terrier_181,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7714148759841919,0.350598394870758,True,dog,False,True
+wheaten_terrier_182,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7377811670303345,0.350598394870758,True,dog,False,True
+wheaten_terrier_193,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.8181778788566589,0.350598394870758,True,dog,False,True
+wheaten_terrier_195,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.2485238015651703,0.350598394870758,False,dog,False,False
+wheaten_terrier_197,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.8431123495101929,0.350598394870758,True,dog,False,True
+wheaten_terrier_200,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7734121680259705,0.350598394870758,True,dog,False,True
+wheaten_terrier_23,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.5666232109069824,0.350598394870758,True,dog,False,True
+wheaten_terrier_25,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7796239256858826,0.350598394870758,True,dog,False,True
+wheaten_terrier_27,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.6521378755569458,0.350598394870758,True,dog,False,True
+wheaten_terrier_33,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.9589582085609436,0.350598394870758,True,dog,False,True
+wheaten_terrier_36,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.01268276572227478,0.350598394870758,False,dog,False,False
+wheaten_terrier_39,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.5635145306587219,0.350598394870758,True,dog,False,True
+wheaten_terrier_54,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7445523738861084,0.350598394870758,True,dog,False,True
+wheaten_terrier_60,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.6484682559967041,0.350598394870758,True,dog,False,True
+wheaten_terrier_7,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.49308767914772034,0.350598394870758,True,dog,False,True
+wheaten_terrier_8,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.7424437999725342,0.350598394870758,True,dog,False,True
+wheaten_terrier_82,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.726348340511322,0.350598394870758,True,dog,False,True
+wheaten_terrier_99,Oxford-IIIT Pet,known,Wheaten Terrier,Wheaten Terrier,0.9489498734474182,0.350598394870758,True,dog,False,True
+yorkshire_terrier_105,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7597826719284058,0.350598394870758,True,dog,False,True
+yorkshire_terrier_109,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.594627857208252,0.350598394870758,True,dog,False,True
+yorkshire_terrier_113,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,-0.008618831634521484,0.350598394870758,False,dog,False,False
+yorkshire_terrier_124,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.3155110478401184,0.350598394870758,False,dog,False,False
+yorkshire_terrier_140,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.8249292373657227,0.350598394870758,True,dog,False,True
+yorkshire_terrier_141,Oxford-IIIT Pet,known,Yorkshire Terrier,Scottish Terrier,0.2229154407978058,0.350598394870758,False,dog,False,False
+yorkshire_terrier_144,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.5478917360305786,0.350598394870758,True,dog,False,True
+yorkshire_terrier_150,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.37387943267822266,0.350598394870758,True,dog,False,True
+yorkshire_terrier_153,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.4413374662399292,0.350598394870758,True,dog,False,True
+yorkshire_terrier_16,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.794386625289917,0.350598394870758,True,dog,False,True
+yorkshire_terrier_170,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7101497650146484,0.350598394870758,True,dog,False,True
+yorkshire_terrier_173,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.8257248401641846,0.350598394870758,True,dog,False,True
+yorkshire_terrier_175,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.8245192766189575,0.350598394870758,True,dog,False,True
+yorkshire_terrier_179,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.775678277015686,0.350598394870758,True,dog,False,True
+yorkshire_terrier_196,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7136683464050293,0.350598394870758,True,dog,False,True
+yorkshire_terrier_197,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.5295372009277344,0.350598394870758,True,dog,False,True
+yorkshire_terrier_199,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.6296730637550354,0.350598394870758,True,dog,False,True
+yorkshire_terrier_24,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.5521194934844971,0.350598394870758,True,dog,False,True
+yorkshire_terrier_32,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.627844512462616,0.350598394870758,True,dog,False,True
+yorkshire_terrier_36,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.5428233742713928,0.350598394870758,True,dog,False,True
+yorkshire_terrier_45,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.6422899961471558,0.350598394870758,True,dog,False,True
+yorkshire_terrier_7,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.5791549682617188,0.350598394870758,True,dog,False,True
+yorkshire_terrier_71,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.4627053737640381,0.350598394870758,True,dog,False,True
+yorkshire_terrier_76,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7287161350250244,0.350598394870758,True,dog,False,True
+yorkshire_terrier_80,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7536517977714539,0.350598394870758,True,dog,False,True
+yorkshire_terrier_82,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7680243849754333,0.350598394870758,True,dog,False,True
+yorkshire_terrier_85,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.6401965022087097,0.350598394870758,True,dog,False,True
+yorkshire_terrier_88,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.7278597950935364,0.350598394870758,True,dog,False,True
+yorkshire_terrier_91,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.6391652822494507,0.350598394870758,True,dog,False,True
+yorkshire_terrier_93,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.38499993085861206,0.350598394870758,True,dog,False,True
+yorkshire_terrier_94,Oxford-IIIT Pet,known,Yorkshire Terrier,Yorkshire Terrier,0.43167704343795776,0.350598394870758,True,dog,False,True

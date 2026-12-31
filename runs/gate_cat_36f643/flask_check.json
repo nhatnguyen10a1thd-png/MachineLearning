@@ -1,0 +1,57 @@
+[
+  {
+    "image_id": "commons_18125359",
+    "status": "rejected",
+    "milliseconds": 461
+  },
+  {
+    "image_id": "Abyssinian_153",
+    "status": "rejected",
+    "milliseconds": 451
+  },
+  {
+    "image_id": "Maine_Coon_145",
+    "status": "accepted",
+    "milliseconds": 1234
+  },
+  {
+    "image_id": "commons_30271823",
+    "status": "rejected",
+    "milliseconds": 625
+  },
+  {
+    "image_id": "american_pit_bull_terrier_184",
+    "status": "rejected",
+    "milliseconds": 472
+  },
+  {
+    "image_id": "american_pit_bull_terrier_60",
+    "status": "accepted",
+    "milliseconds": 421
+  },
+  {
+    "image_id": "commons_127085654",
+    "status": "rejected",
+    "milliseconds": 636
+  },
+  {
+    "image_id": "commons_9579523",
+    "status": "accepted",
+    "milliseconds": 489
+  },
+  {
+    "image_id": "commons_47669118",
+    "status": "rejected",
+    "milliseconds": 457
+  },
+  {
+    "image_id": "commons_102987755",
+    "status": "accepted",
+    "milliseconds": 399
+  },
+  {
+    "image_id": "commons_31691501",
+    "status": "rejected",
+    "milliseconds": 312
+  }
+]

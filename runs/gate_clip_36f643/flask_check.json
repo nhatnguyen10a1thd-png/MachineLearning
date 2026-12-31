@@ -1,0 +1,47 @@
+[
+  {
+    "image_id": "Egyptian_Mau_35",
+    "status": "rejected",
+    "milliseconds": 590
+  },
+  {
+    "image_id": "american_pit_bull_terrier_60",
+    "status": "accepted",
+    "milliseconds": 558
+  },
+  {
+    "image_id": "commons_159544464",
+    "status": "rejected",
+    "milliseconds": 570
+  },
+  {
+    "image_id": "commons_27882868",
+    "status": "accepted",
+    "milliseconds": 527
+  },
+  {
+    "image_id": "commons_127085654",
+    "status": "rejected",
+    "milliseconds": 559
+  },
+  {
+    "image_id": "commons_9579523",
+    "status": "accepted",
+    "milliseconds": 547
+  },
+  {
+    "image_id": "commons_18125359",
+    "status": "rejected",
+    "milliseconds": 549
+  },
+  {
+    "image_id": "commons_37808647",
+    "status": "rejected",
+    "milliseconds": 550
+  },
+  {
+    "image_id": "commons_102987755",
+    "status": "accepted",
+    "milliseconds": 496
+  }
+]

@@ -1,0 +1,13 @@
+species,scope,model,hits,total,rate
+all,known,before,1000,1132,0.88339
+all,known,accepted,1042,1132,0.92049
+all,unknown_breed,before,84,95,0.88421
+all,unknown_breed,accepted,92,95,0.96842
+dog,known,before,709,761,0.93167
+dog,known,accepted,709,761,0.93167
+dog,unknown_breed,before,63,66,0.95455
+dog,unknown_breed,accepted,63,66,0.95455
+cat,known,before,291,371,0.78437
+cat,known,accepted,333,371,0.89757
+cat,unknown_breed,before,21,29,0.72414
+cat,unknown_breed,accepted,29,29,1.0
