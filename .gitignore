@@ -1,0 +1,10 @@
+.venv/
+.venv-petlens/
+__pycache__/
+.ipynb_checkpoints/
+data/
+docs/Tailieu/
+.github/modernize/.runtime/
+models/candidates/
+models/*.pth
+*.part

@@ -1,0 +1,7 @@
+﻿Hạng mục,Số lượng,Quyết định
+Ảnh train,3128,Giữ đầy đủ nhãn giống
+Ảnh validation,552,Để riêng sau khi kiểm tra phép chia
+Ảnh có ít nhất một cờ IQR,852,Xem ngoại lệ trước khi quyết định
+Mặt nạ chỉ có nền,7,Bỏ qua khi tạo nhãn phân đoạn
+Ảnh có vùng thú cưng,3121,Bỏ qua các pixel mã 3
+Điểm có nhãn nhị phân,44429,"Thú cưng là 1, nền là 0"

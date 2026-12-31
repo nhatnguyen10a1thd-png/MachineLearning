@@ -1,0 +1,6 @@
+﻿id,actual,predicted,confidence,iou,pet_area
+Bengal_192,Bengal,Bengal,0.98542655,0.98891336,0.21335
+samoyed_191,Samoyed,Samoyed,0.998225,0.94088984,0.07126
+pug_193,Pug,Pug,0.9999504,0.98932505,0.3988
+boxer_59,Boxer,American Bulldog,0.99997044,0.9990984,0.49046
+Maine_Coon_268,Maine Coon,Maine Coon,0.5230604,0.0,0.18802

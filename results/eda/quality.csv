@@ -1,0 +1,22 @@
+﻿,Kiểu,Số thiếu,Thiếu (%),Phân biệt
+id,object,0,0.0,3128
+label,int64,0,0.0,37
+species,int64,0,0.0,2
+split,object,0,0.0,1
+width,int64,0,0.0,274
+height,int64,0,0.0,304
+mode,object,0,0.0,2
+digest,object,0,0.0,3128
+pet_area,float64,0,0.0,2984
+breed,object,0,0.0,37
+animal,object,0,0.0,2
+aspect,float64,0,0.0,556
+megapixels,float64,0,0.0,481
+pet_pct,float64,0,0.0,2984
+bg_pct,float64,0,0.0,3004
+border_pct,float64,0,0.0,2634
+R,float32,0,0.0,3128
+G,float32,0,0.0,3128
+B,float32,0,0.0,3127
+brightness,float32,0,0.0,3128
+contrast,float32,0,0.0,3128

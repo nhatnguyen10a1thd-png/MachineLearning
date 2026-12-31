@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetLens · Nhận diện chó mèo</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/demo.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong><span class="paw" aria-hidden="true"></span>PetLens</strong>
+    <a href="https://www.robots.ox.ac.uk/~vgg/data/pets/" target="_blank" rel="noopener">Oxford-IIIT Pet ↗</a>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <h1>Nhận diện giống chó mèo</h1>
+        <p>Thử một ảnh có một thú cưng. Mô hình phân biệt 37 giống và tách vùng thú cưng khỏi nền.</p>
+      </div>
+      <button type="button" id="open">＋&nbsp; Chọn ảnh</button>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+    </div>
+    <section id="workspace">
+      <div class="viewer" id="drop">
+        <div id="frame">
+          <img id="photo" alt="Ảnh đang phân tích">
+          <div id="cutout" hidden></div>
+        </div>
+        <div class="switch" aria-label="Chế độ ảnh">
+          <button id="original" aria-pressed="true">Ảnh gốc</button>
+          <button id="segment" aria-pressed="false">Tách nền</button>
+        </div>
+      </div>
+      <div class="results">
+        <p class="eyebrow">DỰ ĐOÁN GIỐNG</p>
+        <h2 id="breed" aria-live="polite">Đang phân tích…</h2>
+        <div id="bars"></div>
+        <div id="actual" hidden></div>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+    <section class="examples">
+      <h3>Thử ảnh mẫu</h3>
+      <div class="gallery">
+        {% for item in examples %}
+        <button class="sample" data-name="{{ item.actual }}" aria-pressed="false">
+          <img src="/example/{{ item.id }}" alt="{{ item.actual }}">
+          <span>{{ item.actual }}</span>
+        </button>
+        {% endfor %}
+      </div>
+      <p>Ảnh mẫu lấy từ tập test, gồm cả ca dự đoán sai. Bạn có thể kéo ảnh JPG, PNG hoặc WebP vào khung ảnh.</p>
+    </section>
+  </main>
+</body>
+</html>

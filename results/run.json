@@ -1,0 +1,12 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "seed": 42,
+  "batch": 48,
+  "epochs": 8,
+  "python": "3.13.18",
+  "torchvision": "0.29.1+cu130",
+  "sklearn": "1.6.1",
+  "pillow": "13.0.0"
+}

@@ -1,0 +1,21 @@
+{
+  "selected_on": "validation",
+  "criterion": "min_val_loss",
+  "choices": {
+    "logistic": {
+      "lr": 5.0,
+      "epoch": 1000,
+      "val_loss": 0.08323351293802261,
+      "val_acc": 0.9759082217973232
+    },
+    "softmax": {
+      "lr": 5.0,
+      "epoch": 5000,
+      "val_loss": 0.17901602387428284,
+      "val_acc": 0.9420289855072463
+    }
+  },
+  "temperature": 12,
+  "threshold": 0.5,
+  "majority": 0
+}
