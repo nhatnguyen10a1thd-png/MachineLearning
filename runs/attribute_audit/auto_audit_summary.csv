@@ -1,0 +1,4 @@
+﻿trait,n_total,n_ai_clear,n_ai_unclear,n_mismatch_logistic,n_mismatch_vlm_consensus,n_vlm_consensus_clear,vlm_agreement_on_clear,n_mismatch_breed_majority,n_within_breed_images,note
+ear_shape,407,364,43,3,58,244,0.7623,8,66,Automated pre-screening only (NOT human verification)
+coat_length,407,363,44,1,22,306,0.9281,9,66,Automated pre-screening only (NOT human verification)
+white_patch,407,346,61,23,62,228,0.7281,46,253,Automated pre-screening only (NOT human verification)
