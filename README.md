@@ -2,7 +2,7 @@
 
 Nhận diện **37 giống chó mèo** của Oxford-IIIT Pet bằng ResNet-50 và hồi quy Softmax. Demo trả ba giống và điểm xác suất đã hiệu chỉnh cho mọi ảnh hợp lệ. Hệ thống chỉ có 37 nhãn nên ảnh nằm ngoài phạm vi vẫn nhận một dự đoán. Ba đặc điểm ngoại hình của V3.1 được tính riêng, không ảnh hưởng thứ hạng giống.
 
-[Notebook chính (PetLens 37)](notebooks/PetLens_Training.ipynb) · [Notebook đầy đủ V3 (Colab T4)](notebooks/archive/PetLens_Training_V3.ipynb) · [Báo cáo 7 chương](docs/BAO_CAO.md) · [Kịch bản demo](docs/KICH_BAN_DEMO.md) · [Kết quả demo](runs/breed37/demo/metrics.csv) · [Thí nghiệm](runs/breed37/metrics.csv) · [Quy trình môn học](docs/Quy_trinh_thuc_hien_de_tai_hoc_may.md)
+[Notebook chính V3 (Colab T4, c91e31)](notebooks/PetLens_Training.ipynb) · [Notebook PetLens 37 (CPU)](notebooks/archive/PetLens_Training_37.ipynb) · [Báo cáo 7 chương](docs/BAO_CAO.md) · [Kịch bản demo](docs/KICH_BAN_DEMO.md) · [Kết quả demo](runs/breed37/demo/metrics.csv) · [Thí nghiệm](runs/breed37/metrics.csv) · [Quy trình môn học](docs/Quy_trinh_thuc_hien_de_tai_hoc_may.md)
 
 ## Hai chế độ chạy của PetLens
 
@@ -10,7 +10,7 @@ Cả hai chế độ dùng chung mạng trích đặc trưng **ResNet-50 `c91e31
 
 | Lệnh chạy (PowerShell) | Chế độ | Phạm vi & Tài nguyên | Tài liệu đối chiếu |
 | --- | --- | --- | --- |
-| `python -X utf8 -B app.py` | **PetLens 37** *(mặc định)* | Thuần CPU, không cần tải 2,15 GB VLM; 37 giống đã hiệu chỉnh (`T = 0,8871`) + 3 đặc điểm V3.1; **không bật cổng OOD**. | [Notebook chính](notebooks/PetLens_Training.ipynb) · [Mục 5.19](docs/BAO_CAO.md#petlens37) |
+| `python -X utf8 -B app.py` | **PetLens 37** *(mặc định)* | Thuần CPU, không cần tải 2,15 GB VLM; 37 giống đã hiệu chỉnh (`T = 0,8871`) + 3 đặc điểm V3.1; **không bật cổng OOD**. | [Notebook PetLens 37](notebooks/archive/PetLens_Training_37.ipynb) · [Mục 5.19](docs/BAO_CAO.md#petlens37) |
 | `$env:PETLENS_MODELS='v3.1'; python -X utf8 -B app.py` | **PetLens V3.1** *(đầy đủ)* | Đầy đủ **3 bài toán con**: 37 giống + 3 đặc điểm V3.1 (hiển thị đối chiếu mảng trắng V3) + **cổng từ chối OOD** CLIP/SigLIP2. | [Báo cáo](docs/BAO_CAO.md) · [Notebook V3](notebooks/archive/PetLens_Training_V3.ipynb) |
 | `$env:PETLENS_MODELS='models'; python -X utf8 -B app.py` | **PetLens V3 gốc** (`c91e31`) | Đầy đủ 3 bài toán con dùng nhãn ngoại hình AI gốc của lượt `c91e31` + cổng OOD CLIP/SigLIP2. | [Mục 6.7](docs/BAO_CAO.md) |
 
@@ -43,10 +43,14 @@ Mở [PetLens](http://127.0.0.1:5000). Chọn một trong bốn ảnh mẫu ho�
 
 Trên 886 ảnh validation, C = 1.000 với hai hướng đúng 842 ảnh, hơn C = 100 với hai hướng một ảnh và hơn V3 gốc bảy ảnh. T = 1,1273 được chọn bằng log loss trên phần hiệu chỉnh riêng. Trên test, ứng viên sửa 5 lỗi và phát sinh 8 lỗi so với V3. Giữ cấu hình thử nghiệm để đối chiếu. Sau khi xem kết quả, chọn bộ phân loại V3 trực tiếp cho demo, dùng một hướng ảnh và T = 0,8871 theo phép hiệu chỉnh V3 trước đây trên 886 ảnh. Tỷ lệ đúng không thay đổi sau khi hiệu chỉnh. Log loss của bản demo giảm và ECE tăng nhẹ so với V3 ban đầu. Đây là quyết định triển khai sau khi quan sát test, chưa phải xác nhận trên nguồn mới.
 
-## Tái lập notebook 5 giai đoạn, 14 bước
+## Notebook chính V3 trên Colab
+
+[Notebook V3 đã chạy](notebooks/PetLens_Training.ipynb) dùng gói `data/petlens-colab-v3-c91e31.zip` của lượt `c91e31` (`INPUT_HASH=11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874`). Chọn GPU T4 và tải đúng gói này khi ô nhập dữ liệu yêu cầu. Nếu tải trước, đặt tên tệp trong phiên Colab là `/content/petlens-colab-v3.zip`. Gói tạo từ mã nguồn hiện tại dành cho [bản V3 lưu trữ](notebooks/archive/PetLens_Training_V3.ipynb) và có mã SHA-256 khác.
+
+## Tái lập PetLens 37 trên CPU hoặc Colab
 
 - **Máy cá nhân.** Giải nén `data/PetLens-37.zip`, cài thư viện và Jupyter, mở `notebooks/PetLens_Training.ipynb`, chạy từ đầu với kernel mới. Gói này chứa các vector đã trích, mô hình, thống kê và ví dụ ảnh. Các dữ liệu Oxford dùng cho học tập, nghiên cứu. Chỉ clone Git sẽ thiếu ảnh và vector.
-- **Google Colab.** Mở notebook trên, tải `data/petlens-37-input.zip` lên thư mục `/content/` và chạy tất cả ô. Notebook kiểm tra SHA-256 trước khi giải nén. Gói đầu vào chứa trọng số nền và đặc trưng, không chứa bộ phân loại mới hoặc kết quả test mới. Mã băm ở [colab-37.json](notebooks/colab-37.json).
+- **Google Colab.** Mở [notebook PetLens 37](notebooks/archive/PetLens_Training_37.ipynb) trong kho Git hoặc notebook trong gói PetLens-37, tải `data/petlens-37-input.zip` lên thư mục `/content/` và chạy tất cả ô. Notebook kiểm tra SHA-256 trước khi giải nén. Gói đầu vào chứa trọng số nền và đặc trưng, không chứa bộ phân loại mới hoặc kết quả test mới. Mã băm ở [colab-37.json](notebooks/colab-37.json).
 - **Chạy lại từ ảnh gốc.** Đổi `USE_CACHE = False` ở bước 3. Hàm tải Oxford kiểm tra tệp nén và cần kết nối mạng khi máy thiếu bộ ảnh. Nên chọn GPU nếu muốn trích lại toàn bộ vector. Khi dùng cache, notebook vẫn chạy ResNet trên ảnh thật để đối chiếu, học lại bốn bộ phân loại, chọn cấu hình, hiệu chỉnh và kiểm thử Flask.
 - **Đầu ra.** Mỗi lượt ghi vào `runs/replay37_<mã>` và không ghi đè bản phát hành. Muốn dùng kết quả riêng, đặt `PETLENS_37_DIR` trỏ tới thư mục con `demo` của lượt chạy để dùng bản triển khai, hoặc chính thư mục lượt chạy để dùng ứng viên. [Mã huấn luyện](tools/breed37.py) và [mã suy luận](petlens/breed37.py) dùng chung quy tắc tính logit.
 
@@ -147,7 +151,7 @@ Gói chuyển máy `data/PetLens-V3.1.zip` chứa mã, báo cáo, kết quả, �
 1. Mở [notebook lưu trữ V3](notebooks/archive/PetLens_Training_V3.ipynb) trên [Google Colab](https://colab.research.google.com/) và chọn runtime **T4 GPU**.
 2. Tải tệp `data/petlens-colab-v3.zip` (`87,13 MiB`, `INPUT_HASH=12e57cf40d4d3f09467936fde29fcef6c205c5c10386ba486ca21090fd6cee68`) vào `/content/` qua ngăn **Files** hoặc nút **Choose Files** ở ô 2.
 3. Bấm **Runtime → Run all**. Notebook xác minh SHA-256 của gói, tự tải Oxford-IIIT Pet, trọng số ImageNet V2, CLIP và SigLIP2, huấn luyện trọn bộ ResNet-50 + V3 (Mục 10.3b), đánh giá test & ảnh ngoài Oxford & giống chưa gặp (Mục 11.3), chạy trọn bộ thí nghiệm GPU (Mục 11.4: unseen breeds, ablation, 10-seed V3, bootstrap 95% CI và 2 seed bổ sung ResNet-50), kiểm thử Flask và xuất `petlens_gpu_70_15_15_<ngày>_<giờ>_<mã>.zip`.
-4. Tạo lại đầu vào trên máy có đủ 1.102 ảnh ngoài Oxford. Git chỉ lưu manifest, không chứa ZIP hay các ảnh gốc. Khi sửa nguồn, thay `INPUT_HASH` ở notebook và README bằng giá trị lệnh in ra rồi chạy kiểm thử. [Danh sách băm](notebooks/colab-input.json) được tạo cùng ZIP.
+4. Tạo lại đầu vào trên máy có đủ 1.102 ảnh ngoài Oxford. Git chỉ lưu manifest, không chứa ZIP hay các ảnh gốc. Khi sửa nguồn, thay `INPUT_HASH` ở notebook V3 lưu trữ và mục này của README bằng giá trị lệnh in ra rồi chạy kiểm thử. [Danh sách băm](notebooks/colab-input.json) được tạo cùng ZIP.
    ```powershell
    python -X utf8 -B tools/build_colab.py
    python -X utf8 -B -m unittest discover -s tests -p test_colab_bundle.py -v
@@ -187,7 +191,8 @@ python -X utf8 -B tools/build_demo_pack.py
 
 | Vị trí | Nội dung |
 | --- | --- |
-| [notebooks/PetLens_Training.ipynb](notebooks/PetLens_Training.ipynb) | Phân loại 37 giống, 5 giai đoạn và 14 bước |
+| [Notebook chính V3](notebooks/PetLens_Training.ipynb) | Kết quả Colab T4 của lượt `c91e31`, đối chiếu Gradient Descent và scikit-learn |
+| [Notebook PetLens 37](notebooks/archive/PetLens_Training_37.ipynb) | Phân loại 37 giống, 5 giai đoạn và 14 bước |
 | [Notebook lưu trữ V3](notebooks/archive/PetLens_Training_V3.ipynb) | Huấn luyện ResNet-50 trên GPU, tính năng ngoại hình và bộ lọc thế hệ trước |
 | [notebooks/archive/](notebooks/archive) | Các notebook tư liệu trước đây |
 | [app.py](app.py), [petlens/](petlens) | Mã chạy PetLens 37, V3.1 và V3, trích đặc trưng, `external_gate.py`, `experiments.py`, `attribute_audit.py` |

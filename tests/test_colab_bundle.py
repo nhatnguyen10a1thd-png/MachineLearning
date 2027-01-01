@@ -12,22 +12,38 @@ from tools.build_37 import BUNDLE, files
 
 
 class ColabBundle(unittest.TestCase):
-    def test_main_notebook_and_inputs(self):
-        nb = json.loads((ROOT / "notebooks/PetLens_Training.ipynb").read_text(encoding="utf8"))
-        cells = nb["cells"]
+    def check_notebook(self, filename, stages, expected_hash):
+        cells = json.loads((ROOT / "notebooks" / filename).read_text(encoding="utf8"))["cells"]
         md = "\n".join("".join(c["source"]) for c in cells if c["cell_type"] == "markdown")
-        self.assertEqual(re.findall(r"^## Giai đoạn (\d+)", md, re.M), list(map(str, range(1, 6))))
-        self.assertEqual(re.findall(r"^### Bước (\d+)", md, re.M), list(map(str, range(1, 15))))
+        self.assertEqual(re.findall(r"^## Giai đoạn (\w+)", md, re.M), stages)
+        self.assertEqual(re.findall(r"^### Bước (\d+)\b", md, re.M), list(map(str, range(1, 15))))
         code = []
         for cell in cells:
             if cell["cell_type"] == "code":
-                ast.parse("".join(cell["source"]))
                 self.assertFalse(any(o["output_type"] == "error" for o in cell["outputs"]))
-                code.extend(cell["source"])
-        program = "".join(line + "\n" for line in code)
-        self.assertLess(program.index("study.freeze("), program.index("study.vectors(encoder, test,"))
+                code.append(ast.unparse(ast.parse("".join(cell["source"]))))
+        program = "\n".join(code)
+        self.assertEqual(re.findall(r"^INPUT_HASH = (.+)$", program, re.M), [repr(expected_hash)])
+        return program
+
+    def test_main_notebook_and_inputs(self):
+        # Lượt c91e31 dùng gói phát hành riêng, khác gói V3 tạo lại từ mã nguồn hiện tại.
+        expected = "11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874"
+        program = self.check_notebook("PetLens_Training.ipynb", ["I", "II", "III", "IV", "V"], expected)
+        self.assertLess(program.index("lock_hash = digest(RUN_DIR / 'lock.json')"),
+                        program.index("evaluation_inputs(RUN_DIR)"))
+        self.assertIn("INPUT_HASH=" + expected, (ROOT / "README.md").read_text(encoding="utf8"))
+        path = ROOT / "data/petlens-colab-v3-c91e31.zip"
+        if path.exists():
+            self.assertEqual(_sha256(path), expected)
+            with zipfile.ZipFile(path) as archive:
+                self.assertIsNone(archive.testzip())
+
+    def test_petlens_37_notebook_and_inputs(self):
         lock = json.loads((ROOT / "notebooks/colab-37.json").read_text())
-        self.assertEqual(re.findall('^INPUT_HASH = "([0-9a-f]+)"', program, re.M), [lock["sha256"]])
+        program = self.check_notebook("archive/PetLens_Training_37.ipynb", ["1", "2", "3", "4", "5"],
+                                      lock["sha256"])
+        self.assertLess(program.index("study.freeze("), program.index("study.vectors(encoder, test,"))
         self.assertEqual(set(lock["sources"]), set(files()))
         for name, expected in lock["sources"].items():
             if name.endswith((".py", ".html", ".css", ".js", ".txt")):
@@ -44,9 +60,8 @@ class ColabBundle(unittest.TestCase):
         lock = json.loads((ROOT / "notebooks/colab-input.json").read_text())
         sources = source_files()
         self.assertEqual(lock["sources"], {k: hashlib.sha256(v).hexdigest() for k, v in sources.items()})
-        nb = json.loads((ROOT / "notebooks/archive/PetLens_Training_V3.ipynb").read_text(encoding="utf-8"))
-        code = [l.strip() for c in nb["cells"] if c["cell_type"] == "code" for l in c["source"]]
-        self.assertEqual([l for l in code if l.startswith("INPUT_HASH =")], [f'INPUT_HASH = "{lock["sha256"]}"'])
+        self.check_notebook("archive/PetLens_Training_V3.ipynb", ["I", "II", "III", "IV", "V"],
+                            lock["sha256"])
         self.assertIn("INPUT_HASH=" + lock["sha256"], (ROOT / "README.md").read_text(encoding="utf-8"))
         path = ROOT / "data/petlens-colab-v3.zip"
         if path.exists():

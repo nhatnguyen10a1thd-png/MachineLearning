@@ -11,8 +11,8 @@ import pandas as pd
 import torch
 
 
-def notebook_functions():
-    path = Path(__file__).resolve().parents[1] / "notebooks/archive/PetLens_Training_V3.ipynb"
+def notebook_functions(filename):
+    path = Path(__file__).resolve().parents[1] / "notebooks" / filename
     cells = json.loads(path.read_text(encoding="utf-8"))["cells"]
     names = {"merge_groups", "scan_pairs", "check_groups", "repair_splits",
              "load_frozen", "evaluation_inputs"}
@@ -26,9 +26,11 @@ def notebook_functions():
 
 
 class TrainingNotebook(unittest.TestCase):
+    filename = "PetLens_Training.ipynb"
+
     @classmethod
     def setUpClass(cls):
-        cls.fn = notebook_functions()
+        cls.fn = notebook_functions(cls.filename)
 
     def test_transitive_group_and_fixed_roles(self):
         rows = pd.DataFrame({
@@ -53,7 +55,7 @@ class TrainingNotebook(unittest.TestCase):
 
     def test_config_missing_before_test_io(self):
         reader = Mock(side_effect=AssertionError("Đọc ảnh trước khi khóa"))
-        ns = notebook_functions()
+        ns = notebook_functions(self.filename)
         ns.update(extract_role_features=reader, digest=Mock(side_effect=FileNotFoundError),
                   lock_hash="locked", locked_paths=("results/selection.json",))
         root = Path("unavailable-run")
@@ -64,3 +66,7 @@ class TrainingNotebook(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 ns["evaluation_inputs"](root)
         reader.assert_not_called()
+
+
+class ArchivedTrainingNotebook(TrainingNotebook):
+    filename = "archive/PetLens_Training_V3.ipynb"
