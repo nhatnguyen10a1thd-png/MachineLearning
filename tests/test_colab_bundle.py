@@ -33,11 +33,21 @@ class ColabBundle(unittest.TestCase):
         self.assertLess(program.index("lock_hash = digest(RUN_DIR / 'lock.json')"),
                         program.index("evaluation_inputs(RUN_DIR)"))
         self.assertIn("INPUT_HASH=" + expected, (ROOT / "README.md").read_text(encoding="utf8"))
-        path = ROOT / "data/petlens-colab-v3-c91e31.zip"
-        if path.exists():
-            self.assertEqual(_sha256(path), expected)
-            with zipfile.ZipFile(path) as archive:
+        filename = "petlens-colab-v3-c91e31.zip"
+        release = ROOT / "runs/gpu_v3_20261231_171536_c91e31" / filename
+        with release.open("rb") as stream:
+            header = stream.read(256)
+        if header.startswith(b"version https://git-lfs.github.com/spec/v1"):
+            self.assertEqual(header.splitlines()[1:], [
+                f"oid sha256:{expected}".encode(), b"size 91370023",
+            ])
+        else:
+            self.assertEqual(_sha256(release), expected)
+            with zipfile.ZipFile(release) as archive:
                 self.assertIsNone(archive.testzip())
+        local = ROOT / "data" / filename
+        if local.exists():
+            self.assertEqual(_sha256(local), expected)
 
     def test_petlens_37_notebook_and_inputs(self):
         lock = json.loads((ROOT / "notebooks/colab-37.json").read_text())

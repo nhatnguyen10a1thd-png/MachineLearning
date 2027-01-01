@@ -45,7 +45,11 @@ Trên 886 ảnh validation, C = 1.000 với hai hướng đúng 842 ảnh, hơn 
 
 ## Notebook chính V3 trên Colab
 
-[Notebook V3 đã chạy](notebooks/PetLens_Training.ipynb) dùng gói `data/petlens-colab-v3-c91e31.zip` của lượt `c91e31` (`INPUT_HASH=11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874`). Chọn GPU T4 và tải đúng gói này khi ô nhập dữ liệu yêu cầu. Nếu tải trước, đặt tên tệp trong phiên Colab là `/content/petlens-colab-v3.zip`. Gói tạo từ mã nguồn hiện tại dành cho [bản V3 lưu trữ](notebooks/archive/PetLens_Training_V3.ipynb) và có mã SHA-256 khác.
+[Notebook V3 đã chạy](notebooks/PetLens_Training.ipynb) · [Báo cáo Word](docs/PetLens_Bao_cao_cuoi_ky_V3.docx) · [Báo cáo PDF](docs/PetLens_Bao_cao_cuoi_ky_V3.pdf)
+
+1. [Tải gói đầu vào petlens-colab-v3-c91e31.zip](https://github.com/nhatnguyen10a1thd-png/MachineLearning/blob/main/runs/gpu_v3_20261231_171536_c91e31/petlens-colab-v3-c91e31.zip?raw=true) cho lượt `c91e31` (87,14 MiB). Nếu GitHub mở trang tệp, chọn **Download raw file**. Nếu đã clone bằng Git LFS, dùng tệp trong `runs/gpu_v3_20261231_171536_c91e31/`. [Nguồn và ghi công](runs/gpu_v3_20261231_171536_c91e31/COLAB_INPUT.md).
+2. Chọn GPU T4, chạy notebook từ đầu và chọn tệp trên khi được hỏi. Nếu tải trước, đổi tên **bản này** thành `/content/petlens-colab-v3.zip`. Gói tạo lại cho [bản V3 lưu trữ](notebooks/archive/PetLens_Training_V3.ipynb) có tên tương tự nhưng mã SHA-256 khác.
+3. Đối chiếu `INPUT_HASH=11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874`. Tệp ZIP có 91.370.023 byte. Nếu chỉ nhận được tệp văn bản nhỏ, tải lại tệp gốc từ liên kết ở bước 1.
 
 ## Tái lập PetLens 37 trên CPU hoặc Colab
 
