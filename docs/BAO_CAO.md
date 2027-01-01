@@ -1,10 +1,15 @@
 # PetLens · Nhận diện giống chó mèo và đặc điểm ngoại hình
 
-[Notebook thực nghiệm](../notebooks/PetLens_Training.ipynb) · [Hướng dẫn chạy](../README.md) · [Quy trình học máy](Quy_trinh_thuc_hien_de_tai_hoc_may.md)
+PetLens là một đồ án thống nhất dùng chung mạng trích đặc trưng **ResNet-50 `c91e31`** và ba nhánh đặc điểm ngoại hình **V3.1**, được đóng gói theo hai cấu hình chạy tùy nhu cầu tài nguyên:
 
-**Kết quả chính (lượt tái lập Colab T4 V3 `c91e31`).** [Bản V3 chính thức](../runs/gpu_v3_20261231_171536_c91e31/petlens_gpu_70_15_15_20261231_171536_c91e31.zip) đúng **1.048/1.099 ảnh Oxford trước lọc (95,36%)**, **997/1.036 ảnh được nhận (96,24%)** và hiển thị đúng **997/1.099 ảnh sau lọc (90,72%)**, Macro-F1 **95,37%**. Trên test 1.249 ảnh, bộ lọc nhận **1.060/1.132 ảnh quen (93,64%)** và loại **89/95 ảnh giống lạ (93,68%)**, giữ nguyên **0/836** quyết định trên ảnh chó so với T4 + CLIP. Trên 324 ảnh mèo ngoài Oxford gộp hai đợt, V3 đạt **86,75%** nhận quen và **93,04%** loại lạ (đợt 2 riêng: 88,57% / 98,48%). Trên 41 ảnh thuộc 10 giống mèo hoàn toàn chưa gặp, tỷ lệ loại đạt **80,49%** (33/41). Flask mặc định (`python app.py`) đã được đồng bộ thẳng sang checkpoint V3 `c91e31`; bản demo cũ lưu dự phòng tại `runs/legacy_demo/`.
+- **PetLens V3 / V3.1 (`PETLENS_MODELS=v3.1`) — Bản đầy đủ 3 bài toán con:** phân loại 37 giống, dự đoán 3 đặc điểm ngoại hình (trong đó mảng lông trắng dùng nhãn người đã duyệt, hiển thị song song với V3) và **cổng từ chối OOD** kết hợp CLIP + SigLIP2. Toàn bộ thí nghiệm từ Chương 1 đến Chương 7 được tái lập trên Colab T4 qua [notebook V3](../notebooks/archive/PetLens_Training_V3.ipynb).
+- **PetLens 37 (mặc định `python app.py`) — Bản gọn nhẹ thuần CPU:** phân loại trực tiếp 37 giống bằng Softmax kèm hiệu chỉnh nhiệt độ (`T = 0,8871`) và 3 đặc điểm V3.1, không bật cổng OOD và không cần tải 2,15 GB trọng số VLM. Tái lập theo quy trình 5 giai đoạn / 14 bước tại [notebook chính](../notebooks/PetLens_Training.ipynb) và trình bày chi tiết ở [Mục 5.19](#petlens37) và [Mục 6.9](#verify37).
 
-Mục 5.1–5.6 trình bày mốc T4 ban đầu (`36f643`), mục 5.7 mô tả demo cũ. Mục 5.8–5.12 đối chiếu quá trình phát triển bộ lọc. Mục 5.13–5.16 trình bày đánh giá giống mèo chưa gặp, thí nghiệm loại bỏ từng thành phần, độ ổn định đa seed/bootstrap và tiền sàng lọc 407 nhãn ngoại hình. Notebook chính đã đồng bộ trọn bộ V3 và tái lập hoàn chỉnh trên Colab T4 (`c91e31`).
+[Notebook PetLens 37 (CPU)](../notebooks/PetLens_Training.ipynb) · [Notebook V3 đầy đủ (Colab T4)](../notebooks/archive/PetLens_Training_V3.ipynb) · [Kết quả demo PetLens 37](../runs/breed37/demo/metrics.csv) · [Kết quả ứng viên](../runs/breed37/metrics.csv) · [Hướng dẫn chạy](../README.md) · [Quy trình học máy](Quy_trinh_thuc_hien_de_tai_hoc_may.md)
+
+**Kết quả chính (lượt tái lập Colab T4 V3 `c91e31`).** [Bản V3 chính thức](../runs/gpu_v3_20261231_171536_c91e31/petlens_gpu_70_15_15_20261231_171536_c91e31.zip) đúng **1.048/1.099 ảnh Oxford trước lọc (95,36%)**, **997/1.036 ảnh được nhận (96,24%)** và hiển thị đúng **997/1.099 ảnh sau lọc (90,72%)**, Macro-F1 **95,37%**. Trên test 1.249 ảnh, bộ lọc nhận **1.060/1.132 ảnh quen (93,64%)** và loại **89/95 ảnh giống lạ (93,68%)**, có **0/836** quyết định thay đổi trên ảnh chó so với T4 + CLIP. Trên 324 ảnh mèo ngoài Oxford gộp hai đợt, V3 đạt **86,75%** nhận quen và **93,04%** loại lạ (đợt 2 riêng: 88,57% / 98,48%). Trên 41 ảnh thuộc 10 giống mèo hoàn toàn chưa gặp, tỷ lệ loại đạt **80,49%** (33/41). Chế độ `PETLENS_MODELS=v3.1` chạy [V3.1](#v31) trên nền V3 `c91e31`. Chỉ nhánh mảng lông trắng dùng nhãn người đã duyệt. Giao diện hiển thị cả hai kết quả mảng trắng.
+
+Mục 5.1–5.6 trình bày mốc T4 ban đầu (`36f643`), mục 5.7 mô tả demo cũ. Mục 5.8–5.12 đối chiếu quá trình phát triển bộ lọc. Mục 5.13–5.16 trình bày đánh giá giống mèo chưa gặp, thí nghiệm loại bỏ từng thành phần, độ ổn định đa seed/bootstrap và kiểm chứng 407 nhãn ngoại hình. Mục 5.17–5.18 trình bày kiểm tra sau huấn luyện và nhánh V3.1; Mục 5.19 đánh giá cấu hình phân loại trực tiếp **PetLens 37** trên cùng bộ trích `c91e31`.
 
 ## Chương 1. Tổng quan đề tài
 
@@ -20,23 +25,36 @@ Bộ phân loại chỉ học 37 giống vẫn chọn một trong 37 nhãn khi n
 | **2. Đặc điểm ngoại hình** | 3 bài toán nhị phân độc lập | `ear_shape`, `coat_length`, `white_patch` hoặc **“Chưa đủ chắc”** | Macro-F1 (`clear`, mốc tra theo **giống dự đoán**, `within_breed`, `displayed`), `uncertain_rate` |
 | **3. Kiểm tra phạm vi (Rejection Gate)** | Phân loại nhị phân OOD | `accepted` hoặc `rejected` | Reject rate trên `unknown_breed` (mục tiêu $\ge 90\%$), `mixed`, `non_pet`; Accept rate trên `known` (mục tiêu $\ge 90\%$) |
 
+**Hai chế độ triển khai:** chế độ `PETLENS_MODELS=v3.1` (hoặc `models` cho V3 gốc) thực thi đầy đủ cả **3 bài toán con** trên, bao gồm cổng từ chối OOD dùng CLIP và SigLIP2. Chế độ mặc định `python app.py` (**PetLens 37**) bỏ qua cổng OOD để chạy hoàn toàn trên CPU không cần tải 2,15 GB trọng số VLM; chế độ này luôn trả về Top-3 trong 37 giống đã học (có hiệu chỉnh nhiệt độ) kèm 3 đặc điểm ngoại hình V3.1.
+
 ---
 
 ## Chương 2. Cơ sở lý thuyết và các nghiên cứu liên quan
 
-| Nguồn / Công trình | Nội dung áp dụng trong PetLens |
-| --- | --- |
-| [Parkhi và cộng sự, 2012](https://robots.ox.ac.uk/~vgg/publications/2012/parkhi12a/) | Bộ dữ liệu Oxford-IIIT Pet (37 giống chó mèo) và bài toán phân biệt giống qua hình dáng, bộ lông. |
-| [He và cộng sự, 2016](https://arxiv.org/abs/1512.03385) | Kiến trúc mạng dư **ResNet-50** dùng làm backbone trích xuất đặc trưng 2.048 chiều (`IMAGENET1K_V2`). |
-| [Hendrycks & Gimpel, 2016](https://arxiv.org/abs/1610.02136) | Dùng xác suất Softmax cực đại ($\max p$) làm mốc cơ sở cho bài toán từ chối ảnh ngoài phân phối. |
+Bảng dưới đây tổng hợp các công trình nền tảng và kỹ thuật được kế thừa trong PetLens, kèm phạm vi áp dụng và giới hạn cần lưu ý khi diễn giải kết quả.
+
+| Công trình | Dataset / Bài toán | Phương pháp | Áp dụng trong PetLens | Hạn chế lưu ý |
+| --- | --- | --- | --- | --- |
+| Parkhi và cộng sự, 2012 [1] | Oxford-IIIT Pet (37 giống chó mèo) | Phân loại giống mịn kết hợp mô hình hình dáng và bộ lông | Nguồn dữ liệu 7.328 ảnh gốc, nhãn giống và mặt nạ trimap phục vụ EDA | Nhãn chỉ bao phủ 37 giống quen; một số giống gần nhau có tỷ lệ nhầm cao |
+| He và cộng sự, 2016 [2] | ImageNet (phân loại ảnh 1.000 lớp) | Mạng dư sâu **ResNet-50** có kết nối tắt | Backbone trích xuất đặc trưng 2.048 chiều (`IMAGENET1K_V2`), tinh chỉnh `layer3`/`layer4` | Chi phí tính toán cao khi chạy lại từ đầu; cần tinh chỉnh cẩn thận tránh quá khớp |
+| Hendrycks & Gimpel, 2016 [3] | Phát hiện mẫu sai & OOD | Ngưỡng xác suất Softmax cực đại ($\max p$) | Mốc cơ sở `A0` cho bài toán kiểm tra phạm vi (Rejection Gate) | Dễ quá tự tin trên mẫu OOD gần giống quen |
+| Guo và cộng sự, 2017 [4] | Hiệu chỉnh độ tin cậy mạng nơ-ron | **Temperature Scaling** tối thiểu hóa NLL & đo **ECE** | Hiệu chỉnh phân phối xác suất cho PetLens 37 và kiểm chứng V3 (Mục 5.17, 5.19) | Không đổi thứ hạng Top-1; có thể giảm NLL nhưng làm ECE tăng nhẹ trên test nhỏ |
+| Radford và cộng sự, 2021 [5]; Cherti và cộng sự, 2023 [6] | Image–Text zero-shot (WIT, LAION-2B) | **CLIP / OpenCLIP ViT-B/32** huấn luyện tương phản ảnh–văn bản | Trích đặc trưng cố định & tính text-margin đối chứng cho 37 giống quen và 175 mô tả đối chứng | Danh sách văn bản `clip_labels.txt` có thể tạo thiên lệch nếu chứa tên giống test |
+| Zhai và cộng sự, 2023 [7]; Tschannen và cộng sự, 2025 [8] | Multimodal WebLI (zero-shot & dense features) | **SigLIP / SigLIP 2** tối ưu hàm mất mát sigmoid | Bổ sung bộ trích cố định cho nhánh lọc mèo V3 (mô tả 12 giống quen vs 43 đối chứng) | Tăng độ trễ suy luận trên CPU (~1,2–2,0s/ảnh mèo); cần tách riêng đánh giá giống chưa gặp |
+| Cohen, 1960 [9] | Đo độ đồng thuận giữa hai người gán nhãn | Hệ số **Cohen’s $\kappa$** loại bỏ đồng thuận ngẫu nhiên | Đánh giá mù 399/407 ảnh ngoại hình giữa trợ lý AI và người duyệt (Mục 5.16) | Không xác định khi chỉ có một lớp; không thay thế đồng thuận giữa nhiều người duyệt |
+| Géron, 2022 [10] | Quy trình học máy ứng dụng | Chia tập không rò rỉ, chuẩn hóa, Logistic/Softmax có phạt L2 | Thiết kế pipeline 70/15/15, `StandardScaler` fit trên train và cài đặt GD+L2 kiểm chứng | Tài liệu thực hành tổng quát, cần đối chiếu bằng thực nghiệm riêng trên dữ liệu ảnh |
 
 ### 2.1. Công thức cốt lõi
-1. **ResNet-50 (`task="breed"`) & chuẩn hóa $L_2$:** Đóng băng `conv1`..`layer2` (`BatchNorm2d` giữ chế độ `eval()`), tinh chỉnh `layer3`, `layer4` và lớp `classify (2048 → 37)`. Vector Global Average Pooling $f \in \mathbb{R}^{2048}$ được chuẩn hóa đơn vị $x = f / \max(\|f\|_2, 10^{-12})$. Tâm giống $\mu_c = \bar{x}_c / \|\bar{x}_c\|_2$.
-2. **Logistic Regression + phạt L2 + trọng số mẫu $s_i$** ($S = \sum s_i$, $p_i = \sigma(x_i^\top w + b)$):
+1. **ResNet-50 (`task="breed"`) & chuẩn hóa $L_2$ [2]:** Đóng băng `conv1`..`layer2` (`BatchNorm2d` giữ chế độ `eval()`), tinh chỉnh `layer3`, `layer4` và lớp `classify (2048 → 37)`. Vector Global Average Pooling $f \in \mathbb{R}^{2048}$ được chuẩn hóa đơn vị $x = f / \max(\|f\|_2, 10^{-12})$. Tâm giống $\mu_c = \bar{x}_c / \|\bar{x}_c\|_2$.
+2. **Logistic Regression + phạt L2 + trọng số mẫu $s_i$ [10]** ($S = \sum s_i$, $p_i = \sigma(x_i^\top w + b)$):
    $$L(w, b) = -\frac{1}{S}\sum_{i=1}^m s_i\big[y_i\log p_i + (1-y_i)\log(1-p_i)\big] + \frac{1}{2CS}\|w\|_2^2$$
-3. **Softmax Regression đa lớp + phạt L2** ($Z = XW + b$, nhãn one-hot $Y$):
+3. **Softmax Regression đa lớp + phạt L2 [10]** ($Z = XW + b$, nhãn one-hot $Y$):
    $$L(W, b) = -\frac{1}{m}\sum_{i=1}^m\sum_{k=1}^{37} Y_{ik}\log P_{ik} + \frac{1}{2Cm}\|W\|_F^2$$
-4. **Rejection Gate 2 tín hiệu:** $(\text{log\_odds}(p_{\max}),\ \max_c x^\top \mu_c)$, chuẩn hóa bằng `StandardScaler` trên `gate_fit`, học Logistic cân bằng lớp (`class_weight="balanced"`), gộp phép chuẩn hóa vào `(gate_w, gate_b)`.
+4. **Rejection Gate 2 tín hiệu [3]:** $(\text{log\_odds}(p_{\max}),\ \max_c x^\top \mu_c)$, chuẩn hóa bằng `StandardScaler` trên `gate_fit`, học Logistic cân bằng lớp (`class_weight="balanced"`), gộp phép chuẩn hóa vào `(gate_w, gate_b)`.
+5. **Hiệu chỉnh nhiệt độ (Temperature Scaling) và ECE [4]:** Chia đều các logit sau huấn luyện cho một nhiệt độ toàn cục $T > 0$ tối ưu hóa negative log-likelihood trên tập xác thực, đồng thời theo dõi sai số hiệu chuẩn kỳ vọng trên $B = 10$ khoảng điểm:
+   $$p_k(T) = \frac{\exp(z_k / T)}{\sum_{j=1}^{37} \exp(z_j / T)}, \qquad \text{ECE} = \sum_{b=1}^{B} \frac{n_b}{N}\,\big|\text{acc}(b) - \text{conf}(b)\big|$$
+6. **Hệ số đồng thuận Cohen’s $\kappa$ [9]:** Đo mức độ nhất quán giữa nhãn AI và người duyệt sau khi hiệu chỉnh xác suất trùng khớp ngẫu nhiên $p_e$, với $p_o$ là tỷ lệ quan sát đồng thuận:
+   $$\kappa = \frac{p_o - p_e}{1 - p_e}$$
 
 ---
 
@@ -44,7 +62,7 @@ Bộ phân loại chỉ học 37 giống vẫn chọn một trong 37 nhãn khi n
 
 ### 3.1. Một ảnh có thể xuất hiện ở cả hai phía của phép đánh giá không?
 
-[Danh mục ảnh](../data/appearance/images.csv) có 7.328 ảnh Oxford-IIIT Pet và 350 ảnh Wikimedia Commons. [Bảng đặc điểm](../data/appearance/attributes.csv) có 407 ảnh Oxford do trợ lý AI gán nhãn; kết quả tiền sàng lọc tự động và công cụ duyệt mù để người kiểm chứng được trình bày ở mục 5.16. Ghép hai bảng theo `image_id` và kiểm tra mỗi khóa chỉ xuất hiện một lần ở từng bảng. Ảnh chưa gán nhãn ngoại hình vẫn có thể dùng cho phân loại giống.
+[Danh mục ảnh](../data/appearance/images.csv) có 7.328 ảnh Oxford-IIIT Pet và 350 ảnh Wikimedia Commons. [Bảng đặc điểm](../data/appearance/attributes.csv) có 407 ảnh Oxford do trợ lý AI gán nhãn; kết quả đối chiếu với người duyệt được trình bày ở mục 5.16. Ghép hai bảng theo `image_id` và kiểm tra mỗi khóa chỉ xuất hiện một lần ở từng bảng. Ảnh chưa gán nhãn ngoại hình vẫn có thể dùng cho phân loại giống.
 
 Trước khi chia tập, notebook kiểm tra tệp, tính SHA-256 của nội dung gốc và ảnh RGB sau khi đưa về 256 × 256. Không có bản sao chính xác theo hai phép kiểm tra trên 7.678 ảnh. Tuy nhiên, lấy màu trung bình theo lưới 16 × 16 rồi so sánh từng cặp với ngưỡng RMSE dưới 5 cho **18 cặp nghi gần trùng**, tất cả thuộc Oxford.
 
@@ -153,7 +171,7 @@ Trong hồi quy trên **bảng mô tả**, VIF của R, G, B lần lượt là 3
 
 ### 3.7. Biến đổi ảnh có làm sai hình dáng không?
 
-Tỷ lệ rộng/cao trải từ 0,42 tới 2,17. Kéo thẳng thành hình vuông làm đổi tỷ lệ tai và khuôn mặt. Notebook so sánh hai cách ở hình 16 và chọn xoay theo EXIF, chuyển RGB, co giãn giữ tỷ lệ bằng nội suy song tuyến tính rồi đệm màu (124, 116, 104) đến 256 × 256. Flask dùng cùng quy tắc.
+Tỷ lệ rộng/cao trải từ 0,42 tới 2,17. Kéo thẳng thành hình vuông làm đổi tỷ lệ tai và khuôn mặt. Notebook so sánh hai cách (kéo vuông trực tiếp và co giãn giữ tỷ lệ có đệm ở Bước 6 của notebook chính) và chọn xoay theo EXIF, chuyển RGB, co giãn giữ tỷ lệ bằng nội suy song tuyến tính rồi đệm màu (124, 116, 104) đến 256 × 256. Flask dùng cùng quy tắc.
 
 Kiểm tra pixel (128, 128) của `Abyssinian_1` sau đệm. RGB (124, 97, 70) sau chia 255, trừ trung bình và chia độ lệch chuẩn ImageNet cho (0,0056, −0,3375, −0,5844), khớp tensor với sai số dưới 10⁻⁶. Chỉ khi học mới cắt ngẫu nhiên với tỷ lệ cạnh 78–100%, lật ngang và đổi sáng tối đa 10%. Validation, test và Flask giữ phép biến đổi cố định. Tên tệp, mã ảnh, nhãn thật và mặt nạ không đi vào vector dự đoán.
 
@@ -281,7 +299,7 @@ Cặp nhầm nhiều nhất theo một hướng là Ragdoll sang Birman, 4/31 �
 
 - `english_setter_37` có điểm thuộc phạm vi 0,983 nhưng bị đoán thành English Cocker Spaniel. Một ảnh có thể đúng phạm vi và sai tên giống.
 - `Maine_Coon_204` được phân loại đúng nhưng điểm 0,825203 thấp hơn ngưỡng 0,826530. Đây là ví dụ chi phí của việc từ chối ảnh gần ranh giới.
-- Hai ảnh Ocicat lọt qua bộ lọc, lần lượt bị gán Bengal và Egyptian Mau. Ảnh mèo đốm ở cột ba minh họa sự giống nhau về hoa văn. Cột cuối là ảnh chó lai bị gán Wheaten Terrier. Đây là các giả thuyết để kiểm tra trên mẫu mới. Không thay đổi ngưỡng dựa vào lỗi test.
+- Trong bốn ảnh giống lạ lọt cổng có hai ảnh Ocicat (gán thành Egyptian Mau và Bengal), một ảnh Selkirk Rex và một ảnh Australian Cattle Dog. Cột ba của hình 5.4 hiển thị hai ca có điểm cổng cao nhất gồm Ocicat (0,982, nhầm sang Egyptian Mau do hoa văn đốm tương tự) và Australian Cattle Dog (0,936, nhầm sang Miniature Pinscher). Cột cuối là ảnh chó lai bị gán Wheaten Terrier. Đây là các giả thuyết để kiểm tra trên mẫu mới. Không thay đổi ngưỡng dựa vào lỗi test.
 
 Ảnh Oxford dùng cho nghiên cứu từ Oxford-IIIT Pet. Ảnh Wikimedia trong hình 5.4 đã được đổi kích thước và đệm viền theo quy trình tiền xử lý, gồm [Ocicat của Trey W-M, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Lakota_-_Silver_Chocolate_Ocicat,_Male.jpg), [Peanut của Katie Streeff, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:A_dog_named_Peanut,_sitting_in_a_car.jpg) và [Cockapoo của LinkIII, CC BY 2.5](https://commons.wikimedia.org/wiki/File:A_2-years-old_Cockapoo.jpg).
 
@@ -402,9 +420,13 @@ Trong 43 ảnh mèo Wikimedia thực sự đi qua nhánh mèo (15 quen, 28 lạ)
 
 ![Số ảnh học theo nguồn](figures/26_cat_sources.png)
 
+*Hình 5.8. Phân bố nguồn dữ liệu học của nhánh lọc mèo (345 ảnh Oxford quen, 37 ảnh Wikimedia quen và 68 ảnh Wikimedia lạ).*
+
 **Đọc biểu đồ.** Tỷ lệ nhận mèo quen Oxford tăng từ 284/355 (80%) lên 329/355 (92,68%). Wikimedia giảm từ 7/16 (43,75%) xuống 4/16 (25%). Cộng hai nguồn cho 333/371, còn thiếu một ảnh để đạt ít nhất 90% trên nhóm mèo quen. Nhánh mèo từ chối 29/29 ảnh lạ trên test này. Chỉ số nhận quen đo việc mở cổng, chưa bảo đảm dự đoán giống đúng.
 
 ![Tỷ lệ nhận ảnh mèo quen theo nguồn](figures/27_cat_release.png)
+
+*Hình 5.9. Tỷ lệ nhận ảnh mèo quen tách theo nguồn Oxford và Wikimedia trên tập test.*
 
 **Cách kiểm tra.** Giữ nguyên bộ lọc mục 5.9. [Danh sách 23 ảnh mới](../runs/gate_external_36f643/manifest.csv) lưu nguồn, giấy phép, tác giả và SHA-256. Đã loại ảnh trùng và rà soát ảnh gần trùng. Ảnh này nằm ngoài tập học, hiệu chỉnh và test 1.249 ảnh. Đây vẫn là Wikimedia, nhãn theo danh mục và chưa được chuyên gia kiểm chứng.
 
@@ -437,6 +459,8 @@ Nguồn gồm [bộ 15 giống của mus4towa](https://huggingface.co/datasets/m
 
 ![Đối chiếu hai mô hình trên cùng ảnh trong từng vòng](figures/28_external_cats.png)
 
+*Hình 5.10. Đối chiếu mốc tích hợp 5.9 và Logistic mới trên tập kiểm tra ngoài Oxford ở vòng 1 (n = 188) và vòng 2 (n = 136).*
+
 **Cách đọc.** So hai cột trong từng nhóm của cùng một vòng. Hai vòng có tập kiểm tra khác nhau. Đường gạch ở 90% là mốc tối thiểu nhận ảnh quen. Tỷ lệ loại ảnh giống lạ phải vượt đường này. Trên 836 ảnh chó, điểm và quyết định giống bản tích hợp ở cả hai vòng. [Chi tiết vòng 1](../runs/gate_external_v2/summary.csv) · [Chi tiết vòng 2](../runs/gate_external_v3/summary.csv).
 
 **Nhận xét.** Trên 136 ảnh vòng 2, cấu hình mới nhận thêm 8 ảnh quen và loại thêm 10 ảnh lạ so với bản tích hợp. Trong 7 ảnh quen bị loại, 3 ảnh là Maine Coon. Một ảnh Siberian lọt qua. Tỷ lệ nhận quen vừa đủ 90%, chỉ cần loại nhầm thêm một ảnh là hụt mục tiêu.
@@ -447,7 +471,7 @@ Nguồn gồm [bộ 15 giống của mus4towa](https://huggingface.co/datasets/m
 
 ![So sánh bản tích hợp 5.9 và V3 trên lượt tái lập Colab T4 c91e31](figures/28b_v3_external.png)
 
-*Hình 5.9. [Bảng đối chiếu V3 vs V5.9](../runs/gpu_v3_20261231_171536_c91e31/results/v3_vs_v59_summary.csv) trên cùng lượt tái lập Colab T4 `c91e31`.*
+*Hình 5.11. [Bảng đối chiếu V3 vs V5.9](../runs/gpu_v3_20261231_171536_c91e31/results/v3_vs_v59_summary.csv) trên cùng lượt tái lập Colab T4 `c91e31`.*
 
 ### 5.13. Đánh giá trên giống mèo hoàn toàn chưa gặp
 
@@ -473,7 +497,7 @@ Nguồn gồm [bộ 15 giống của mus4towa](https://huggingface.co/datasets/m
 
 ![Khả năng từ chối theo 3 tầng độ lạ và đối chiếu Leave-Breeds-Out CV](figures/29_unseen_cat_breeds.png)
 
-*Hình 5.10. [Chi tiết từng giống](../runs/gpu_v3_20261231_171536_c91e31/results/experiments_v3/unseen_breeds/by_breed.csv). Tầng T2 gồm Balinese (2/3), Burmese (1/1), Chausie (3/5), Ocicat (5/6), Selkirk Rex (9/10). Tầng T3 gồm British Longhair (2/3), Don Sphynx (2/4), European Shorthair (4/4), German Rex (2/2), Lykoi (3/3).*
+*Hình 5.12. [Chi tiết từng giống](../runs/gpu_v3_20261231_171536_c91e31/results/experiments_v3/unseen_breeds/by_breed.csv). Tầng T2 gồm Balinese (2/3), Burmese (1/1), Chausie (3/5), Ocicat (5/6), Selkirk Rex (9/10). Tầng T3 gồm British Longhair (2/3), Don Sphynx (2/4), European Shorthair (4/4), German Rex (2/2), Lykoi (3/3).*
 
 **Phát hiện quan trọng.** Vector ảnh CLIP + SigLIP2 giúp V3 từ chối rất tốt các giống đã từng thấy mẫu âm (**93,75%** ở T1, ROC AUC 0,9531 trên SGK), nhưng lại **kém tổng quát hóa hơn** điểm margin thuần ngữ nghĩa khi gặp giống hoàn toàn chưa thấy trong kiểm tra chéo (`Leave-Breeds-Out`: V3 giảm từ 90,67% xuống **68,39%**, `VisualOnly` tụt xuống 45,60%, trong khi V2 giữ **79,27%**, AUC 0,8667). Trên tập held-out zero-shot T3 (`n = 16`), V3 đạt 81,25% (cao hơn các mốc cũ 75,00%), nhưng gộp T2+T3 (`n = 41`) đạt **80,49%** — khoảng tin cậy cluster-bootstrap 95% theo 10 giống là **[68,57%, 90,63%]**, chưa đạt chắc chắn mục tiêu >90% cho giống mèo hoàn toàn chưa gặp. Do đó **chưa thể tuyên bố** mô hình giải quyết triệt để OOD với giống mèo mới hoàn toàn.
 
@@ -506,7 +530,7 @@ Thực hiện cả ablation lũy tiến (`A0 → A5`) lẫn loại bỏ đúng *
 
 ![Ablation lũy tiến và loại bỏ từng yếu tố cho Rejection Gate](figures/30_ablation_gate.png)
 
-*Hình 5.11. Mỗi thành phần đều đóng góp rõ ràng: bỏ **SigLIP2** làm tỷ lệ loại 41 giống mèo chưa gặp giảm **17,08 điểm %** (80,49% → 63,41%); bỏ **margin** làm loại lạ trên 324 ảnh giảm **10,76 điểm %** và trên 41 giống chưa gặp giảm **12,20 điểm %**; bỏ **trọng số nguồn** làm 324 ảnh ngoài mất cả nhận quen lẫn loại lạ. Trên cùng ma trận đặc trưng và trọng số mẫu, **Logistic Regression** vượt trội so với `DecisionTree` và `BernoulliNB`, đồng thời nhỉnh hơn `PCA-64 + Logistic`.*
+*Hình 5.13. Mỗi thành phần đều đóng góp rõ ràng: bỏ **SigLIP2** làm tỷ lệ loại 41 giống mèo chưa gặp giảm **17,08 điểm %** (80,49% → 63,41%); bỏ **margin** làm loại lạ trên 324 ảnh giảm **10,76 điểm %** và trên 41 giống chưa gặp giảm **12,20 điểm %**; bỏ **trọng số nguồn** làm 324 ảnh ngoài mất cả nhận quen lẫn loại lạ. Trên cùng ma trận đặc trưng và trọng số mẫu, **Logistic Regression** vượt trội so với `DecisionTree` và `BernoulliNB`, đồng thời nhỉnh hơn `PCA-64 + Logistic`.*
 
 #### b) Ablation phân loại 37 giống và 3 đặc điểm ngoại hình
 
@@ -521,7 +545,7 @@ Thực hiện cả ablation lũy tiến (`A0 → A5`) lẫn loại bỏ đúng *
 
 ![Ablation cho ResNet-50, chuẩn hóa L2, lưới C và 3 đặc điểm ngoại hình](figures/31_ablation_breed_traits.png)
 
-*Hình 5.12. Tinh chỉnh ResNet-50 giúp giảm val log-loss từ 0,2317 xuống 0,1822 và tăng Test Top-1 thêm **+1,46 điểm %**. Chuẩn hóa $L_2$ giảm mạnh val log-loss (−0,1232) và tăng +0,64 điểm % Top-1. Trên lưới `C`, `C = 10` đạt đồng thời val log-loss thấp nhất và Test Top-1 cao nhất. Riêng `ear_shape` (n=53) ở bản đóng băng đạt 100% vs 98,04% ở bản tinh chỉnh (chỉ lệch 1 ảnh).*
+*Hình 5.14. Tinh chỉnh ResNet-50 giúp giảm val log-loss từ 0,2317 xuống 0,1822 và tăng Test Top-1 thêm **+1,46 điểm %**. Chuẩn hóa $L_2$ giảm mạnh val log-loss (−0,1232) và tăng +0,64 điểm % Top-1. Trên lưới `C`, `C = 10` đạt đồng thời val log-loss thấp nhất và Test Top-1 cao nhất. Riêng `ear_shape` (n=53) ở bản đóng băng đạt 100% vs 98,04% ở bản tinh chỉnh (chỉ lệch 1 ảnh).*
 
 ### 5.15. Độ ổn định qua nhiều seed và khoảng tin cậy Bootstrap 95%
 
@@ -532,7 +556,7 @@ Thực hiện cả ablation lũy tiến (`A0 → A5`) lẫn loại bỏ đúng *
 | **42** *(lượt chính `c91e31`)* | 4 | 0,219881 | 0,182222 | 94,24% | **95,36%** | **95,37%** | 156,14s |
 | 123 | 3 | 0,231346 | 0,171769 | 95,49% | 95,00% | 94,94% | 197,67s |
 | 2025 | 3 | 0,222620 | 0,169169 | 95,71% | 93,99% | 93,95% | 195,26s |
-| **Trung bình ± độ lệch chuẩn** | — | 0,2246 ± 0,0060 | 0,1744 ± 0,0069 | 95,15% ± 0,79% | **94,78% ± 0,71%** | **94,75% ± 0,73%** | — |
+| **Trung bình ± độ lệch chuẩn** | — | 0,2246 ± 0,0060 | 0,1744 ± 0,0069 | 95,15% ± 0,79% | **94,78% ± 0,71%** | **94,76% ± 0,73%** | — |
 
 *(Giá trị Test Top-1/Macro-F1 của seed 42 lấy từ [metrics.csv](../runs/gpu_v3_20261231_171536_c91e31/results/metrics.csv); hai seed 123 và 2025 từ [multiseed_resnet.csv](../runs/gpu_v3_20261231_171536_c91e31/results/multiseed_resnet.csv). Đã sửa bộ lọc tên chỉ số trong `tools/colab_multiseed.py` cho các lần chạy sau.)*
 
@@ -565,9 +589,9 @@ Với tối ưu hóa Softmax C=10 qua 5 seed khởi tạo ngẫu nhiên (`42, 12
 
 ![Độ ổn định qua 10 seed chia fold và khoảng tin cậy Bootstrap 95%](figures/32_stability_multiseed.png)
 
-*Hình 5.13. Kết quả V3 rất ổn định giữa các seed trên test chính và tập loại lạ (`std` 0,00%–0,86%). Riêng tỷ lệ nhận quen ở đợt 2 (`n = 70`) dao động 2,25% và khoảng tin cậy rộng [80,00%, 95,71%] do cỡ mẫu nhỏ.*
+*Hình 5.15. Kết quả V3 rất ổn định giữa các seed trên test chính và tập loại lạ (`std` 0,00%–0,86%). Riêng tỷ lệ nhận quen ở đợt 2 (`n = 70`) dao động 2,25% và khoảng tin cậy rộng [80,00%, 95,71%] do cỡ mẫu nhỏ.*
 
-### 5.16. Tiền sàng lọc tự động và công cụ kiểm chứng 407 nhãn ngoại hình
+### 5.16. Kiểm chứng 407 nhãn ngoại hình và đánh giá sau duyệt
 
 Vì 407 nhãn trong `data/appearance/attributes.csv` hiện do trợ lý AI gán, đồ án triển khai quy trình kiểm chứng 2 bước: (1) **tiền sàng lọc tự động** bằng đồng thuận CLIP + SigLIP2 zero-shot, bộ phân loại Logistic V3 và đối chiếu đa số theo giống ([auto_audit_summary.csv](../runs/attribute_audit/auto_audit_summary.csv), [triage.csv](../runs/attribute_audit/triage.csv)); và (2) **công cụ web duyệt mù** (`python tools/review_attributes.py`, `http://127.0.0.1:5055`) ẩn nhãn AI mặc định để tránh thiên lệch neo giữ, tự động tính hệ số **Cohen's κ** (3 lớp & 2 lớp rõ) kèm CI 95% bootstrap.
 
@@ -577,11 +601,104 @@ Vì 407 nhãn trong `data/appearance/attributes.csv` hiện do trợ lý AI gán
 | `coat_length` | 407 | 363 | 44 | 1 | 22 | 92,81% (306 ảnh) | 9 | 66 |
 | `white_patch` | 407 | 346 | 61 | 23 | 62 | 72,81% (228 ảnh) | 46 | 253 |
 
-*Lưu ý trung thực:* Bảng trên là **kết quả tiền sàng lọc tự động để xếp thứ tự ưu tiên duyệt**, KHÔNG phải nhãn kiểm chứng bởi con người. Hiện tại [human_audit_report.md](../runs/attribute_audit/human_audit_report.md) ghi **0/407 ảnh đã người duyệt**; sau khi hoàn tất lượt duyệt qua `tools/review_attributes.py`, chạy `--report` để cập nhật Cohen's κ thực tế và `--apply` để xuất `attributes_verified.csv` rồi đánh giá lại 3 đầu Logistic.
+**Kết quả sau duyệt.** Người duyệt đã chấm đủ 1.221 giá trị của 407 ảnh khác nhau (285 train, 61 validation và 61 test). Trong đó, 399 ảnh được duyệt mù và 8 ảnh đã mở gợi ý (6 train, 1 validation, 1 test). So với nhãn AI, 210 ảnh có ít nhất một khác biệt, kể cả trường hợp một trong hai bên chọn `unclear`. Đây là mức bất đồng giữa hai nguồn nhãn, không thể coi tất cả là lỗi AI.
+
+| Đặc điểm | Đồng thuận trên 399 ảnh mù | Cohen’s κ ba lớp (CI 95%) | Đồng thuận khi cả hai cùng chọn nhãn rõ |
+| --- | ---: | ---: | ---: |
+| Dáng tai | 87,22% | 0,7690 [0,715–0,822] | 98,01% (n = 352) |
+| Độ dài lông | 85,21% | 0,7327 [0,673–0,788] | 95,51% (n = 356) |
+| Mảng lông trắng | 63,66% | 0,3805 [0,309–0,449] | 75,45% (n = 334) |
+
+[Báo cáo đầy đủ](../runs/attribute_audit/human_audit_report.md) tách lượt mù khỏi tổng thể. Trên 334 ảnh mù mà hai bên cùng chọn nhãn rõ cho mảng trắng, 69 ảnh được AI gán “không” và người gán “có”, 13 ảnh ngược lại. Cần thống nhất tiêu chí nhận diện mảng trắng và kiểm tra thêm với người thứ hai.
+
+**Thử nghiệm thay nhãn huấn luyện.** Giữ nguyên đặc trưng ResNet-50 của c91e31, chuẩn hóa L2 và huấn luyện lại Logistic Regression với C = 10 cho từng nguồn nhãn. Loại nhãn khó rõ theo từng đặc điểm, nên số mẫu huấn luyện cũng thay đổi. Cả hai mô hình dự đoán nhị phân trên cùng tập test mù có nhãn người rõ, trước bộ lọc và ngưỡng cảnh báo. Các số liệu này khác chỉ số so với nhãn AI ở các mục trước.
+
+| Đặc điểm | Train AI → người | Test mù rõ | Macro-F1 huấn luyện bằng nhãn AI → người | Số lỗi AI → người |
+| --- | ---: | ---: | ---: | ---: |
+| Dáng tai | 256 → 278 | 58 | 92,97% → 91,17% | 4 → 5 |
+| Độ dài lông | 252 → 285 | 60 | 95,00% → 91,66% | 3 → 5 |
+| Mảng lông trắng | 239 → 280 | 57 | **73,16% → 84,21%** | **15 → 8** |
+
+[Bảng huấn luyện lại](../runs/attribute_audit/verified_retrain_comparison.csv) và [so sánh ghép cặp](../runs/attribute_audit/paired_comparison.csv) cho thấy nhánh mảng trắng sửa 11 lỗi và phát sinh 4 lỗi mới trên test. Trên 59 ảnh validation mù rõ, Macro-F1 cũng tăng từ 74,46% lên 84,87%. Khoảng bootstrap 95% cho chênh lệch Macro-F1 test là −1,61 đến +24,04 điểm phần trăm, còn chứa 0. Lấy lại mẫu 10.000 lần theo ảnh với cùng chỉ số cho cả hai mô hình, dùng NumPy `default_rng(42)` lần lượt theo thứ tự trong bảng, validation trước test cho mỗi đặc điểm. Khoảng này chỉ phản ánh bất định lấy mẫu với hai mô hình cố định. Cần thêm ảnh mới được duyệt độc lập để xác nhận mức cải thiện.
+
+### 5.17. Kiểm tra sau huấn luyện trên mô hình đã khóa
+
+[Bảng ba seed đã đối chiếu](../runs/review_v3/multiseed_resnet.csv) bổ sung hai ô trống của seed 42 từ kết quả gốc. Macro-F1 trung bình là 94,75537% trước khi làm tròn. Độ lệch chuẩn mẫu giữa ba seed phản ánh biến thiên huấn luyện trên cùng phép chia.
+
+Với ảnh giống quen, tỷ lệ nhận đo số ảnh đi qua bộ lọc. Độ chính xác toàn hệ thống còn đòi hỏi giống dự đoán khớp nhãn gốc. Ảnh bị từ chối không được tính là trả đúng giống.
+
+| Tập mèo ngoài Oxford | Ảnh quen được nhận | Đúng trên ảnh nhận | Đúng trên toàn bộ ảnh quen | Từ chối ảnh lạ |
+| --- | ---: | ---: | ---: | ---: |
+| Vòng 1 | 82/96 | 76/82 | 79,17% | 82/92 |
+| Vòng 2 | 62/70 | 56/62 | 80,00% | 65/66 |
+| Gộp 2 vòng | 144/166 | 132/144 (91,67%) | **79,52%** | 147/158 |
+| Thử bổ sung, cùng nguồn | 82/100 | 76/82 (92,68%) | **76,00%** | 47/50 |
+
+Trong [lượt bổ sung](../runs/review_v3/extra_predictions.csv), lấy 10 ảnh mỗi giống thuộc 15 giống từ khối 1 của bộ mus4towa. Trước khi gọi Flask, [mã chọn mẫu](../tools/check_extra_cats.py) duyệt theo SHA-256, loại ID trùng, nội dung trùng và ảnh có mã băm cảm nhận 63 bit cách mẫu đã dùng tối đa 8 bit. [Danh sách đã chốt](../runs/review_v3/extra_cats.csv) dùng nhãn thư mục. Mẫu cùng nguồn và có thể còn ảnh cùng cá thể. Đây là phép thử bổ sung, không đủ để suy rộng sang ảnh điện thoại độc lập. Trong 24 ảnh quen không trả đúng giống, Persian chiếm 6, British Shorthair và Siamese mỗi giống 5.
+
+**Hiệu chuẩn Softmax.** Chọn nhiệt độ bằng cách tối thiểu hóa log loss trên 886 ảnh `val_model` với 201 giá trị cách đều trên thang log từ 0,05 đến 20. Chỉ thay điểm Softmax trước bộ lọc trong thí nghiệm ngoại tuyến. ECE là trung bình có trọng số theo số ảnh của chênh lệch tuyệt đối giữa độ chính xác và điểm trung bình trong 10 khoảng rộng 0,1. Khoảng chứa biên phải. Xem [số ảnh từng khoảng](../runs/review_v3/confidence_bins.csv).
+
+| Oxford test, 1.099 ảnh | Log loss | ECE | Top-1 |
+| --- | ---: | ---: | ---: |
+| Gốc, T = 1 | 0,19212 | 1,52% | 95,36% |
+| T = 0,88707 | 0,19035 | 1,62% | 95,36% |
+
+![Điểm trung bình và tỷ lệ đúng theo khoảng trên Oxford](figures/33_reliability.png)
+
+*Hình 5.16. Đường đứt biểu thị hiệu chuẩn lý tưởng trên 1.099 ảnh Oxford test trước bộ lọc. Một số khoảng điểm thấp có rất ít ảnh.*
+
+Log loss giảm nhẹ trong khi ECE tăng. Cả 1.099 dự đoán đứng đầu trên CPU khớp với lượt T4. Demo V3/V3.1 giữ nguyên điểm gốc và ngưỡng từ chối. Ảnh Boxer ở thư viện minh họa một dự đoán sai dù điểm đạt 99,04%.
+
+**Giới hạn.** Với giả định các ảnh độc lập, khoảng Wilson 95% của tỷ lệ từ chối chó lai (6/9) là 35,42–87,94%, còn ảnh không phải chó mèo (13/13) là 77,19–100%. Cần thêm dữ liệu từ nguồn mới. [Kế hoạch đánh giá độc lập](KIEM_TRA_V3.md) tách lượt kiểm tra tiếp theo khỏi các vòng đã quan sát.
+
+<a id="v31"></a>
+
+### 5.18. V3.1 dùng nhãn người cho mảng lông trắng
+
+[Mã huấn luyện](../tools/train_v31.py) đối chiếu 407 mã ảnh, nhãn và trạng thái duyệt mù với biên bản gốc. Giữ phép chia theo nhóm của V3 `c91e31`. Dùng 280/285 ảnh train có nhãn rõ, gồm 6 ảnh đã mở gợi ý. Chỉ huấn luyện hồi quy logistic L2 với C = 10 trên đặc trưng ResNet-50 đã chuẩn hóa. Giữ nguyên bộ trích đặc trưng, nhận diện giống, bộ lọc, dáng tai và độ dài lông.
+
+**Chọn ngưỡng.** Trên 59/61 ảnh validation có nhãn rõ và được duyệt mù, xét [sáu ngưỡng](../runs/v3_1/validation.csv) từ 0,55 đến 0,80. Chỉ xét ngưỡng cho phép trả lời ít nhất 80% số ảnh trước bộ lọc. Ưu tiên Macro-F1 cao, sau đó số ảnh trả lời nhiều hơn và cuối cùng ngưỡng thấp hơn. Ngưỡng **0,70** cho 49/59 câu trả lời rõ (83,05%) và Macro-F1 90,99%. [Cấu hình và mã băm](../runs/v3_1/selection.json) được ghi trước khi tính kết quả test trong lần chạy này.
+
+**Kết quả trên cùng 57 ảnh.** Trong 61 ảnh test, giữ 57 ảnh duyệt mù có nhãn rõ, gồm 38 ảnh “Có” và 19 ảnh “Không”. [Bảng dự đoán](../runs/v3_1/predictions.csv) lưu cả 61 ảnh. [Bảng chỉ số](../runs/v3_1/metrics.csv) tách dự đoán nhị phân, quyết định đủ chắc và kết quả trên giao diện.
+
+| Chỉ số mảng trắng | V3 | V3.1 |
+| --- | ---: | ---: |
+| Đúng khi buộc trả lời nhị phân trước lọc | 42/57 | 49/57 |
+| Macro-F1 nhị phân trên đủ 57 ảnh | 73,16% | 84,21% |
+| Số câu trả lời rõ trước lọc | 48/57 | 50/57 |
+| Sau lọc, số ảnh trả lời rõ | 46/57 (80,70%) | 48/57 (84,21%) |
+| Đúng / sai / chưa đủ chắc / bị từ chối | 36 / 10 / 9 / 2 | 44 / 4 / 7 / 2 |
+| Đúng sau lọc trên toàn bộ 57 ảnh | **63,16%** | **77,19%** |
+| Đúng sau lọc khi nhãn người là “Có” | 21/38 | 31/38 |
+| Đúng sau lọc khi nhãn người là “Không” | 15/19 | 13/19 |
+| Macro-F1 trên các câu trả lời rõ sau lọc | 77,88% | 90,30% |
+
+V3.1 trả lời đúng thêm 10 ảnh có mảng trắng và giảm 2 ảnh đúng ở nhóm không có mảng trắng. Hai giá trị Macro-F1 sau lọc dùng các tập con khác nhau. Trên **42 ảnh cả hai cùng trả lời rõ**, V3 đúng 33, V3.1 đúng 40. Tập test này đã được xem trong thí nghiệm ở mục 5.16. Khoảng tin cậy cho chênh lệch Macro-F1 nhị phân còn chứa 0. Chưa thể khẳng định mức tăng trên ảnh từ nguồn mới.
+
+**Kiểm tra vận hành.** [Chương trình đối chiếu](../tools/verify_v31.py) chạy hai tiến trình Flask với cùng dữ liệu đầu vào. [Kết quả từng tệp](../runs/v3_1/flask_check.csv) gồm ảnh test đã duyệt, các ca đối chiếu cũ, ảnh demo và [20 ảnh mèo bổ sung](../runs/v3_1/extra_cats.csv) từ khối 1 của cùng bộ mus4towa. Với 20 ảnh này, chọn hai ảnh mỗi giống, loại mã và SHA-256 trùng, loại ảnh cách ảnh cũ hoặc ảnh vừa chọn tối đa 8 bit theo mã băm cảm nhận 63 bit, kể cả lượt 150 ảnh ở mục 5.17. Trong 20 ảnh này, 15 ảnh được nhận và 5 ảnh bị từ chối. Hai bản cho kết quả mảng trắng khác nhau trên 2 ảnh. Chưa có nhãn mảng trắng của người duyệt cho 20 ảnh nên không dùng để tính độ chính xác.
+
+Trên tổng số **131 tệp** (có cả bản gốc và bản thu nhỏ của một số ảnh), hai phiên bản cùng nhận 104 và từ chối 27. Toàn bộ trường ngoài mảng trắng và thời gian đều khớp. Dòng đối chiếu V3 trên 104 tệp được nhận khớp V3 chạy riêng. Mảng trắng thay đổi trên 33 tệp. Cả hai phiên bản trả HTTP 400 với tệp hỏng hoặc thiếu ảnh và HTTP 413 khi vượt giới hạn tải lên.
+
+<a id="petlens37"></a>
+
+### 5.19. Phân loại trực tiếp 37 giống và hiệu chỉnh nhiệt độ (PetLens 37)
+
+Cấu hình mặc định **PetLens 37** ([notebook chính](../notebooks/PetLens_Training.ipynb), [mã huấn luyện](../tools/breed37.py)) giữ nguyên bộ trích đặc trưng ResNet-50 của `c91e31` để chạy hoàn toàn trên CPU mà không cần tải CLIP hay SigLIP2. Toàn bộ **5.130 ảnh Oxford train** (bổ sung 185 ảnh trước đó dành cho `gate_fit`) được dùng để học hồi quy Softmax mới cho bốn giá trị `C ∈ {1, 10, 100, 1.000}` với hai chế độ suy luận (ảnh gốc và trung bình hai hướng lật ngang), so với đầu phân loại V3 nguyên bản.
+
+Trên **886 ảnh `val_model`** ([validation.csv](../runs/breed37/validation.csv)), quy tắc ưu tiên số ảnh đúng → Macro-F1 → log loss → một hướng ảnh chọn cấu hình **`Oxford, C = 1.000, flip = True`** đúng **842/886** ảnh (+1 ảnh so với `C = 100` hai hướng, +7 ảnh so với V3 một hướng). Nhiệt độ toàn cục **`T = 1,1273`** được khớp riêng trên **213 ảnh `gate_calibration`** theo log loss ([calibration.csv](../runs/breed37/calibration.csv)). Cấu hình được khóa trong [selection.json](../runs/breed37/selection.json) trước khi chấm trên cùng **1.099 ảnh Oxford test**.
+
+| Cùng 1.099 ảnh Oxford test | Đúng | Top-1 | Top-3 | Macro-F1 | Log loss | ECE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| V3 gốc (`T = 1`, trước lọc) | 1.048 | 95,36% | 99,09% | 95,37% | 0,19212 | 1,52% |
+| **Demo PetLens 37** (V3 trực tiếp, 1 hướng, `T = 0,8871` trên 886 val) | 1.048 | 95,36% | 99,09% | 95,37% | 0,19035 | 1,62% |
+| Ứng viên trước hiệu chỉnh (`C = 1.000`, 2 hướng, `T = 1`) | 1.045 | 95,09% | 98,73% | 95,09% | 0,24345 | 2,89% |
+| Ứng viên sau hiệu chỉnh (`C = 1.000`, 2 hướng, `T = 1,1273`) | 1.045 | 95,09% | 98,73% | 95,09% | 0,22407 | 2,45% |
+
+Nguồn: [metrics.csv ứng viên](../runs/breed37/metrics.csv) và [metrics.csv demo](../runs/breed37/demo/metrics.csv). So theo từng ảnh, ứng viên sửa được 5 lỗi của V3 nhưng phát sinh 8 lỗi mới (chênh lệch ròng **−3 ảnh**, khoảng bootstrap 95% theo cặp `[-0,91, +0,36]` điểm %, chứa 0). Do chưa có bằng chứng vượt V3 và để tránh gấp đôi chi phí suy luận khi lật ảnh, bản demo mặc định giữ nguyên hệ số V3 một hướng kết hợp nhiệt độ `T = 0,8871` tái lập từ Mục 5.17. Đây là quyết định triển khai sau khi quan sát tập test, chưa phải xác nhận độc lập trên nguồn ảnh mới.
 
 ## Chương 6. Triển khai và kiểm thử
 
-Notebook xuất hai tệp cùng một lần huấn luyện. `models/clean.pt` lưu mạng trích đặc trưng và thứ tự 37 lớp. `models/appearance/heads.npz` lưu hệ số, tâm giống và ngưỡng quyết định. Khi khởi động, [Flask](../petlens/app.py) nạp cặp này và đối chiếu thứ tự giống. Với mỗi yêu cầu `POST /predict`, ảnh được đưa về RGB, qua mạng và các bộ phân loại. Nếu bị từ chối, API ẩn cả giống lẫn đặc điểm. Nếu được nhận, API trả ba giống đứng đầu và từng đặc điểm hoặc trạng thái chưa đủ chắc. Flask không cần kết nối Colab.
+Notebook xuất hai tệp cùng một lần huấn luyện. `models/clean.pt` lưu mạng trích đặc trưng và thứ tự 37 lớp. `models/appearance/heads.npz` lưu hệ số, tâm giống và ngưỡng quyết định. Khi khởi động, [Flask](../petlens/app.py) nạp cặp này và đối chiếu thứ tự giống. Ở chế độ V3.1, [bộ nạp](../petlens/v31.py) kiểm tra mã băm và chỉ thay hệ số, hệ số chặn và ngưỡng của mảng trắng trong bộ nhớ. Đặt `PETLENS_MODELS=models` để chạy riêng V3. Với mỗi yêu cầu `POST /predict`, ảnh được đưa về RGB, qua mạng và các bộ phân loại. Nếu bị từ chối, API ẩn cả giống lẫn đặc điểm. Nếu được nhận, API trả ba giống đứng đầu và từng đặc điểm hoặc trạng thái chưa đủ chắc. Flask không cần kết nối Colab.
 
 ### 6.1. Kiểm tra gói mô hình mới
 
@@ -627,37 +744,54 @@ Thử độc lập qua Flask với [gói vòng 1](../runs/gate_external_v2/flask
 
 ### 6.7. Tái lập hoàn chỉnh V3 trên Colab T4 (`c91e31`) và đồng bộ Flask mặc định
 
-Sau khi đồng bộ trực tiếp Mục 10.3b, 11.3 và 11.4 vào [PetLens_Training.ipynb](../notebooks/PetLens_Training.ipynb), đã chạy lại toàn bộ notebook trên **Google Colab Tesla T4** (gói đầu vào `data/petlens-colab-v3.zip`, `INPUT_HASH=11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874`).
+Sau khi đồng bộ trực tiếp Mục 10.3b, 11.3 và 11.4 vào [notebook V3](../notebooks/archive/PetLens_Training_V3.ipynb), đã chạy lại toàn bộ notebook trên **Google Colab Tesla T4** (gói đầu vào `data/petlens-colab-v3.zip`, `INPUT_HASH=11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874`).
 
 - **Gói kết quả:** [`runs/gpu_v3_20261231_171536_c91e31/petlens_gpu_70_15_15_20261231_171536_c91e31.zip`](../runs/gpu_v3_20261231_171536_c91e31/petlens_gpu_70_15_15_20261231_171536_c91e31.zip) — 85 tệp, 100.840.899 byte, SHA-256 `b0bb67aab9b8a41ee623839958d0ba794dd99cd802717ea590e9ab3d56d938dd`. Kiểm tra CRC và **12/12 mục** trong [lock.json](../runs/gpu_v3_20261231_171536_c91e31/lock.json) đều khớp chính xác sau giải nén.
 - **Biên bản kiểm thử Colab ([verification.json](../runs/gpu_v3_20261231_171536_c91e31/verification.json)):** 320 tensor encoder, 27 trường trong `heads.npz`, 2/2 phép thử cố ý sửa trọng số bị phát hiện, 29 hình, **34/34 ảnh thật qua `POST /predict`** (22 nhận, 12 từ chối, 12 có đặc điểm `unclear`, không cần mô phỏng) và tệp hỏng trả HTTP 400.
 - **Đồng bộ Flask mặc định & kịch bản demo:** `models/clean.pt` và `models/appearance/heads.npz` đã được nâng cấp thẳng lên checkpoint `c91e31` (bản demo cũ lưu dự phòng tại `runs/legacy_demo/models/`). Kiểm tra đối chiếu Flask CPU Windows ([windows_flask_check.json](../runs/gpu_v3_20261231_171536_c91e31/windows_flask_check.json)) đạt **34/34 ca thật (0 lệch quyết định, nhãn giống lẫn đặc điểm so với Colab T4, tệp hỏng HTTP 400)**. Toàn bộ 6 ảnh mẫu gallery ([results/examples.csv](../results/examples.csv)) và 14 ca demo/phản ví dụ đều lấy ngoài `train_model`, hướng dẫn bảo vệ chi tiết tại [KICH_BAN_DEMO.md](KICH_BAN_DEMO.md).
 
+### 6.8. Bản đóng gói sau lượt T4
+
+Gói mới đồng bộ mã tổng hợp chỉ số, chuẩn hóa xuống dòng và dùng bộ nhớ đệm riêng theo lượt chạy. [Bảng SHA-256](../notebooks/colab-input.json) và notebook cùng chỉ tới gói mới. Mã băm ở Mục 6.7 mô tả gói lịch sử. Các kiểm tra CPU bổ sung không phải một lần huấn luyện T4 mới.
+
+<a id="verify37"></a>
+
+### 6.9. Kiểm thử chế độ mặc định PetLens 37 trên CPU
+
+Ở chế độ mặc định (`python -X utf8 -B app.py`, khi chưa đặt `PETLENS_MODELS`), [bộ nạp `petlens/breed37.py`](../petlens/breed37.py) đối chiếu SHA-256 của `softmax.npz`, `validation.csv`, `calibration.csv`, `models/clean.pt` và `splits.csv` với [selection.json](../runs/breed37/demo/selection.json) và [lock.json](../runs/gpu_v3_20261231_171536_c91e31/lock.json), đồng thời kiểm tra thứ tự 37 lớp và miền giá trị nhiệt độ `[0,05; 20]` trước khi phục vụ Flask.
+
+- **Kiểm chứng đầu cuối (`tools/verify_37.py`):** đối chiếu khớp xác suất Top-3 với bảng dự đoán đã lưu trên 4 JPEG gốc Oxford (`american_bulldog_104`, `Abyssinian_133`, `Bengal_149`, `boxer_59`), thử nghiệm thêm 4 ảnh thu nhỏ trong thư viện, tải ảnh định dạng PNG và WebP, cùng 4 ca lỗi đầu vào (thiếu tệp HTTP 400, tệp hỏng HTTP 400, vượt 12 MiB HTTP 413 và vượt 25 MP HTTP 400).
+- **Bộ kiểm thử tự động (`python -X utf8 -B -m unittest discover -s tests -v`):** đạt **49/49** ca kiểm thử, bao gồm kiểm tra khóa trước khi đọc test, phát hiện sửa đổi SHA-256, đối chiếu `petlens-37-input.zip` và `petlens-colab-v3.zip`, cùng tính toàn vẹn của nhánh V3.1 và chế độ trực tiếp PetLens 37.
+
 ## Chương 7. Kết luận và hướng phát triển
 
-Trên cùng phép chia Oxford 5.130 / 1.099 / 1.099 và lượt tái lập Colab T4 V3 **`c91e31`**, Macro-F1 trước lọc là **95,37%** (3-seed GPU ResNet-50: **94,78% ± 0,71%** Top-1). So với mốc T4 ban đầu, V3 tăng số ảnh Oxford hiển thị đúng từ **849 lên 997/1.099 (77,25% → 90,72%)**, đạt mục tiêu trên test chính (93,64% quen / 93,68% lạ), và nâng mạnh trên 324 ảnh mèo ngoài Oxford gộp so với V5.9 (**86,75% / 93,04%** so với 81,93% / 77,85%). Đồng thời giữ nguyên **0/836** quyết định trên ảnh chó.
+Trên cùng phép chia Oxford 5.130 / 1.099 / 1.099 và lượt tái lập Colab T4 V3 **`c91e31`**, Macro-F1 trước lọc là **95,37%** (3-seed GPU ResNet-50: **94,78% ± 0,71%** Top-1). So với mốc T4 ban đầu, V3 tăng số ảnh Oxford hiển thị đúng từ **849 lên 997/1.099 (77,25% → 90,72%)**, đạt mục tiêu trên test chính (93,64% quen / 93,68% lạ), và nâng mạnh trên 324 ảnh mèo ngoài Oxford gộp so với V5.9 (**86,75% / 93,04%** so với 81,93% / 77,85%). Không ảnh nào trong 836 ảnh chó thay đổi quyết định.
+
+Ở [V3.1](#v31), số dự đoán mảng trắng đúng được hiển thị tăng từ 36 lên 44 trên 57 ảnh test mù có nhãn rõ. Lợi ích tập trung ở nhóm có mảng trắng. Nhóm không có mảng trắng giảm từ 15 xuống 13 ảnh đúng trên 19 ảnh.
+
+Song song đó, hai cấu hình triển khai bổ trợ rõ ràng cho nhau: **PetLens V3.1** (`PETLENS_MODELS=v3.1`) giải quyết đầy đủ 3 bài toán con kèm cổng từ chối OOD cho môi trường có đủ trọng số CLIP/SigLIP2, còn **PetLens 37** (mặc định `python app.py`) cung cấp bản trình diễn thuần CPU gọn nhẹ không cần tải 2,15 GB VLM, giữ nguyên độ chính xác Top-1 **95,36%** trên Oxford kèm hiệu chỉnh nhiệt độ (`T = 0,8871`) và 3 đặc điểm V3.1.
 
 Tuy nhiên, các thí nghiệm mở rộng cũng chỉ ra ba hạn chế thực tế cần giải quyết tiếp:
 1. **Giống mèo hoàn toàn chưa gặp:** Trên 41 ảnh/10 giống chưa gặp V3 đạt **80,49%** (CI 95%: [68,57%, 90,63%]), và trong kiểm tra chéo `Leave-Breeds-Out` vector ảnh làm V3 giảm xuống **68,39%** (kém mốc margin-only V2 79,27%). Hướng cải tiến là kết hợp cơ chế phát hiện lệch phân phối theo khoảng cách/ngữ nghĩa thuần hoặc thu thập thêm đa dạng giống mèo âm.
-2. **Độ tin cậy 407 nhãn ngoại hình:** Tiền sàng lọc cho thấy `white_patch` có 62 ca lệch VLM và 61 nhãn `unclear`; cần hoàn tất duyệt mù bằng `tools/review_attributes.py` để xác lập Cohen's κ thực từ người và mở rộng số cá thể biến thiên trong cùng giống.
+2. **Độ tin cậy nhãn ngoại hình.** Đã kiểm chứng 407 ảnh. Mảng trắng có mức đồng thuận thấp nhất. Cần thống nhất quy tắc phân biệt mảng trắng với lông màu kem, lông toàn thân trắng và vùng sáng do phản chiếu, rồi nhờ người thứ hai chấm độc lập.
 3. **Miền dữ liệu thực tế:** Kết quả 23 ảnh Wikimedia (55,56% / 71,43%) và thời gian suy luận nhánh mèo trên CPU (~1,2–2,0s) vẫn cần tập kiểm tra mù chụp bằng điện thoại ngoài đời và tối ưu tốc độ suy luận (ONNX/FP16).
 
 ---
 
 ## Phụ lục · Đối chiếu với tiêu chí chấm và câu hỏi bảo vệ
 
-Đối chiếu theo [rubric của đồ án](RUBRIC_CHAM_DIEM.md). Các mục dưới đây chỉ dẫn tới minh chứng trong [notebook](../notebooks/PetLens_Training.ipynb) và báo cáo.
+Đối chiếu theo [rubric của đồ án](RUBRIC_CHAM_DIEM.md). Các mục dưới đây chỉ dẫn tới minh chứng trong [notebook chính PetLens 37](../notebooks/PetLens_Training.ipynb) (tái lập CPU 5 giai đoạn / 14 bước), [notebook V3 đầy đủ](../notebooks/archive/PetLens_Training_V3.ipynb) (huấn luyện ResNet-50 & cổng OOD trên Colab T4) và báo cáo.
 
 | Tiêu chí | Minh chứng | Điều cần trình bày |
 |---|---|---|
-| 1. Bài toán | Chương 1, bước 1–2 | Phân biệt phân loại giống, dự đoán ngoại hình và quyết định từ chối |
+| 1. Bài toán | Chương 1, bước 1–2 | Phân biệt phân loại giống, dự đoán ngoại hình, quyết định từ chối và hai chế độ triển khai |
 | 2. Dữ liệu | Chương 3, bước 3–6 và 10.2 | Phép chia theo nhóm, ngoại lệ, ảnh gần trùng, trimap và lệch nguồn |
-| 3. Mô hình | Chương 4, bước 7–10 | ResNet-50, Softmax, Logistic, chọn C và ngưỡng trên dữ liệu phát triển |
-| 4. Thực nghiệm | Chương 5, bước 11–12 | Ma trận nhầm lẫn, mẫu số, so sánh theo loài và nguồn |
-| 5. Demo | Chương 6, bước 13 | Ảnh nhận, ảnh từ chối, đặc điểm chưa rõ và tệp hỏng |
-| 6. Thảo luận | Mục 5.11 và chương 7 | Giải thích mức giảm trên Wikimedia và giới hạn cỡ mẫu |
-| 7. Báo cáo | Bảy chương và tài liệu tham khảo | Gắn bảng, hình và kết quả với đúng lượt chạy |
-| 8. Phần mở rộng | Mục 5.8–5.16 và 6.7 | Kiểm tra tác động lên nhánh chó, giống mèo chưa gặp, ablation, đa seed & bootstrap 95% CI, sàng lọc 407 nhãn |
+| 3. Mô hình | Chương 4, Mục 5.19, bước 7–10 | ResNet-50, Softmax, Logistic, chọn C, hiệu chỉnh nhiệt độ T và ngưỡng trên dữ liệu phát triển |
+| 4. Thực nghiệm | Chương 5 (5.1–5.19), bước 11–12 | Ma trận nhầm lẫn, mẫu số, so sánh theo loài/nguồn và đối chứng ứng viên PetLens 37 |
+| 5. Demo | Chương 6 (6.1–6.9), bước 13 | Hai chế độ Flask (`PetLens 37` và `V3.1`), ảnh nhận, từ chối, đặc điểm chưa rõ và tệp hỏng |
+| 6. Thảo luận | Mục 5.11, 5.13, 5.19 và Chương 7 | Giải thích mức giảm trên Wikimedia, giống chưa gặp, quyết định sau test và giới hạn cỡ mẫu |
+| 7. Báo cáo | Bảy chương, 23 hình (3.1–3.7, 5.1–5.16) và tài liệu tham khảo | Gắn bảng, hình, mã băm và kết quả với đúng lượt chạy |
+| 8. Phần mở rộng | Mục 5.8–5.19 và 6.7–6.9 | Kiểm tra nhánh chó, giống mèo chưa gặp, ablation, đa seed & bootstrap 95% CI, kiểm chứng 407 nhãn, 49 unit test |
 
 **Vì sao đúng 95,36% mà website chỉ trả lời đúng 90,72% trên Oxford (lượt `c91e31`)?** Trước lọc có 1.048 ảnh đúng. Bộ lọc V3 chỉ còn ẩn 51 dự đoán đúng, còn **997 ảnh đúng được hiển thị** trên 1.099 ảnh đầu vào (so với 849 ở mốc T4 ban đầu và 987 ở mốc V5.9).
 
@@ -672,10 +806,13 @@ Tuy nhiên, các thí nghiệm mở rộng cũng chỉ ra ba hạn chế thực 
 **Phần nào thuộc thuật toán đã học?** Softmax phân loại giống, Logistic dự đoán đặc điểm và học bộ lọc. Cây quyết định và Bernoulli Naive Bayes là các mốc so sánh. CLIP và SigLIP2 chỉ trích đặc trưng cố định. ResNet-50 đã được tinh chỉnh ở lượt T4.
 
 ## Tài liệu tham khảo
-1. Parkhi, O. M., Vedaldi, A., Zisserman, A., & Jawahar, C. V. (2012). *Cats and Dogs*. IEEE CVPR. [Liên kết](https://robots.ox.ac.uk/~vgg/publications/2012/parkhi12a/)
+1. Parkhi, O. M., Vedaldi, A., Zisserman, A., & Jawahar, C. V. (2012). *Cats and Dogs*. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR). [Liên kết](https://robots.ox.ac.uk/~vgg/publications/2012/parkhi12a/)
 2. He, K., Zhang, X., Ren, S., & Sun, J. (2016). *Deep Residual Learning for Image Recognition*. IEEE CVPR. [arXiv:1512.03385](https://arxiv.org/abs/1512.03385)
-3. Hendrycks, D., & Gimpel, K. (2016). *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks*. [arXiv:1610.02136](https://arxiv.org/abs/1610.02136)
-4. Géron, A. (2022). *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*. O’Reilly.
-5. Tài liệu bài thực hành môn học: `docs/Tailieu/Học tập trên lớp và BTVN/Buoi2/24110288_Buoi2.ipynb`.
-
-6. [Trọng số CLIP ViT-B/32 của LAION](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/tree/1a25a446712ba5ee05982a381eed697ef9b435cf) và [SigLIP2 Base của Google](https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2).
+3. Hendrycks, D., & Gimpel, K. (2016). *A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks*. ICLR 2017. [arXiv:1610.02136](https://arxiv.org/abs/1610.02136)
+4. Guo, C., Pleiss, G., Sun, Y., & Weinberger, K. Q. (2017). *On Calibration of Modern Neural Networks*. Proceedings of the 34th International Conference on Machine Learning (ICML). [arXiv:1706.04599](https://arxiv.org/abs/1706.04599)
+5. Radford, A., Kim, J. W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., và cộng sự. (2021). *Learning Transferable Visual Models From Natural Language Supervision*. ICML. [arXiv:2103.00020](https://arxiv.org/abs/2103.00020)
+6. Cherti, M., Beaumont, R., Wightman, R., Wortsman, M., Ilharco, G., Gordon, C., và cộng sự. (2023). *Reproducible scaling laws for contrastive language-image learning* (OpenCLIP / LAION-2B). IEEE/CVF CVPR. [arXiv:2212.07143](https://arxiv.org/abs/2212.07143) · [Checkpoint LAION CLIP ViT-B/32](https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/tree/1a25a446712ba5ee05982a381eed697ef9b435cf)
+7. Zhai, X., Mustafa, B., Kolesnikov, A., & Beyer, L. (2023). *Sigmoid Loss for Language Image Pre-Training*. IEEE/CVF ICCV. [arXiv:2303.15343](https://arxiv.org/abs/2303.15343)
+8. Tschannen, M., Gritsenko, A., Wang, X., Naeem, M. F., Alabdulmohsin, I., Parthasarathy, N., và cộng sự. (2025). *SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features*. [arXiv:2502.14786](https://arxiv.org/abs/2502.14786) · [Checkpoint SigLIP2 Base](https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2)
+9. Cohen, J. (1960). *A Coefficient of Agreement for Nominal Scales*. Educational and Psychological Measurement, 20(1), 37–46. [DOI:10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104)
+10. Géron, A. (2022). *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* (3rd ed.). O’Reilly Media. Tài liệu hướng dẫn đồ án: [Quy trình thực hiện đề tài học máy](Quy_trinh_thuc_hien_de_tai_hoc_may.md) và [Rubric chấm điểm](RUBRIC_CHAM_DIEM.md).
