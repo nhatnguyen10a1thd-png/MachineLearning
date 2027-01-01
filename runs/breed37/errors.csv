@@ -1,0 +1,55 @@
+image_id,breed,V3,top1,p1,top2,p2,top3,p3,correct
+Abyssinian_215,Abyssinian,Ragdoll,Bengal,0.45226425,Ragdoll,0.2777249,Maine Coon,0.1983185,False
+Bengal_165,Bengal,Bengal,Abyssinian,0.55667895,Bengal,0.39432627,Egyptian Mau,0.038399637,False
+Bengal_188,Bengal,Bengal,Egyptian Mau,0.8325538,Bengal,0.16371807,Basset Hound,0.00050550373,False
+Bengal_9,Bengal,Abyssinian,Abyssinian,0.7338503,Bengal,0.24762417,Shiba Inu,0.013184077,False
+Birman_1,Birman,Ragdoll,Ragdoll,0.92903984,Birman,0.0704592,Persian,0.00014144619,False
+Birman_94,Birman,Ragdoll,Russian Blue,0.437275,Ragdoll,0.3498166,Siamese,0.15461846,False
+British_Shorthair_54,British Shorthair,Ragdoll,Persian,0.6030299,Ragdoll,0.20524925,British Shorthair,0.14383747,False
+Egyptian_Mau_132,Egyptian Mau,Russian Blue,Russian Blue,0.55290693,Bengal,0.17048974,Bombay,0.10762977,False
+Egyptian_Mau_201,Egyptian Mau,Russian Blue,Russian Blue,0.5639644,Bombay,0.15901515,Egyptian Mau,0.14891984,False
+Egyptian_Mau_35,Egyptian Mau,Bengal,Bengal,0.9980343,Egyptian Mau,0.0013940046,Abyssinian,0.00038706878,False
+Egyptian_Mau_4,Egyptian Mau,Bengal,Bengal,0.9941157,Egyptian Mau,0.0038825625,American Pit Bull Terrier,0.00057653175,False
+Egyptian_Mau_85,Egyptian Mau,Bengal,Bengal,0.98713815,Egyptian Mau,0.012176346,Leonberger,7.05829e-05,False
+Maine_Coon_242,Maine Coon,Bengal,Bengal,0.9908601,Abyssinian,0.0037399998,Maine Coon,0.0022163056,False
+Maine_Coon_247,Maine Coon,Maine Coon,Bengal,0.5500625,Maine Coon,0.4471916,Egyptian Mau,0.0008826205,False
+Persian_143,Persian,Ragdoll,Ragdoll,0.4756714,Persian,0.38385957,British Shorthair,0.10868618,False
+Persian_144,Persian,Ragdoll,Ragdoll,0.715142,Maine Coon,0.21770638,British Shorthair,0.045001317,False
+Persian_266,Persian,Ragdoll,Ragdoll,0.4586003,Persian,0.22754167,British Shorthair,0.1721544,False
+Ragdoll_140,Ragdoll,Birman,Birman,0.99745315,Ragdoll,0.0024763104,Persian,3.0639752e-05,False
+Ragdoll_181,Ragdoll,Ragdoll,Birman,0.7043758,Ragdoll,0.29230708,Bengal,0.00091639045,False
+Ragdoll_204,Ragdoll,Birman,Birman,0.9961332,Ragdoll,0.0035267973,Persian,0.0002850815,False
+Ragdoll_252,Ragdoll,Birman,Birman,0.99948967,Ragdoll,0.00022769232,Persian,0.00015635503,False
+Ragdoll_86,Ragdoll,Birman,Birman,0.78145504,Ragdoll,0.21822958,Persian,4.517511e-05,False
+Siamese_240,Siamese,Ragdoll,Ragdoll,0.985778,Birman,0.011902234,Persian,0.001169142,False
+Siamese_57,Siamese,Birman,Birman,0.90761656,Siamese,0.089792445,Ragdoll,0.0016985341,False
+american_bulldog_100,American Bulldog,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.8072355,American Pit Bull Terrier,0.15164866,Boxer,0.015726913,False
+american_bulldog_192,American Bulldog,American Bulldog,Staffordshire Bull Terrier,0.9222275,American Bulldog,0.07598196,American Pit Bull Terrier,0.00027017508,False
+american_bulldog_68,American Bulldog,Saint Bernard,Saint Bernard,0.80595124,American Bulldog,0.16070959,Boxer,0.0089890715,False
+american_pit_bull_terrier_28,American Pit Bull Terrier,American Bulldog,American Bulldog,0.9273976,Staffordshire Bull Terrier,0.04385748,American Pit Bull Terrier,0.026197094,False
+american_pit_bull_terrier_55,American Pit Bull Terrier,American Pit Bull Terrier,Staffordshire Bull Terrier,0.6298956,American Pit Bull Terrier,0.3691467,American Bulldog,0.00028220148,False
+american_pit_bull_terrier_60,American Pit Bull Terrier,Boxer,Boxer,0.9760351,American Bulldog,0.011865427,American Pit Bull Terrier,0.009542066,False
+american_pit_bull_terrier_87,American Pit Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6575091,American Pit Bull Terrier,0.32793227,Sphynx,0.004613782,False
+american_pit_bull_terrier_89,American Pit Bull Terrier,Staffordshire Bull Terrier,Staffordshire Bull Terrier,0.6086664,American Bulldog,0.22587015,American Pit Bull Terrier,0.08070833,False
+boxer_189,Boxer,Chihuahua,Chihuahua,0.3166705,Staffordshire Bull Terrier,0.28007478,Miniature Pinscher,0.22936285,False
+boxer_198,Boxer,American Bulldog,American Bulldog,0.9961843,Boxer,0.0035761502,Saint Bernard,0.00013023656,False
+boxer_59,Boxer,American Bulldog,American Bulldog,0.99976486,Boxer,0.00020905556,Sphynx,7.4966765e-06,False
+chihuahua_110,Chihuahua,Chihuahua,Miniature Pinscher,0.56528085,Chihuahua,0.39707327,American Pit Bull Terrier,0.027961982,False
+chihuahua_146,Chihuahua,Miniature Pinscher,Miniature Pinscher,0.99991,Abyssinian,2.6181579e-05,Boxer,1.2931276e-05,False
+chihuahua_179,Chihuahua,Miniature Pinscher,Miniature Pinscher,0.98775953,Chihuahua,0.011499585,American Pit Bull Terrier,0.00026670448,False
+english_setter_37,English Setter,English Cocker Spaniel,English Cocker Spaniel,0.99981636,English Setter,0.00011150512,Yorkshire Terrier,1.1182314e-05,False
+great_pyrenees_184,Great Pyrenees,Pomeranian,Pomeranian,0.6612627,Samoyed,0.26273566,Ragdoll,0.028564315,False
+great_pyrenees_185,Great Pyrenees,Samoyed,Samoyed,0.98122,Great Pyrenees,0.0152624585,Pomeranian,0.000818766,False
+havanese_128,Havanese,Scottish Terrier,Scottish Terrier,0.99314994,Havanese,0.005646915,Yorkshire Terrier,0.0004916324,False
+miniature_pinscher_137,Miniature Pinscher,Chihuahua,Chihuahua,0.7036489,Sphynx,0.27098632,Miniature Pinscher,0.02249292,False
+miniature_pinscher_192,Miniature Pinscher,Chihuahua,Chihuahua,0.9977182,Miniature Pinscher,0.0016497074,Sphynx,0.0005590354,False
+miniature_pinscher_198,Miniature Pinscher,Miniature Pinscher,American Pit Bull Terrier,0.62536365,Miniature Pinscher,0.37262625,Yorkshire Terrier,0.0005995792,False
+pug_189,Pug,American Pit Bull Terrier,American Pit Bull Terrier,0.5136846,Pug,0.26907626,Staffordshire Bull Terrier,0.08221168,False
+saint_bernard_167,Saint Bernard,English Setter,English Setter,0.5435171,English Cocker Spaniel,0.09342483,Shiba Inu,0.08065046,False
+samoyed_140,Samoyed,Pomeranian,Pomeranian,0.9790918,Scottish Terrier,0.0049797287,Shiba Inu,0.0044530914,False
+scottish_terrier_102,Scottish Terrier,Chihuahua,Shiba Inu,0.2970363,Scottish Terrier,0.27220225,Chihuahua,0.2035865,False
+shiba_inu_205,Shiba Inu,Samoyed,Samoyed,0.9328475,Shiba Inu,0.056904823,Staffordshire Bull Terrier,0.0035795744,False
+staffordshire_bull_terrier_105,Staffordshire Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,0.95098895,American Bulldog,0.046366397,Pug,0.0006661122,False
+staffordshire_bull_terrier_27,Staffordshire Bull Terrier,American Pit Bull Terrier,American Pit Bull Terrier,0.9999231,German Shorthaired,3.3063923e-05,Miniature Pinscher,1.679332e-05,False
+staffordshire_bull_terrier_9,Staffordshire Bull Terrier,American Bulldog,American Bulldog,0.88692534,American Pit Bull Terrier,0.07458058,Staffordshire Bull Terrier,0.03768361,False
+yorkshire_terrier_141,Yorkshire Terrier,Scottish Terrier,Scottish Terrier,0.640065,Havanese,0.2546578,Boxer,0.020274881,False

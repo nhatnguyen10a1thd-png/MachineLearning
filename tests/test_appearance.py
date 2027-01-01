@@ -40,7 +40,7 @@ class Appearance(unittest.TestCase):
         self.assertEqual(chosen["known_accept"], 0.5)
 
     def test_api_contract(self):
-        from petlens.app import app, weights
+        from petlens.app import app, direct, weights
         client = app.test_client()
         self.assertEqual(client.post("/predict").status_code, 400)
         bad = client.post("/predict", data={"image": (io.BytesIO(b"bad"), "x.jpg")})
@@ -51,6 +51,15 @@ class Appearance(unittest.TestCase):
             Image.new("RGB", (30, 30)).save(stream, format="PNG")
             stream.seek(0)
             return client.post("/predict", data={"image": (stream, "a.png")})
+
+        if direct:
+            result = post_blank()
+            self.assertEqual(result.status_code, 200)
+            self.assertEqual(result.json["status"], "accepted")
+            self.assertEqual(len(result.json["top"]), 3)
+            self.assertEqual(set(result.json["attributes"]), set(TRAITS))
+            self.assertNotIn("white_patch_v3", result.json)
+            return
 
         with np.load(MODELS / "heads.npz") as checkpoint:
             data = dict(checkpoint)

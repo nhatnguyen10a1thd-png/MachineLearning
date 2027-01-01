@@ -9,14 +9,18 @@
 </head>
 <body>
   <header>
-    <strong><span class="paw" aria-hidden="true"></span>PetLens</strong>
+    <strong><span class="paw" aria-hidden="true"></span>PetLens{% if direct %} 37{% elif compare %} V3.1{% endif %}</strong>
     <a href="https://www.robots.ox.ac.uk/~vgg/data/pets/" target="_blank" rel="noopener">Oxford-IIIT Pet ↗</a>
   </header>
   <main>
     <div class="intro">
       <div>
         <h1>Nhận diện giống chó mèo</h1>
+        {% if direct %}
+        <p>Chọn ảnh một chó hoặc mèo thuộc 37 giống đã học. PetLens luôn chọn 3 giống gần nhất, kể cả khi ảnh nằm ngoài danh sách.</p>
+        {% else %}
         <p>Chọn ảnh có một thú cưng để xem giống, dáng tai và bộ lông. PetLens hỗ trợ 37 giống.</p>
+        {% endif %}
       </div>
       <button type="button" id="open">＋&nbsp; Chọn ảnh</button>
       <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
@@ -29,13 +33,17 @@
         <p class="eyebrow">KẾT QUẢ NHẬN DIỆN</p>
         <h2 id="breed" aria-live="polite">Đang phân tích…</h2>
         <div id="bars"></div>
+        <p id="score-note" hidden>{% if direct %}Điểm Softmax đã hiệu chỉnh trên tập xác thực. Điểm cao vẫn có thể sai.{% else %}Điểm Softmax so sánh 37 giống. Điểm cao vẫn có thể sai, như ảnh Boxer trong bộ mẫu.{% endif %}</p>
         <div id="actual" hidden></div>
         <section id="attributes" hidden>
           <h3>Đặc điểm ngoại hình</h3>
           <dl>
             <dt>Dáng tai</dt><dd id="ear_shape"></dd>
             <dt>Độ dài lông</dt><dd id="coat_length"></dd>
-            <dt>Mảng lông trắng</dt><dd id="white_patch"></dd>
+            <dt>Mảng lông trắng{% if compare %} · V3.1{% endif %}</dt><dd id="white_patch"></dd>
+            {% if compare %}
+            <dt class="baseline">Mảng trắng · V3</dt><dd class="baseline" id="white_patch_v3"></dd>
+            {% endif %}
           </dl>
         </section>
         <p id="status" role="status"></p>

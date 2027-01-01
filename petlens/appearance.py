@@ -67,6 +67,13 @@ def clip_gate_scores(x, clip_features, centers, text, factor):
     return (similarity + factor * margin).max(axis=1)
 
 
+def predict_trait(x, weights, name):
+    neg, pos = TRAITS[name]
+    p = sigmoid(x @ weights[name + "_w"] + weights[name + "_b"])
+    confident = np.maximum(p, 1 - p) >= weights[name + "_threshold"]
+    return np.where(confident, np.where(p >= 0.5, pos, neg), "unclear")
+
+
 def predict_batch(features, weights, clip_features=None, cat_features=None):
     x = unit_vectors(features)
     scores = softmax(x @ weights["breed_w"] + weights["breed_b"])
@@ -91,12 +98,7 @@ def predict_batch(features, weights, clip_features=None, cat_features=None):
         inputs = gate_inputs(x, scores, weights["centers"])
         acceptance = sigmoid(inputs @ weights["gate_w"] + weights["gate_b"])
         accepted = acceptance >= weights["gate_threshold"]
-    traits = {}
-    for name, labels in TRAITS.items():
-        p = sigmoid(x @ weights[name + "_w"] + weights[name + "_b"])
-        guesses = np.where(p >= 0.5, labels[1], labels[0])
-        confident = np.maximum(p, 1 - p) >= weights[name + "_threshold"]
-        traits[name] = np.where(confident, guesses, "unclear")
+    traits = {name: predict_trait(x, weights, name) for name in TRAITS}
     return scores, acceptance, accepted, traits
 
 

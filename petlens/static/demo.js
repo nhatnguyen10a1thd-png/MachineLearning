@@ -14,6 +14,7 @@ function showResults(result, label) {
     return;
   }
   get("breed").textContent = result.top[0].name;
+  get("score-note").hidden = false;
   for (const item of result.top) {
     const row = document.createElement("div");
     row.className = "prediction";
@@ -31,6 +32,9 @@ function showResults(result, label) {
   for (const [trait, value] of Object.entries(result.attributes)) {
     get(trait).textContent = traitLabels[value];
   }
+  if (get("white_patch_v3")) {
+    get("white_patch_v3").textContent = traitLabels[result.white_patch_v3];
+  }
   get("attributes").hidden = false;
 }
 
@@ -41,6 +45,7 @@ async function analyze(file, sample) {
   get("actual").textContent = "";
   get("actual").hidden = true;
   get("bars").replaceChildren();
+  get("score-note").hidden = true;
   get("breed").textContent = "Đang phân tích…";
   get("status").textContent = "";
   samples.forEach(button => button.setAttribute("aria-pressed", button === sample));

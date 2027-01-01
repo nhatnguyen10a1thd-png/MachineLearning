@@ -81,9 +81,10 @@ h2 { font-size: clamp(26px, 2.6vw, 36px); }
 .prediction div { grid-column: span 2; background: #eef1eb; border-radius: 8px; }
 .prediction i { display: block; height: 8px; background: #8db9a2; border-radius: 8px; }
 .prediction:first-child i { background: #17865c; }
+.baseline { font-size: 14px; color: #526960; }
 #actual { color: #0b7350; font-weight: 600; margin-top: 14px; }
 #actual.error { color: #a4431f; }
-#status, .examples p { font-size: 14px; }
+#status, #score-note, .examples p { font-size: 14px; }
 .examples { margin: 24px 0 36px; }
 .gallery { align-items: stretch; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
 .sample {
