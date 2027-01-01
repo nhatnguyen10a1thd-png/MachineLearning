@@ -2,4 +2,4 @@ open_clip_torch==3.3.0
 transformers==4.57.6
 sentencepiece>=0.2.0
 huggingface-hub==0.36.2
-Flask==3.1.2
+Flask>=3.1.1

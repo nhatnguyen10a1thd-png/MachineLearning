@@ -57,12 +57,12 @@ HTML_PAGE = r"""<!doctype html>
     </div>
     <div class="controls">
       <select id="filter">
-        <option value="priority">Ưu tiên nghi lệch</option>
         <option value="unreviewed">Chưa duyệt</option>
+        <option value="priority">Ưu tiên nghi lệch</option>
         <option value="test">Tập test (61)</option>
         <option value="val_model">Tập val (61)</option>
         <option value="train_model">Tập train (285)</option>
-        <option value="unclear">Chỉ ảnh có unclear</option>
+        <option value="unclear">Ảnh AI chưa rõ (có gợi ý)</option>
         <option value="all">Tất cả</option>
       </select>
       <input id="reviewer" placeholder="Tên người duyệt" value="human" style="width:120px">
@@ -127,6 +127,8 @@ async function loadItems() {
 }
 
 function render() {
+  showAI = false;
+  renderAI();
   if (!items.length) {
     $("img-meta").textContent = "Không còn ảnh trong bộ lọc này.";
     $("photo").src = "";
@@ -135,7 +137,7 @@ function render() {
   const it = items[idx];
   $("photo").src = "/image/" + encodeURIComponent(it.image_id);
   const doneBadge = it.reviewed ? `<span class="badge ok">Đã duyệt</span>` : `<span class="badge warn">Chưa duyệt</span>`;
-  $("img-meta").innerHTML = `${doneBadge} <strong>${it.image_id}</strong> · ${it.breed} · ${it.role} · #${idx+1}/${items.length}`;
+  $("img-meta").innerHTML = `${doneBadge} · Ảnh ${idx+1}/${items.length}`;
   state = {
     ear_shape: it.ear_shape_human || "",
     coat_length: it.coat_length_human || "",
@@ -143,7 +145,6 @@ function render() {
   };
   $("note").value = it.note || "";
   syncBtns();
-  renderAI();
 }
 
 function syncBtns() {
@@ -153,14 +154,18 @@ function syncBtns() {
   });
 }
 
-function renderAI() {
+async function renderAI() {
   $("ai-box").hidden = !showAI;
   $("toggle-ai").textContent = showAI ? "Ẩn nhãn AI (H)" : "Hiện nhãn AI (H)";
   if (!showAI || !items.length) return;
   const it = items[idx];
-  $("ai-box").innerHTML =
-    `<strong>Nhãn AI gốc:</strong> tai=<code>${it.ear_shape}</code> · lông=<code>${it.coat_length}</code> · trắng=<code>${it.white_patch}</code><br>` +
-    `<strong>Điểm ưu tiên:</strong> ${it.priority_score} · <strong>Cờ:</strong> ${it.flags || "không có"}`;
+  $("ai-box").textContent = "Đang tải…";
+  const resp = await fetch("/api/reveal/" + encodeURIComponent(it.image_id), {method: "POST"});
+  const ai = await resp.json();
+  if (!showAI || items[idx] !== it) return;
+  $("ai-box").textContent = resp.ok
+    ? `Có gợi ý · Tai: ${ai.ear_shape} · Lông: ${ai.coat_length} · Trắng: ${ai.white_patch} · ${ai.flags}`
+    : ai.error;
 }
 
 async function saveAndNext() {
@@ -178,7 +183,7 @@ async function saveAndNext() {
       ear_shape_human: state.ear_shape,
       coat_length_human: state.coat_length,
       white_patch_human: state.white_patch,
-      blind_mode: !showAI,
+      blind_mode: !showAI && $("filter").value !== "unclear",
       reviewer: $("reviewer").value || "human",
       note: $("note").value || "",
     }),
@@ -190,7 +195,7 @@ async function saveAndNext() {
     white_patch_human: state.white_patch, note: $("note").value || "", reviewed: true,
   });
   $("progress").textContent = `${res.reviewed}/${res.total}`;
-  $("status").textContent = `Đã lưu ${it.image_id}.`;
+  $("status").textContent = res.blind_mode ? "Đã lưu lượt mù." : "Đã lưu lượt có gợi ý.";
   if (idx < items.length - 1) { idx++; render(); } else { render(); }
 }
 
@@ -226,6 +231,8 @@ def create_app(triage_path: Path | None = None, audit_path: Path | None = None) 
     app = Flask(__name__)
     t_path = triage_path or (aa.AUDIT_OUT / "triage.csv")
     h_path = audit_path or aa.HUMAN_AUDIT_PATH
+    seen_path = h_path.with_suffix(".seen")
+    seen = set(seen_path.read_text(encoding="utf-8").splitlines()) if seen_path.exists() else set()
 
     def _load_merged() -> pd.DataFrame:
         if t_path.is_file():
@@ -272,7 +279,7 @@ def create_app(triage_path: Path | None = None, audit_path: Path | None = None) 
         total = len(df)
         reviewed = int(df["reviewed"].sum())
         if flt == "unreviewed":
-            sub = df[~df["reviewed"]]
+            sub = df[~df["reviewed"]].sample(frac=1, random_state=42)
         elif flt in ("test", "val_model", "train_model"):
             sub = df[df["role"] == flt]
         elif flt == "unclear":
@@ -281,14 +288,35 @@ def create_app(triage_path: Path | None = None, audit_path: Path | None = None) 
             sub = df.sort_values(["reviewed", "priority_score", "image_id"], ascending=[True, False, True])
         else:
             sub = df
-        return jsonify(total=total, reviewed=reviewed, items=sub.to_dict(orient="records"))
+        cols = ["image_id", "reviewed", "note", *(f"{k}_human" for k in ap.TRAITS)]
+        return jsonify(total=total, reviewed=reviewed, items=sub[cols].to_dict(orient="records"))
+
+    @app.post("/api/reveal/<image_id>")
+    def reveal(image_id):
+        df = _load_merged()
+        row = df[df.image_id == image_id]
+        if row.empty:
+            return jsonify(error="Không tìm thấy ảnh"), 404
+        if image_id not in seen:
+            with seen_path.open("a", encoding="utf-8") as f:
+                f.write(image_id + "\n")
+            seen.add(image_id)
+        return jsonify(row.iloc[0][[*ap.TRAITS, "flags"]].to_dict())
 
     @app.post("/api/save")
     def api_save():
-        payload = request.get_json(force=True, silent=True) or {}
+        payload = request.get_json(silent=True)
+        if not isinstance(payload, dict):
+            return jsonify(error="Cần bản ghi JSON"), 400
         img_id = str(payload.get("image_id", ""))
         if not img_id:
             return jsonify(error="Thiếu image_id"), 400
+        df = _load_merged()
+        item = df[df.image_id == img_id]
+        if item.empty:
+            return jsonify(error="Không tìm thấy ảnh"), 404
+        blind = (payload.get("blind_mode") is True and img_id not in seen
+                 and str(item.iloc[0].blind_mode).lower() in ("", "true"))
         for trait, (neg, pos) in ap.TRAITS.items():
             val = payload.get(f"{trait}_human", "")
             if val not in (neg, pos, "unclear"):
@@ -298,14 +326,14 @@ def create_app(triage_path: Path | None = None, audit_path: Path | None = None) 
             "ear_shape_human": payload["ear_shape_human"],
             "coat_length_human": payload["coat_length_human"],
             "white_patch_human": payload["white_patch_human"],
-            "blind_mode": str(bool(payload.get("blind_mode", True))),
+            "blind_mode": str(blind),
             "reviewer": str(payload.get("reviewer", "human")),
             "reviewed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "note": str(payload.get("note", "")),
         }
         aa.save_human_record(record, h_path)
         df = _load_merged()
-        return jsonify(status="saved", total=len(df), reviewed=int(df["reviewed"].sum()))
+        return jsonify(status="saved", total=len(df), reviewed=int(df["reviewed"].sum()), blind_mode=blind)
 
     @app.get("/api/stats")
     def api_stats():

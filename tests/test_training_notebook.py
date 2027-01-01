@@ -12,7 +12,7 @@ import torch
 
 
 def notebook_functions():
-    path = Path(__file__).resolve().parents[1] / "notebooks/PetLens_Training.ipynb"
+    path = Path(__file__).resolve().parents[1] / "notebooks/archive/PetLens_Training_V3.ipynb"
     cells = json.loads(path.read_text(encoding="utf-8"))["cells"]
     names = {"merge_groups", "scan_pairs", "check_groups", "repair_splits",
              "load_frozen", "evaluation_inputs"}

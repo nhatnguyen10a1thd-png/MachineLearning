@@ -1,6 +1,6 @@
 """Đánh giá tùy chọn độ ổn định ResNet-50 qua nhiều seed trên Colab T4 GPU.
 
-Chạy sau khi hoàn tất lượt chính trong PetLens_Training.ipynb:
+Chạy sau khi hoàn tất lượt chính trong notebooks/archive/PetLens_Training_V3.ipynb:
     python tools/colab_multiseed.py runs/<run_tag> --seeds 123 2025
 Không sửa đổi lock.json, models/ hay kết quả của lượt chạy chính.
 """
@@ -164,6 +164,36 @@ def train_one_seed(seed, tr_imgs, y_tr, va_imgs, y_va, te_imgs, y_te, device, ep
     )
 
 
+def seed42(run_dir):
+    """Đọc đủ chỉ số gốc trước khi chi GPU cho hai seed mới."""
+    metrics_path = run_dir / "results/metrics.csv"
+    hist_path = run_dir / "train_history.csv"
+    bgrid_path = run_dir / "results/breed_grid.csv"
+    m = pd.read_csv(metrics_path)
+    h = pd.read_csv(hist_path)
+    bg = pd.read_csv(bgrid_path)
+    best_row = h.loc[h["val_loss"].idxmin()]
+    c10 = bg[bg["C"] == 10].iloc[0]
+    breed = m[(m.group == "Oxford-IIIT Pet") & (m.task == "breed")]
+
+    def metric(name):
+        values = breed.loc[breed.metric == name, "value"]
+        if len(values) != 1 or not 0 <= float(values.iloc[0]) <= 1:
+            raise ValueError(f"Seed 42 thiếu hoặc sai chỉ số {name}")
+        return round(float(values.iloc[0]), 6)
+
+    return dict(
+        seed=42,
+        best_epoch=int(best_row["epoch"]),
+        val_log_loss_resnet=round(float(best_row["val_loss"]), 6),
+        val_log_loss_softmax_c10=round(float(c10["val_log_loss"]), 6),
+        val_acc_softmax_c10=round(float(c10["val_acc"]), 6),
+        test_top1_raw=metric("top1_before_gate"),
+        test_macro_f1_raw=metric("f1_macro"),
+        elapsed_sec=round(float(h["seconds"].sum()), 2) if "seconds" in h.columns else None,
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run_dir", type=Path)
@@ -175,6 +205,7 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     if device.type != "cuda":
         raise RuntimeError("Cần GPU CUDA để chạy multi-seed ResNet-50.")
+    rows = [seed42(args.run_dir)]
     splits = pd.read_csv(args.run_dir / "splits.csv", keep_default_na=False)
     imgs_meta = pd.read_csv(args.root / "data/appearance/images.csv", usecols=["image_id", "raw_path"])
     df = splits.merge(imgs_meta, on="image_id", how="left", validate="one_to_one")
@@ -190,29 +221,6 @@ def main():
     y_va = torch.tensor([names.index(b) for b in va.breed], dtype=torch.long)
     y_te = torch.tensor([names.index(b) for b in te.breed], dtype=torch.long)
 
-    rows = []
-    # Ghi nhận seed 42 từ lượt chính nếu đã có kết quả.
-    metrics_path = args.run_dir / "results/metrics.csv"
-    hist_path = args.run_dir / "train_history.csv"
-    bgrid_path = args.run_dir / "results/breed_grid.csv"
-    if metrics_path.is_file() and hist_path.is_file() and bgrid_path.is_file():
-        m = pd.read_csv(metrics_path)
-        h = pd.read_csv(hist_path)
-        bg = pd.read_csv(bgrid_path)
-        best_row = h.loc[h["val_loss"].idxmin()]
-        c10 = bg[bg["C"] == 10].iloc[0]
-        top1 = m[(m.group == "Oxford-IIIT Pet") & (m.task == "breed") & (m.metric == "top1_before_gate")]["value"]
-        mf1 = m[(m.group == "Oxford-IIIT Pet") & (m.task == "breed") & (m.metric == "f1_macro")]["value"]
-        rows.append(dict(
-            seed=42,
-            best_epoch=int(best_row["epoch"]),
-            val_log_loss_resnet=round(float(best_row["val_loss"]), 6),
-            val_log_loss_softmax_c10=round(float(c10["val_log_loss"]), 6),
-            val_acc_softmax_c10=round(float(c10["val_acc"]), 6),
-            test_top1_raw=round(float(top1.iloc[0]), 6) if len(top1) else None,
-            test_macro_f1_raw=round(float(mf1.iloc[0]), 6) if len(mf1) else None,
-            elapsed_sec=round(float(h["seconds"].sum()), 2) if "seconds" in h.columns else None,
-        ))
     for seed in args.seeds:
         print(f"=== Đang chạy seed={seed} ===")
         res = train_one_seed(seed, tr_imgs, y_tr, va_imgs, y_va, te_imgs, y_te, device, epochs=args.epochs)

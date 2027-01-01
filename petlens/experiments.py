@@ -730,9 +730,9 @@ def run_ablation(*, run_dir: Path | None = None, out_dir: Path = OUT_DIR, fig_di
         ax.bar(xp + (i - 1) * wp, gate_abl_df[col].to_numpy() * 100, wp, label=lbl, color=clr)
     ax.axhline(90, ls="--", color="#ef4444", lw=1)
     ax.set_xticks(xp); ax.set_xticklabels(labels_p, fontsize=8.5)
-    ax.set_ylim(50, 108); ax.set_ylabel("Tỷ lệ (%)")
+    ax.set_ylim(40, 108); ax.set_ylabel("Tỷ lệ (%)")
     ax.set_title("Ablation lũy tiến theo kiến trúc Gate")
-    ax.legend(loc="lower right", fontsize=8)
+    ax.legend(loc="lower right", fontsize=8, framealpha=0.92)
 
     ax = axes[1]
     short_names = [
@@ -744,9 +744,9 @@ def run_ablation(*, run_dir: Path | None = None, out_dir: Path = OUT_DIR, fig_di
     ax.barh(ys - 0.18, sf_abl_df["ext324_unknown_reject"] * 100, 0.34, label="324 ngoài · Loại lạ", color="#16a34a")
     ax.axvline(90, ls="--", color="#ef4444", lw=1)
     ax.set_yticks(ys); ax.set_yticklabels(short_names, fontsize=8.5)
-    ax.set_xlim(45, 108); ax.set_xlabel("Tỷ lệ (%)")
+    ax.set_xlim(40, 108); ax.set_xlabel("Tỷ lệ (%)")
     ax.set_title("Loại bỏ 1 yếu tố trên cùng 772 ảnh & 5 fold")
-    ax.legend(loc="lower left", fontsize=8)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=2, fontsize=8, frameon=True)
     plt.tight_layout()
     plt.savefig(fig_dir / "30_ablation_gate.png", dpi=130, bbox_inches="tight")
     plt.close(fig)

@@ -1,6 +1,7 @@
 """Tạo gói đầu vào Colab V3 từ dữ liệu cục bộ, giữ nguyên petlens-colab-v2.zip cũ."""
 import csv
 import hashlib
+import json
 import zipfile
 from pathlib import Path
 
@@ -19,7 +20,7 @@ def _sha256(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def build():
+def source_files():
     files = {
         "data/appearance/attributes.csv",
         "results/compare/classes.json",
@@ -34,6 +35,12 @@ def build():
     ):
         files.add(f"petlens/{module}.py")
 
+    return {name: (ROOT / name).read_bytes().replace(b"\r\n", b"\n") for name in sorted(files)}
+
+
+def build():
+    sources = source_files()
+    files = set(sources)
     seen = {}  # sha256 -> (manifest, role, data_relpath)
     for manifest, count, wiki_only in MANIFESTS:
         with (ROOT / manifest).open(encoding="utf-8-sig") as stream:
@@ -73,17 +80,20 @@ def build():
     tmp = dest.with_suffix(".part")
     with zipfile.ZipFile(tmp, "w") as archive:
         for name in sorted(files):
-            data = (ROOT / name).read_bytes()
-            if name.endswith((".py", ".txt")):
-                data = data.replace(b"\r\n", b"\n")
-            archive.writestr(zipfile.ZipInfo(name), data)
+            data = sources[name] if name in sources else (ROOT / name).read_bytes()
+            info = zipfile.ZipInfo(name)
+            info.create_system = 3
+            archive.writestr(info, data)
     with zipfile.ZipFile(tmp) as archive:
         if archive.testzip() is not None:
             raise ValueError("ZIP kiểm tra CRC thất bại")
     tmp.replace(dest)
     size_mb = dest.stat().st_size / (1024 * 1024)
     print(f"{dest} | {size_mb:.2f} MB | {len(files)} tệp | {len(seen)} ảnh duy nhất")
-    print(f"INPUT_HASH={_sha256(dest)}")
+    digest = _sha256(dest)
+    lock = dict(sha256=digest, sources={k: hashlib.sha256(v).hexdigest() for k, v in sources.items()})
+    (ROOT / "notebooks/colab-input.json").write_text(json.dumps(lock, indent=2) + "\n", encoding="utf-8")
+    print(f"INPUT_HASH={digest}")
 
 
 if __name__ == "__main__":

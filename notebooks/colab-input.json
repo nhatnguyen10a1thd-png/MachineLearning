@@ -1,0 +1,28 @@
+{
+  "sha256": "12e57cf40d4d3f09467936fde29fcef6c205c5c10386ba486ca21090fd6cee68",
+  "sources": {
+    "data/appearance/attributes.csv": "85859580042b93d8d79726cbee04ab842cebb54d8bb3d5ff31f1ae12809a5115",
+    "data/appearance/images.csv": "260ab7afaba132b637e481b57bff050dbfd7e64b6b093c9668339c8d55868161",
+    "petlens/__init__.py": "2166e16709e5995adce1252ab8356926aae1ce05e3f962b580c345a6cbd75719",
+    "petlens/app.py": "4cb94bdb859c679b4223fe2498c65ff0297ed71d40f21852768b203627ca78d9",
+    "petlens/appearance.py": "084987a3d58d05d0d4d0d4113636de65db38446b7ac2a2812ea99a37a8d2ec6b",
+    "petlens/cat_gate.py": "210a23ae57d867fb84a85ba3bd3f1b9f8199c41c10ece7b3c3c645cacea50f60",
+    "petlens/clip_gate.py": "746bbd91a538a74672d27b154e7d4b4662b54b88bf66f876f2763938f7e3b2d2",
+    "petlens/clip_labels.txt": "edb3179b6a9f62b9439f1b70efa651176abe794d720c58984ecc82b106788e4b",
+    "petlens/course_gate.py": "23fe2e07625e1f122a491fb78a52031947dcbc07288bb3377fc697b3acee8b38",
+    "petlens/experiments.py": "db3429bb2e75eaf45e1f00498966d274bdf2a4a9c208f8167f10cd301a68b205",
+    "petlens/external_gate.py": "03f4c0f930a4e43b88930dca6cd25c6c08d6d300301787afb6d9c4a2825f76e5",
+    "petlens/gate_study.py": "f704d67ea72663ec8aeb0b6d55e180b9e6ae6723813e6e172385f399032bda83",
+    "petlens/manual.py": "0809541be70a5b6d05962d00dd401d121042fd2ca9c2e2557670a72e4ff66ab7",
+    "petlens/model.py": "8d2b73da22cb82a48b7bc615bf3cb82ffc51fc4ac977535455d0bd0bf3e9e957",
+    "petlens/paths.py": "f6675afd42de8245cd05f600ae050271ac273f55be122b003ddafe7f5e4860af",
+    "petlens/pets.py": "de70702cf2e2da00e32735c17932d1beca89f6e211f8be7237739662c575fcf2",
+    "requirements-gates.txt": "4ee84f5e5a001ee4cf3787531c2afa4ccd925521ed27b8371c20a8496a075dc5",
+    "results/compare/classes.json": "be325aac7975566809591c315cd4784d70d7e3f5897854992fa5a9b96b61ace5",
+    "runs/gate_cat_36f643/extra.csv": "bd5959aa6376634fd6f207d515fd8b630a3235f857a2f91d655bf206e4d5c090",
+    "runs/gate_external_36f643/manifest.csv": "707a3fb3769bd39a12aebf7127ad4847be2a26523e71c9d5d8373db20cce2521",
+    "runs/gate_external_v2/manifest.csv": "f9e06b62dea464d02759cf0745a61dd8bec160d9a6a0af1a2655b1c078b73ffe",
+    "runs/gate_external_v3/manifest.csv": "405e9df5e46d22b9b55811bae8fbb4cbf964827b10f2e67706e37f46d631f4a3",
+    "tools/colab_multiseed.py": "28dedd40b4724139b5ef4905b93e558924b915837572a6457e9d1c034f14e0fa"
+  }
+}

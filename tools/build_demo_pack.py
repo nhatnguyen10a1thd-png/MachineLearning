@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -60,6 +61,7 @@ def _post_bytes(client, raw_bytes: bytes, filename: str = "sample.jpg"):
 
 
 def build():
+    os.environ.setdefault("PETLENS_MODELS", str(ROOT / "models"))
     from petlens.app import app
 
     client = app.test_client()

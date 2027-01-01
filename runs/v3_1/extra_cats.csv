@@ -1,0 +1,21 @@
+image_id,raw_path,raw_sha256,breed,member,block
+hf_48129820,data/cats_round2/hf/hf_48129820.jpg,4d8b8cddc481e5cd5e2e0df8c622bc5449676bba56d4d502ec7fffec6c1bf631,Abyssinian,pet_breeds/Abyssinian/1 (718).jpg,1
+hf_50229836,data/cats_round2/hf/hf_50229836.jpg,55ff679eb218c5b1eec8b6eb92e2d9cc84316aaf84d41773f8d4c41f2a8e83a9,Abyssinian,pet_breeds/Abyssinian/1 (741).jpg,1
+hf_303876941,data/cats_round2/hf/hf_303876941.jpg,46089c729a71435c9b94286cd07ae734d9967333523d1ef22d5d209c7b7fda07,Bengal,pet_breeds/Bengal/2 (494).jpg,1
+hf_303470058,data/cats_round2/hf/hf_303470058.jpg,4a197d8373711282ef74487d51b12dc6bce263a45672fb26609f0d87efd95691,Bengal,pet_breeds/Bengal/2 (482).jpg,1
+hf_348306622,data/cats_round2/hf/hf_348306622.jpg,2045923cdaff76710c765549c670cca6ac8fafa8d610736c396d983115c030d0,Bombay,pet_breeds/Bombay/36131122_3719.jpg,1
+hf_348419781,data/cats_round2/hf/hf_348419781.jpg,226abb02d1239a8386706ffaef396499b1beb401914f18b6a769981935aebbec,Bombay,pet_breeds/Bombay/36254744_3671.jpg,1
+hf_676571216,data/cats_round2/hf/hf_676571216.jpg,3428521cc21da44d50618186cc4c9518e31622b7e21c176f1cd10dd333f4cf27,British Shorthair,pet_breeds/British_Shorthair/4 (869).jpg,1
+hf_679018186,data/cats_round2/hf/hf_679018186.jpg,3e6996d40d255ad28148db00075085b4b199e8facb9fedebdf04821631aed597,British Shorthair,pet_breeds/British_Shorthair/4 (881).jpg,1
+hf_817793743,data/cats_round2/hf/hf_817793743.jpg,5884519653c8d98bcc09a28e0aed55096eadadf581318d77af38cc77a343f534,Maine Coon,pet_breeds/Maine Coon/6 (557).jpg,1
+hf_818870032,data/cats_round2/hf/hf_818870032.jpg,5b77bc8391a062d781bee45441d1eb061eabfe04670136004d273af7086f3c2a,Maine Coon,pet_breeds/Maine Coon/6 (590).jpg,1
+hf_971832008,data/cats_round2/hf/hf_971832008.jpg,260d979715482d10d9542d1d7fc9d79e65beb93056d2f5ab6b60368d774038bb,Persian,pet_breeds/Persian/8 (860).jpg,1
+hf_970137449,data/cats_round2/hf/hf_970137449.jpg,2b574fe8a23d7b405898602999737cedb7a55ffb463b59306435282e387634e5,Persian,pet_breeds/Persian/8 (849).jpg,1
+hf_1031102131,data/cats_round2/hf/hf_1031102131.jpg,2d2fd114596571a84dc8e0900c07300ba4933aa0e13b763bcadc8c4ee4f6f378,Ragdoll,pet_breeds/Ragdoll/beautiful-young-healthy-ragdoll-cat-600nw-2427342433.jpg,1
+hf_1031325387,data/cats_round2/hf/hf_1031325387.jpg,332f07510d178a8e915dab05d97c2f249f02cbfca42c64732dba2a121e3bafe9,Ragdoll,pet_breeds/Ragdoll/cat-ragdoll-isolated-on-white-260nw-2277539133.jpg,1
+hf_1066073746,data/cats_round2/hf/hf_1066073746.jpg,23b27ab15b72c3e0fbf248a0341bdb5f20b9ad6b3dce7934c60342f928ebf5e5,Russian Blue,pet_breeds/Russian_Blue/360_F_189956872_70xqRePuzuajI5ZuimQ3QfTtLTDnzaHw.jpg,1
+hf_1066873584,data/cats_round2/hf/hf_1066873584.jpg,394424e658739cdcfca2ae75cac84c1597d611194f2a6d1a967829404b674897,Russian Blue,pet_breeds/Russian_Blue/360_F_440559251_UeANNvJaXSY1c96f8ZDF3P6IS1NeEuCC.jpg,1
+hf_1172575971,data/cats_round2/hf/hf_1172575971.jpg,463083c502279895be70674a317607072dbe74ea5d2159b63cb955cf83cddd62,Siamese,pet_breeds/Siamese/13 (902).jpg,1
+hf_1171439917,data/cats_round2/hf/hf_1171439917.jpg,4caf13a6dc1eb0a78f71ec2bf0d7759073323c02e4035456d42ccf71fe07ed1e,Siamese,pet_breeds/Siamese/13 (875).jpg,1
+hf_1572287992,data/cats_round2/hf/hf_1572287992.jpg,2bbb038a5c1e35e9dc3201ab4279efeb02e69d3c5098c1053c4104d3c7934efa,Sphynx,pet_breeds/Sphynx/gettyimages-1927499015-612x612.jpg,1
+hf_1572951770,data/cats_round2/hf/hf_1572951770.jpg,2cc2256923af619025a3ec5a7e5b36668a8f747b21e8253d591bb9564b52cc76,Sphynx,pet_breeds/Sphynx/gettyimages-900648188-612x612.jpg,1

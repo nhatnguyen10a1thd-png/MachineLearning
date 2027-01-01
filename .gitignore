@@ -14,3 +14,5 @@ docs/Tailieu/
 models/candidates/
 models/*.pth
 *.part
+/runs/cpu_smoke*/
+/runs/replay37_*/

@@ -1,5 +1,300 @@
 {
   "n_total_ai": 407,
-  "n_reviewed": 0,
-  "traits": {}
+  "n_reviewed": 407,
+  "traits": {
+    "ear_shape": {
+      "n": 407,
+      "labels_3": [
+        "drooping",
+        "upright",
+        "unclear"
+      ],
+      "agreement_3class": 0.8673,
+      "cohen_kappa_3class": 0.761,
+      "kappa_3class_ci95": [
+        0.7054,
+        0.8127
+      ],
+      "confusion_3class_ai_rows_human_cols": [
+        [
+          150,
+          7,
+          6
+        ],
+        [
+          0,
+          200,
+          1
+        ],
+        [
+          22,
+          18,
+          3
+        ]
+      ],
+      "n_clear_both": 357,
+      "agreement_clear_both": 0.9804,
+      "cohen_kappa_clear_both": 0.96,
+      "kappa_clear_ci95": [
+        0.9265,
+        0.9883
+      ],
+      "confusion_2class_ai_rows_human_cols": [
+        [
+          150,
+          7
+        ],
+        [
+          0,
+          200
+        ]
+      ]
+    },
+    "coat_length": {
+      "n": 407,
+      "labels_3": [
+        "short",
+        "long",
+        "unclear"
+      ],
+      "agreement_3class": 0.8526,
+      "cohen_kappa_3class": 0.7337,
+      "kappa_3class_ci95": [
+        0.6776,
+        0.788
+      ],
+      "confusion_3class_ai_rows_human_cols": [
+        [
+          182,
+          10,
+          0
+        ],
+        [
+          6,
+          165,
+          0
+        ],
+        [
+          20,
+          24,
+          0
+        ]
+      ],
+      "n_clear_both": 363,
+      "agreement_clear_both": 0.9559,
+      "cohen_kappa_clear_both": 0.9117,
+      "kappa_clear_ci95": [
+        0.8671,
+        0.9504
+      ],
+      "confusion_2class_ai_rows_human_cols": [
+        [
+          182,
+          10
+        ],
+        [
+          6,
+          165
+        ]
+      ]
+    },
+    "white_patch": {
+      "n": 407,
+      "labels_3": [
+        "no",
+        "yes",
+        "unclear"
+      ],
+      "agreement_3class": 0.6364,
+      "cohen_kappa_3class": 0.3824,
+      "kappa_3class_ci95": [
+        0.3151,
+        0.4525
+      ],
+      "confusion_3class_ai_rows_human_cols": [
+        [
+          112,
+          69,
+          6
+        ],
+        [
+          13,
+          145,
+          1
+        ],
+        [
+          28,
+          31,
+          2
+        ]
+      ],
+      "n_clear_both": 339,
+      "agreement_clear_both": 0.7581,
+      "cohen_kappa_clear_both": 0.5247,
+      "kappa_clear_ci95": [
+        0.443,
+        0.6075
+      ],
+      "confusion_2class_ai_rows_human_cols": [
+        [
+          112,
+          69
+        ],
+        [
+          13,
+          145
+        ]
+      ]
+    }
+  },
+  "blind_only": {
+    "n_total_ai": 407,
+    "n_reviewed": 399,
+    "traits": {
+      "ear_shape": {
+        "n": 399,
+        "labels_3": [
+          "drooping",
+          "upright",
+          "unclear"
+        ],
+        "agreement_3class": 0.8722,
+        "cohen_kappa_3class": 0.769,
+        "kappa_3class_ci95": [
+          0.7152,
+          0.8221
+        ],
+        "confusion_3class_ai_rows_human_cols": [
+          [
+            149,
+            7,
+            6
+          ],
+          [
+            0,
+            196,
+            1
+          ],
+          [
+            20,
+            17,
+            3
+          ]
+        ],
+        "n_clear_both": 352,
+        "agreement_clear_both": 0.9801,
+        "cohen_kappa_clear_both": 0.9595,
+        "kappa_clear_ci95": [
+          0.9286,
+          0.9881
+        ],
+        "confusion_2class_ai_rows_human_cols": [
+          [
+            149,
+            7
+          ],
+          [
+            0,
+            196
+          ]
+        ]
+      },
+      "coat_length": {
+        "n": 399,
+        "labels_3": [
+          "short",
+          "long",
+          "unclear"
+        ],
+        "agreement_3class": 0.8521,
+        "cohen_kappa_3class": 0.7327,
+        "kappa_3class_ci95": [
+          0.6734,
+          0.7881
+        ],
+        "confusion_3class_ai_rows_human_cols": [
+          [
+            179,
+            10,
+            0
+          ],
+          [
+            6,
+            161,
+            0
+          ],
+          [
+            20,
+            23,
+            0
+          ]
+        ],
+        "n_clear_both": 356,
+        "agreement_clear_both": 0.9551,
+        "cohen_kappa_clear_both": 0.9099,
+        "kappa_clear_ci95": [
+          0.8644,
+          0.9494
+        ],
+        "confusion_2class_ai_rows_human_cols": [
+          [
+            179,
+            10
+          ],
+          [
+            6,
+            161
+          ]
+        ]
+      },
+      "white_patch": {
+        "n": 399,
+        "labels_3": [
+          "no",
+          "yes",
+          "unclear"
+        ],
+        "agreement_3class": 0.6366,
+        "cohen_kappa_3class": 0.3805,
+        "kappa_3class_ci95": [
+          0.3086,
+          0.4486
+        ],
+        "confusion_3class_ai_rows_human_cols": [
+          [
+            108,
+            69,
+            6
+          ],
+          [
+            13,
+            144,
+            1
+          ],
+          [
+            26,
+            30,
+            2
+          ]
+        ],
+        "n_clear_both": 334,
+        "agreement_clear_both": 0.7545,
+        "cohen_kappa_clear_both": 0.5169,
+        "kappa_clear_ci95": [
+          0.4293,
+          0.5977
+        ],
+        "confusion_2class_ai_rows_human_cols": [
+          [
+            108,
+            69
+          ],
+          [
+            13,
+            144
+          ]
+        ]
+      }
+    }
+  }
 }

@@ -19,7 +19,7 @@ ATTR_PATH = DATA_DIR / "appearance" / "attributes.csv"
 HUMAN_AUDIT_PATH = DATA_DIR / "appearance" / "human_audit.csv"
 VERIFIED_PATH = DATA_DIR / "appearance" / "attributes_verified.csv"
 AUDIT_OUT = ROOT / "runs" / "attribute_audit"
-DEFAULT_SPLITS = ROOT / "runs" / "gpu_70_15_15_20261231_083006_36f643" / "splits.csv"
+DEFAULT_SPLITS = ROOT / "runs" / "gpu_v3_20261231_171536_c91e31" / "splits.csv"
 
 HUMAN_COLS = [
     "image_id",
@@ -227,7 +227,7 @@ def run_auto_triage(splits_path: Path = DEFAULT_SPLITS, models_dir: Path = MODEL
 def load_human_audit(path: Path = HUMAN_AUDIT_PATH) -> pd.DataFrame:
     if not path.is_file():
         return pd.DataFrame(columns=HUMAN_COLS)
-    return pd.read_csv(path, keep_default_na=False)
+    return pd.read_csv(path, keep_default_na=False, dtype=str)
 
 
 def save_human_record(record: dict, path: Path = HUMAN_AUDIT_PATH) -> None:
@@ -241,7 +241,9 @@ def save_human_record(record: dict, path: Path = HUMAN_AUDIT_PATH) -> None:
             df.at[idx, col] = val
     else:
         df = pd.concat([df, pd.DataFrame([row])], ignore_index=True)
-    df.to_csv(path, index=False, encoding="utf-8-sig")
+    tmp = path.with_suffix(".part")
+    df.to_csv(tmp, index=False, encoding="utf-8-sig")
+    tmp.replace(path)
 
 
 def _bootstrap_kappa_ci(y_ai: np.ndarray, y_hu: np.ndarray, labels: list[str], n_boot: int = 2000, seed: int = 42):
@@ -276,6 +278,7 @@ def cohen_kappa_summary(ai_df: pd.DataFrame, human_df: pd.DataFrame) -> dict:
         human_df[["image_id", *(f"{t}_human" for t in ap.TRAITS)]],
         on="image_id",
         how="inner",
+        validate="one_to_one",
     )
     report = {
         "n_total_ai": int(len(ai_df)),
@@ -295,7 +298,7 @@ def cohen_kappa_summary(ai_df: pd.DataFrame, human_df: pd.DataFrame) -> dict:
             report["traits"][trait] = {"n": 0}
             continue
         agree_3 = float((y_ai == y_hu).mean())
-        kappa_3 = float(cohen_kappa_score(y_ai, y_hu, labels=labels_3)) if len(set(y_ai) | set(y_hu)) > 1 else 1.0
+        kappa_3 = float(cohen_kappa_score(y_ai, y_hu, labels=labels_3)) if len(set(y_ai) | set(y_hu)) > 1 else np.nan
         lo_3, hi_3 = _bootstrap_kappa_ci(y_ai, y_hu, labels_3)
         cm_3 = confusion_matrix(y_ai, y_hu, labels=labels_3).tolist()
 
@@ -303,7 +306,7 @@ def cohen_kappa_summary(ai_df: pd.DataFrame, human_df: pd.DataFrame) -> dict:
         if clear_m.any():
             ai_c, hu_c = y_ai[clear_m], y_hu[clear_m]
             agree_2 = float((ai_c == hu_c).mean())
-            kappa_2 = float(cohen_kappa_score(ai_c, hu_c, labels=labels_2)) if len(set(ai_c) | set(hu_c)) > 1 else 1.0
+            kappa_2 = float(cohen_kappa_score(ai_c, hu_c, labels=labels_2)) if len(set(ai_c) | set(hu_c)) > 1 else None
             lo_2, hi_2 = _bootstrap_kappa_ci(ai_c, hu_c, labels_2)
             cm_2 = confusion_matrix(ai_c, hu_c, labels=labels_2).tolist()
         else:
@@ -330,31 +333,39 @@ def write_human_report(out_dir: Path = AUDIT_OUT) -> dict:
     ai_df = pd.read_csv(ATTR_PATH, keep_default_na=False)
     human_df = load_human_audit()
     rep = cohen_kappa_summary(ai_df, human_df)
-    (out_dir / "human_audit_report.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False), encoding="utf-8")
+    blind = human_df[human_df.blind_mode.str.lower() == "true"]
+    rep["blind_only"] = cohen_kappa_summary(ai_df, blind)
+    (out_dir / "human_audit_report.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
 
     lines = [
         "# Báo cáo kiểm chứng nhãn ngoại hình (AI vs Người duyệt)",
         "",
         f"- Đã duyệt: **{rep['n_reviewed']}/{rep['n_total_ai']}** ảnh",
+        f"- Trong đó duyệt mù: **{rep['blind_only']['n_reviewed']}** ảnh. Dấu — chỉ giá trị không xác định.",
         "",
     ]
-    if rep["n_reviewed"] > 0:
+    for title, summary in [("Tất cả lượt duyệt", rep), ("Chỉ lượt mù", rep["blind_only"])]:
+        if not summary["n_reviewed"]:
+            continue
         lines.extend([
+            f"## {title}", "",
             "| Đặc điểm | n | Đồng thuận (3 lớp) | Cohen's κ (3 lớp) | CI 95% | n cùng rõ | Đồng thuận (2 lớp) | Cohen's κ (2 lớp) |",
             "| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: |",
         ])
-        for trait, info in rep["traits"].items():
+        for trait, info in summary["traits"].items():
             if not info.get("n"):
                 continue
             ci = info["kappa_3class_ci95"]
             ci_s = f"[{ci[0]:.3f}, {ci[1]:.3f}]" if ci[0] is not None else "—"
             ag2 = f"{info['agreement_clear_both']*100:.2f}%" if info["agreement_clear_both"] is not None else "—"
             k2 = f"{info['cohen_kappa_clear_both']:.4f}" if info["cohen_kappa_clear_both"] is not None else "—"
+            k3 = f"{info['cohen_kappa_3class']:.4f}" if info["cohen_kappa_3class"] is not None else "—"
             lines.append(
                 f"| `{trait}` | {info['n']} | {info['agreement_3class']*100:.2f}% | "
-                f"{info['cohen_kappa_3class']:.4f} | {ci_s} | {info['n_clear_both']} | {ag2} | {k2} |"
+                f"{k3} | {ci_s} | {info['n_clear_both']} | {ag2} | {k2} |"
             )
-    else:
+        lines.append("")
+    if not rep["n_reviewed"]:
         lines.append("Chưa có lượt duyệt của người trong `data/appearance/human_audit.csv`. Chạy `python tools/review_attributes.py` để bắt đầu duyệt.")
     (out_dir / "human_audit_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
@@ -367,22 +378,28 @@ def apply_verified_attributes(splits_path: Path = DEFAULT_SPLITS, models_dir: Pa
     human_df = load_human_audit()
     if len(human_df) == 0:
         raise ValueError("Chưa có dữ liệu trong data/appearance/human_audit.csv.")
+    if not human_df.image_id.isin(ai_df.image_id).all():
+        raise ValueError("Có ID nằm ngoài danh sách kiểm chứng.")
+    for trait, labels in ap.TRAITS.items():
+        if not human_df[f"{trait}_human"].isin([*labels, "unclear"]).all():
+            raise ValueError(f"Nhãn người duyệt không hợp lệ: {trait}")
     verified = ai_df.merge(
-        human_df[["image_id", *(f"{t}_human" for t in ap.TRAITS)]],
-        on="image_id", how="left",
+        human_df[["image_id", "blind_mode", *(f"{t}_human" for t in ap.TRAITS)]],
+        on="image_id", how="left", validate="one_to_one",
     )
+    verified["reviewed"] = verified.image_id.isin(human_df.image_id)
     for trait, (neg, pos) in ap.TRAITS.items():
         valid = {neg, pos, "unclear"}
         hcol = f"{trait}_human"
         mask = verified[hcol].isin(valid)
         verified.loc[mask, trait] = verified.loc[mask, hcol]
         verified.drop(columns=[hcol], inplace=True)
-    verified.to_csv(VERIFIED_PATH, index=False, encoding="utf-8-sig")
-
-    # Re-evaluate 3 Logistic heads before vs after on Oxford test_model with clear labels
+    # Hai mô hình cùng được chấm trên nhãn rõ do người duyệt mù cung cấp.
     imgs = pd.read_csv(ap.DATA / "images.csv", usecols=["image_id", "raw_path"], keep_default_na=False)
     splits = pd.read_csv(splits_path, usecols=["image_id", "role"], keep_default_na=False)
-    meta = ai_df[["image_id"]].merge(imgs, on="image_id").merge(splits, on="image_id")
+    meta = ai_df[["image_id"]].merge(imgs, validate="one_to_one").merge(splits, validate="one_to_one")
+    if not meta.image_id.equals(ai_df.image_id):
+        raise ValueError("Thiếu hoặc lệch thứ tự ảnh trong phép chia.")
     encoder, _ = ap.load_encoder("cpu", models_dir)
     feats = []
     paths = meta["raw_path"].tolist()
@@ -398,18 +415,22 @@ def apply_verified_attributes(splits_path: Path = DEFAULT_SPLITS, models_dir: Pa
 
     rows = []
     for trait, (neg, pos) in ap.TRAITS.items():
+        truth = verified[trait].to_numpy()
+        te_ok = te_m & verified.blind_mode.str.lower().eq("true").to_numpy() & np.isin(truth, [neg, pos])
         for tag, table in [("AI_original", ai_df), ("Verified_human_merged", verified)]:
             y = table[trait].to_numpy()
             tr_ok = tr_m & np.isin(y, [neg, pos])
-            te_ok = te_m & np.isin(y, [neg, pos])
             clf = LogisticRegression(C=10, max_iter=500).fit(x[tr_ok], (y[tr_ok] == pos).astype(int))
-            pred = clf.predict(x[te_ok])
-            gt = (y[te_ok] == pos).astype(int)
+            gt = (truth[te_ok] == pos).astype(int)
+            score = None
+            if len(np.unique(gt)) == 2:
+                score = round(float(f1_score(gt, clf.predict(x[te_ok]), average="macro")), 4)
             rows.append(dict(
                 trait=trait, label_source=tag, n_train=int(tr_ok.sum()), n_test=int(te_ok.sum()),
-                test_macro_f1=round(float(f1_score(gt, pred, average="macro")), 4),
+                test_macro_f1=score,
             ))
     cmp_df = pd.DataFrame(rows)
+    verified.to_csv(VERIFIED_PATH, index=False, encoding="utf-8-sig")
     out_dir.mkdir(parents=True, exist_ok=True)
     cmp_df.to_csv(out_dir / "verified_retrain_comparison.csv", index=False, encoding="utf-8-sig")
     print(f"Đã xuất {VERIFIED_PATH}")

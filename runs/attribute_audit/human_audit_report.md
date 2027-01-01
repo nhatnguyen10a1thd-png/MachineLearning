@@ -1,5 +1,20 @@
 # Báo cáo kiểm chứng nhãn ngoại hình (AI vs Người duyệt)
 
-- Đã duyệt: **0/407** ảnh
+- Đã duyệt: **407/407** ảnh
+- Trong đó duyệt mù: **399** ảnh. Dấu — chỉ giá trị không xác định.
 
-Chưa có lượt duyệt của người trong `data/appearance/human_audit.csv`. Chạy `python tools/review_attributes.py` để bắt đầu duyệt.
+## Tất cả lượt duyệt
+
+| Đặc điểm | n | Đồng thuận (3 lớp) | Cohen's κ (3 lớp) | CI 95% | n cùng rõ | Đồng thuận (2 lớp) | Cohen's κ (2 lớp) |
+| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| `ear_shape` | 407 | 86.73% | 0.7610 | [0.705, 0.813] | 357 | 98.04% | 0.9600 |
+| `coat_length` | 407 | 85.26% | 0.7337 | [0.678, 0.788] | 363 | 95.59% | 0.9117 |
+| `white_patch` | 407 | 63.64% | 0.3824 | [0.315, 0.453] | 339 | 75.81% | 0.5247 |
+
+## Chỉ lượt mù
+
+| Đặc điểm | n | Đồng thuận (3 lớp) | Cohen's κ (3 lớp) | CI 95% | n cùng rõ | Đồng thuận (2 lớp) | Cohen's κ (2 lớp) |
+| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| `ear_shape` | 399 | 87.22% | 0.7690 | [0.715, 0.822] | 352 | 98.01% | 0.9595 |
+| `coat_length` | 399 | 85.21% | 0.7327 | [0.673, 0.788] | 356 | 95.51% | 0.9099 |
+| `white_patch` | 399 | 63.66% | 0.3805 | [0.309, 0.449] | 334 | 75.45% | 0.5169 |

@@ -1,0 +1,151 @@
+image_id,raw_path,raw_sha256,breed,member,block,scope
+hf_48990986,data/cats_round2/hf/hf_48990986.jpg,01e1b7fd968bab9566bd29c2c352f22cc2c4e2a42a2a4c8a8790132c4f8ef7f0,Abyssinian,pet_breeds/Abyssinian/1 (728).jpg,1,known
+hf_47703954,data/cats_round2/hf/hf_47703954.jpg,0444876c14c616d99e3b1a66c0b80b6e7dfc944590064a542ba7d66be68fab92,Abyssinian,pet_breeds/Abyssinian/1 (705).jpg,1,known
+hf_47410832,data/cats_round2/hf/hf_47410832.jpg,04c4818cff9cd9cfa683be7f04fa8bd1b69010d2037b85aceb5990ff967643cb,Abyssinian,pet_breeds/Abyssinian/1 (699).jpg,1,known
+hf_47439089,data/cats_round2/hf/hf_47439089.jpg,08a9a70ffe8e128e23880455736bf649add0fcdf2485dfb3a3ab9be5add2c561,Abyssinian,pet_breeds/Abyssinian/1 (7).jpg,1,known
+hf_48106365,data/cats_round2/hf/hf_48106365.jpg,092ab2e799844ac0776fdcb32a2a3a7dc0eae2c5b53295448aaf4e2cf756c4d7,Abyssinian,pet_breeds/Abyssinian/1 (717).jpg,1,known
+hf_50087739,data/cats_round2/hf/hf_50087739.jpg,10d6bd1df11b21d72fc4c872e37e65e1a59731880dc910ff1bfa9adc08dcf526,Abyssinian,pet_breeds/Abyssinian/1 (740).jpg,1,known
+hf_48077037,data/cats_round2/hf/hf_48077037.jpg,24e0d493a8babecc7501a8c3337c9fa46046b158bb146b81f8309d8101826326,Abyssinian,pet_breeds/Abyssinian/1 (716).jpg,1,known
+hf_50928795,data/cats_round2/hf/hf_50928795.jpg,32d6560baefde34de4b63d758e68cdeaac4e254a3fbc9e6e86f0eec9024ac2a3,Abyssinian,pet_breeds/Abyssinian/1 (747).jpg,1,known
+hf_48553975,data/cats_round2/hf/hf_48553975.jpg,488ba3118e5e0a046c9d95d6d525279320c7ba1c9c80ea3d8cf0dd6101e720a0,Abyssinian,pet_breeds/Abyssinian/1 (725).jpg,1,known
+hf_50828397,data/cats_round2/hf/hf_50828397.jpg,494844daebb5ba1e744c0d8a5c2521f5ecb53c9319b458540ce10697caa28096,Abyssinian,pet_breeds/Abyssinian/1 (746).jpg,1,known
+hf_305961085,data/cats_round2/hf/hf_305961085.jpg,0a5cd73b1ceb3fa109fac73424f57951cc4bd1def088428aa1b338e40c9cb664,Bengal,pet_breeds/Bengal/2 (524).jpg,1,known
+hf_303307699,data/cats_round2/hf/hf_303307699.jpg,105d8d28bb521c17e4c04f71c8f46759b0fb7b8e988c47cebae2fd25109460ba,Bengal,pet_breeds/Bengal/2 (477).jpg,1,known
+hf_303338023,data/cats_round2/hf/hf_303338023.jpg,1247eea732f69495b7bbcbf6ee950725fb941c7e22b84c2767099181e8cbbbbe,Bengal,pet_breeds/Bengal/2 (478).jpg,1,known
+hf_303961878,data/cats_round2/hf/hf_303961878.jpg,14732fe51cc41e3d57205385e1fd6a4e2756bc49109f31a38d35ff804abec5a4,Bengal,pet_breeds/Bengal/2 (497).jpg,1,known
+hf_304695159,data/cats_round2/hf/hf_304695159.jpg,1686c38c76fd2e586aae2997ff954f551d02147d9a1695e04fb3462ea19c35bc,Bengal,pet_breeds/Bengal/2 (512).jpg,1,known
+hf_303783317,data/cats_round2/hf/hf_303783317.jpg,1ac05af3007542f910239edd55987d1e806d7f1c9faa491c4e7545a7531ae8b0,Bengal,pet_breeds/Bengal/2 (491).jpg,1,known
+hf_305821931,data/cats_round2/hf/hf_305821931.jpg,1e5a445652fbfb62575ce2417bd7ae7ab133d8a58abef64da6813d6d86b77584,Bengal,pet_breeds/Bengal/2 (520).jpg,1,known
+hf_303597444,data/cats_round2/hf/hf_303597444.jpg,2407a7451ac5ec857095822e47693e9b3fae8205b3dbc05855758c0c4494b139,Bengal,pet_breeds/Bengal/2 (486).jpg,1,known
+hf_304104417,data/cats_round2/hf/hf_304104417.jpg,2acf37af654d35d00542614f02e919976bdbb6e0488a16716969a4364dc77cd1,Bengal,pet_breeds/Bengal/2 (50).jpg,1,known
+hf_304989754,data/cats_round2/hf/hf_304989754.jpg,3498e283e8f679c871b8029ea5d0e41c777eca607c2efb9d676b183d1170082f,Bengal,pet_breeds/Bengal/2 (519).jpg,1,known
+hf_347777078,data/cats_round2/hf/hf_347777078.jpg,001b07cc89c8a349a044bf6c2a8d2f2a613984604d3f87e08383d2da4d694ff6,Bombay,pet_breeds/Bombay/35537432_3891.jpg,1,known
+hf_348214467,data/cats_round2/hf/hf_348214467.jpg,043a2ddc86b025e8e430bb6e9e7197636c49bff77aa1401a2580fee3881bcd65,Bombay,pet_breeds/Bombay/35918001_3770.jpg,1,known
+hf_348151498,data/cats_round2/hf/hf_348151498.jpg,04434338ba84d9a5bd40617a7b43f3bf7a4c15d91fdd9b1cea1ed86c8999d535,Bombay,pet_breeds/Bombay/35865838_3781.jpg,1,known
+hf_348454830,data/cats_round2/hf/hf_348454830.jpg,08b0df887c7b479f6ac7c71bedbb2be29a485f3da2cc35c1540e1526ade1fb9f,Bombay,pet_breeds/Bombay/36316637_3650.jpg,1,known
+hf_348515473,data/cats_round2/hf/hf_348515473.jpg,0afb83e5da4cc0ca82336e3b66bb2b42b5a434b68ea9e039aa4a22ea77b2d893,Bombay,pet_breeds/Bombay/36384657_3633.jpg,1,known
+hf_348566897,data/cats_round2/hf/hf_348566897.jpg,0b2a7f0c461fd781c97a588c6939543560a838baf75b0eec16541ad7901b7278,Bombay,pet_breeds/Bombay/36434622_3620.jpg,1,known
+hf_348104025,data/cats_round2/hf/hf_348104025.jpg,1048dba5541919e68e523f094d4a10781dd9292da06d6de7fd4ca0e100c011f9,Bombay,pet_breeds/Bombay/35843607_3790.jpg,1,known
+hf_348491977,data/cats_round2/hf/hf_348491977.jpg,149bb40bafd815225fa87f2d7e4da130454897f88803681f2b13a345ba23367d,Bombay,pet_breeds/Bombay/36379581_3635.jpg,1,known
+hf_348003886,data/cats_round2/hf/hf_348003886.jpg,18540b93dbb6951e29045db7f972a9cb93b0c34fb74d6dff0db8f6b1764d8432,Bombay,pet_breeds/Bombay/35759235_3820.jpg,1,known
+hf_348180537,data/cats_round2/hf/hf_348180537.jpg,1dcef94e0d291c1e0f3c2e4a05f919d7b1909f80daae4a5fdff65a7fd0f5a46d,Bombay,pet_breeds/Bombay/35886968_3776.jpg,1,known
+hf_675616812,data/cats_round2/hf/hf_675616812.jpg,04b5fa4c260c8968042d592708aa47e9fab8fb6069b4a5ed22700127f35b13ee,British Shorthair,pet_breeds/British_Shorthair/4 (858).jpg,1,known
+hf_676509025,data/cats_round2/hf/hf_676509025.jpg,0eba7f24bf8a88578901ede9878d555695be6b704ac788e4cbbf55f0391869b8,British Shorthair,pet_breeds/British_Shorthair/4 (866).jpg,1,known
+hf_680311091,data/cats_round2/hf/hf_680311091.jpg,0f2e9ade6ade12e7c19961969153d292c740acbe1eecaa8d138e12fa4ecbff6a,British Shorthair,pet_breeds/British_Shorthair/4 (891).jpg,1,known
+hf_676478726,data/cats_round2/hf/hf_676478726.jpg,111810a3ab85c88827ef43eb2d80645e52d05c264fd22d70f7cb40652d9bdfe9,British Shorthair,pet_breeds/British_Shorthair/4 (865).jpg,1,known
+hf_676551253,data/cats_round2/hf/hf_676551253.jpg,1ab6d2fb21ed383adb84ad4b7070013abbdd415556b0a21325d9c5d4c9169b3a,British Shorthair,pet_breeds/British_Shorthair/4 (868).jpg,1,known
+hf_677164588,data/cats_round2/hf/hf_677164588.jpg,2944de41c7ff287eddd52102e775afda005d88b2f01d44941f411164e747ad32,British Shorthair,pet_breeds/British_Shorthair/4 (874).jpg,1,known
+hf_680419533,data/cats_round2/hf/hf_680419533.jpg,2970e1b3ac168505917cb339154ab9e7a2ee4c11214e1ac6b2235e44625363f1,British Shorthair,pet_breeds/British_Shorthair/4 (897).jpg,1,known
+hf_677271816,data/cats_round2/hf/hf_677271816.jpg,2ce9072bc0ba4a1f2a325fb56b2cb71fe20ae109d082c4873d6bb1b3d3a05953,British Shorthair,pet_breeds/British_Shorthair/4 (878).jpg,1,known
+hf_680398657,data/cats_round2/hf/hf_680398657.jpg,2de4388e8ef32f7856ed087b11a57e41fd8bf929526dc848af0f8f1e42c81571,British Shorthair,pet_breeds/British_Shorthair/4 (896).jpg,1,known
+hf_676370808,data/cats_round2/hf/hf_676370808.jpg,310777c98f41475db48e7fc383971775f3764bea2efdda63414ac4d14f10f819,British Shorthair,pet_breeds/British_Shorthair/4 (861).jpg,1,known
+hf_727554614,data/cats_round2/hf/hf_727554614.jpg,082a532d045460d652b575735f823034613b920c85bee01140d0324c96c7ea83,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (512).jpg,1,unknown_breed
+hf_727569478,data/cats_round2/hf/hf_727569478.jpg,1737fa221c70a542c2c15d8004a639edafb8d137fc0ffe018d450c508a325b52,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (514).jpg,1,unknown_breed
+hf_725462641,data/cats_round2/hf/hf_725462641.jpg,1c9e53df308daa62e6cf4878ca6e9b7b585d915a5bfbe1f855d0cc8088eb201f,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (465).jpg,1,unknown_breed
+hf_725731955,data/cats_round2/hf/hf_725731955.jpg,1eee87f49e2f379638e0e542f98ada7ff7c9bad893611521f4fed789a994f437,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (472).jpg,1,unknown_breed
+hf_726948332,data/cats_round2/hf/hf_726948332.jpg,52e5e51a0ed3291955e46377163dc49955d625f054813e8ddef55315ea34679f,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (506).jpg,1,unknown_breed
+hf_725759070,data/cats_round2/hf/hf_725759070.jpg,5a10a1187bc230fc65b5b1ffcac508762d2783419ca6118ca172b8f176be487e,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (475).jpg,1,unknown_breed
+hf_726760239,data/cats_round2/hf/hf_726760239.jpg,5ea85cb4fceb1a062865a285ec449702c47644675e0b6e58e72656365963fcca,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (499).jpg,1,unknown_breed
+hf_726899918,data/cats_round2/hf/hf_726899918.jpg,6c8b6cb4d6e209ed52018fbe7cb56feae9cb9dd42b53767837e5a1fb6e1f6d53,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (503).jpg,1,unknown_breed
+hf_728068946,data/cats_round2/hf/hf_728068946.jpg,79cb9140d5afef8b694aa9dcd881501d71e842f4b2d73f5f86efdd4dd4962d4a,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (521).jpg,1,unknown_breed
+hf_726890955,data/cats_round2/hf/hf_726890955.jpg,7d81d9d4b05e6c1d07847e2decb404850180b5ee3360e676b6d54f8ad5dc89a6,Exotic Shorthair,pet_breeds/Exotic_Shorthair/5 (502).jpg,1,unknown_breed
+hf_818035729,data/cats_round2/hf/hf_818035729.jpg,066af1b6d52d47c408c6fbed736579c1d76174d29b7f5764696deb3fdc6e14cf,Maine Coon,pet_breeds/Maine Coon/6 (568).jpg,1,known
+hf_819251933,data/cats_round2/hf/hf_819251933.jpg,07b3f90c69983ac2039d07bfc8378e82676c72c921c4db997dadafdb6bffde06,Maine Coon,pet_breeds/Maine Coon/6 (603).jpg,1,known
+hf_817658457,data/cats_round2/hf/hf_817658457.jpg,237056a9be36c20dc34e24170276661915c877ef865942a36ad83d31bce36686,Maine Coon,pet_breeds/Maine Coon/6 (550).jpg,1,known
+hf_817842779,data/cats_round2/hf/hf_817842779.jpg,26d882ff35535f58e112bed29ada8c08d8423f59793a65fcdf1e0673e0793d55,Maine Coon,pet_breeds/Maine Coon/6 (56).jpg,1,known
+hf_818995500,data/cats_round2/hf/hf_818995500.jpg,2fe2dd8902d2ae9cd48c76634152a3fad71381fb6b5325de6fcaf51d76716e05,Maine Coon,pet_breeds/Maine Coon/6 (597).jpg,1,known
+hf_817608901,data/cats_round2/hf/hf_817608901.jpg,3c369b1bdef7bbdc0dd234daa4347e3e9c2cca48d2c90d31652a252fb8cc151d,Maine Coon,pet_breeds/Maine Coon/6 (548).jpg,1,known
+hf_819034859,data/cats_round2/hf/hf_819034859.jpg,4101ff4d8ff2ea25d3eb601903077f895546d69e9e7808a4866e49e3dc8d8392,Maine Coon,pet_breeds/Maine Coon/6 (599).jpg,1,known
+hf_817890792,data/cats_round2/hf/hf_817890792.jpg,4465addf3ebdd00a3e135d34a78832f512966b9646bc428e65c9361342521f8e,Maine Coon,pet_breeds/Maine Coon/6 (562).jpg,1,known
+hf_818898414,data/cats_round2/hf/hf_818898414.jpg,4e013d84698805ad5b2eccef69a8dbd628c85f556f58cce35b08b4f5b1ce4c34,Maine Coon,pet_breeds/Maine Coon/6 (591).jpg,1,known
+hf_818279121,data/cats_round2/hf/hf_818279121.jpg,53eacc8e2901ad4e541b6d9644b489814bf7dcfbc001731be6e29ff88391f058,Maine Coon,pet_breeds/Maine Coon/6 (579).jpg,1,known
+hf_930150923,data/cats_round2/hf/hf_930150923.jpg,1039f9b054ae9fb14d809e81028eee7e982caede8f1fad5bfce81d1a2cdc90d2,Munchkin,pet_breeds/Munchkin/7 (64).jpg,1,unknown_breed
+hf_929544469,data/cats_round2/hf/hf_929544469.jpg,11352c084210e590e517f567a3528bdbce982467baed30bba4451a3d99f6d441,Munchkin,pet_breeds/Munchkin/7 (6).jpg,1,unknown_breed
+hf_926379191,data/cats_round2/hf/hf_926379191.jpg,20e4a7ca30a0be4a1081a87b6e50b4777bd46a11dd38d6dbe56c304a8bb82089,Munchkin,pet_breeds/Munchkin/7 (452).jpg,1,unknown_breed
+hf_927296146,data/cats_round2/hf/hf_927296146.jpg,32492a75f8220a15af6795dda7cfb9b2d4b5b3abbcfea895c39a36ce2efe864e,Munchkin,pet_breeds/Munchkin/7 (474).jpg,1,unknown_breed
+hf_928186376,data/cats_round2/hf/hf_928186376.jpg,38bab7e0e73bb8d8eb4761df1e897394acc0192277eb50fa5de10ccb842898c4,Munchkin,pet_breeds/Munchkin/7 (489).jpg,1,unknown_breed
+hf_929561622,data/cats_round2/hf/hf_929561622.jpg,554d92256dbfff78ff1c0e6b193b5f5b224f5950572b3e8a1d3bebdae28e5c7d,Munchkin,pet_breeds/Munchkin/7 (60).jpg,1,unknown_breed
+hf_930466212,data/cats_round2/hf/hf_930466212.jpg,602caa6636fcad88634306563b9c8cb1b94426ed4ef0980451309bd1b341621a,Munchkin,pet_breeds/Munchkin/7 (65).jpg,1,unknown_breed
+hf_927084468,data/cats_round2/hf/hf_927084468.jpg,73a338f8f10bec421085bcbf07c95991e344d2fc1e86833286d5d8626383fe81,Munchkin,pet_breeds/Munchkin/7 (468).jpg,1,unknown_breed
+hf_926463983,data/cats_round2/hf/hf_926463983.jpg,7ac70bbd8f023b970cc9ed285bd558e7e8cad5e881fa5f345a983487e59efcfd,Munchkin,pet_breeds/Munchkin/7 (456).jpg,1,unknown_breed
+hf_927674634,data/cats_round2/hf/hf_927674634.jpg,7f3bc5f1f48aed040ae72c8255940e6cc2685d16e777ea389b26867369b3390d,Munchkin,pet_breeds/Munchkin/7 (485).jpg,1,unknown_breed
+hf_969552330,data/cats_round2/hf/hf_969552330.jpg,0036b58722fce05f05c559df862e24ee3b282e831bdcb9bdbdb9e6b11a5e03c1,Persian,pet_breeds/Persian/8 (844).jpg,1,known
+hf_968755151,data/cats_round2/hf/hf_968755151.jpg,01461447b49770add60be92d504b8d84a925429a3441ad6f5e03fc6056f2f15a,Persian,pet_breeds/Persian/8 (839).jpg,1,known
+hf_969852991,data/cats_round2/hf/hf_969852991.jpg,01c65545ecc84280cec5fd25a5ad619c64762e7f7a84209137c2b31978dc3f29,Persian,pet_breeds/Persian/8 (846).jpg,1,known
+hf_973939999,data/cats_round2/hf/hf_973939999.jpg,0cf7a96fc17a322972c692a131c67133807cad7622a3d41b9ff288dacdb5d358,Persian,pet_breeds/Persian/8 (873).jpg,1,known
+hf_969799747,data/cats_round2/hf/hf_969799747.jpg,0e6cbf1c81f160e69aaea57d6bea2de3b5281a10d79095b71f469dc208ca9661,Persian,pet_breeds/Persian/8 (845).jpg,1,known
+hf_974257427,data/cats_round2/hf/hf_974257427.jpg,128a2e25b3d68260ab40dba34d4e7109c66ce571b8999b472705b7cc77f56f33,Persian,pet_breeds/Persian/8 (878).jpg,1,known
+hf_973853805,data/cats_round2/hf/hf_973853805.jpg,14816cb94d2a122259580dff7d94671bbde8d3aea36bece0601b9c3f2688b956,Persian,pet_breeds/Persian/8 (872).jpg,1,known
+hf_968908070,data/cats_round2/hf/hf_968908070.jpg,19dc73f8221ff7f6cb3042c3b69a01984d44615761a13d6de3a36710791b6c93,Persian,pet_breeds/Persian/8 (841).jpg,1,known
+hf_973072996,data/cats_round2/hf/hf_973072996.jpg,21f9dbd11884254d95e06b3e2ed7045fdff0727d9225c64b252d6c623a9b33ea,Persian,pet_breeds/Persian/8 (87).jpg,1,known
+hf_967632776,data/cats_round2/hf/hf_967632776.jpg,254cf113870d6a69dda1cac63cb20311bb2c589e40b4e119178f6e0c389d86a7,Persian,pet_breeds/Persian/8 (827).jpg,1,known
+hf_1027348011,data/cats_round2/hf/hf_1027348011.jpg,0123c94c088a8c38beae0e6d6598a4e3ce5b80e184e7e2ee61a84e4d77f95e26,Ragdoll,pet_breeds/Ragdoll/9 (817).jpg,1,known
+hf_1030864439,data/cats_round2/hf/hf_1030864439.jpg,016e8dd669d743d9a87fd978ebe69f083f86d86f35f2768a05cd9b42b85bd874,Ragdoll,pet_breeds/Ragdoll/banner-portrait-cream-colored-ragdoll-260nw-2505316667.jpg,1,known
+hf_1027370765,data/cats_round2/hf/hf_1027370765.jpg,03b480f2dbb3ab52fc9e3e2a6738382704c29deb9fc6465065b651ab3e89f256,Ragdoll,pet_breeds/Ragdoll/9 (818).jpg,1,known
+hf_1027625510,data/cats_round2/hf/hf_1027625510.jpg,1050c4ad162e1b2825fda4a2ed47891d8536a4dcfb5d35b220d6c8ef299ef252,Ragdoll,pet_breeds/Ragdoll/9 (826).jpg,1,known
+hf_1031065623,data/cats_round2/hf/hf_1031065623.jpg,119160ebfc0ac818c01a06363583798ff0b12a5a7e9a92af82bf098fd3e5f091,Ragdoll,pet_breeds/Ragdoll/beautiful-young-adult-blue-bicolor-600nw-2411548445.jpg,1,known
+hf_1030939116,data/cats_round2/hf/hf_1030939116.jpg,1201c994a3a1728385ecb4cd974f96dbc4fa706860decc1b03db3ec41a6e1814,Ragdoll,pet_breeds/Ragdoll/beautiful-ragdoll-cat-walking-garden-600nw-2497835585.jpg,1,known
+hf_1029961068,data/cats_round2/hf/hf_1029961068.jpg,1895d6f35c27d15cf3d59ae7b6cc283df8ac567ee498bdf10445c4919830ee39,Ragdoll,pet_breeds/Ragdoll/9 (95).jpg,1,known
+hf_1029643502,data/cats_round2/hf/hf_1029643502.jpg,1d8c076bf939f5c458cc30a90a5dc5e61901595ff8cf6291d41f9545fc442747,Ragdoll,pet_breeds/Ragdoll/9 (92).jpg,1,known
+hf_1027540273,data/cats_round2/hf/hf_1027540273.jpg,1daa2533fcc259bc7e5fc72ecdf2a73ca9a371cfe2ec6d52ad508ae3fd4fdee6,Ragdoll,pet_breeds/Ragdoll/9 (821).jpg,1,known
+hf_1031513987,data/cats_round2/hf/hf_1031513987.jpg,2cb895c8516384db36ca6e8ce1f6bdadc50c9763d9bb3d680d35ad469a85bd59,Ragdoll,pet_breeds/Ragdoll/cute-mink-ragdoll-cat-kitten-600nw-2168789429.jpg,1,known
+hf_1066616992,data/cats_round2/hf/hf_1066616992.jpg,00f8815c3b0ac0ff3d9b58e727c933c40d0d6724838250eebb91b403d93b3064,Russian Blue,pet_breeds/Russian_Blue/360_F_358234661_Gmnag3K0014XZyOPxuWgQxbubBjpIDoO.jpg,1,known
+hf_1067406448,data/cats_round2/hf/hf_1067406448.jpg,01e3b64dba3c0bab258edc64b6a71b2010b02d3ef1a54b61648f072098cffd71,Russian Blue,pet_breeds/Russian_Blue/360_F_844100828_0bIXLxpAtuz3ZG9EEZwaeqxvf4Pvf3ep.jpg,1,known
+hf_1065624076,data/cats_round2/hf/hf_1065624076.jpg,0595204f14b7fe6a34b5a1b388512e4ba4e1439a342385acefbe3454f972347c,Russian Blue,pet_breeds/Russian_Blue/360_F_108045483_ysHLiJFnhLbuUNVyLOL9twtvVBJiT74I.jpg,1,known
+hf_1066303069,data/cats_round2/hf/hf_1066303069.jpg,0630ee5144ed1033b58f3d6c003664d302987424022647fd7f3fe135f2956e5c,Russian Blue,pet_breeds/Russian_Blue/360_F_267803396_AILAuWuYYHP8n2L3cxeV6uja6AOIM0MN.jpg,1,known
+hf_1067172249,data/cats_round2/hf/hf_1067172249.jpg,097cc4c5ea2e9c7071f7bb89e2bb625a217b2ca2a310de5544a8179af462e3a1,Russian Blue,pet_breeds/Russian_Blue/360_F_623913197_M2iUMBln4wGgYfDg5MunzXB5b82ib7Lu.jpg,1,known
+hf_1066635287,data/cats_round2/hf/hf_1066635287.jpg,0f1d592d999c2552fae017d827dc1054968132f7d5b71c010c024161dcda0caf,Russian Blue,pet_breeds/Russian_Blue/360_F_360920401_gomrSP8xwgmNn8ewKGHVsfi7e38wsm4O.jpg,1,known
+hf_1065793383,data/cats_round2/hf/hf_1065793383.jpg,12b9a4c1cfa2a43ec52bfeee3ac82b9d83c83b63b3a26e08521a9a764f743c59,Russian Blue,pet_breeds/Russian_Blue/360_F_15027116_jOeamcof8iBfvvNuh6Z9DE3NEF8qrYAQ.jpg,1,known
+hf_1066518854,data/cats_round2/hf/hf_1066518854.jpg,1e3c89d8348bc7a4523504cd7647b5578e13320e7ad874aab109e20486fe7b0d,Russian Blue,pet_breeds/Russian_Blue/360_F_326503933_bo8lHWshc7wB2h6y045T3wwQMxcxvhVN.jpg,1,known
+hf_1066265123,data/cats_round2/hf/hf_1066265123.jpg,1f89197abbb46537a4dc835567d24b0bd599619cae6ec62333b8735bab4daa56,Russian Blue,pet_breeds/Russian_Blue/360_F_266518421_MWtVDBCjSeMv2QOMFEJNgBFTqkkImY3z.jpg,1,known
+hf_1065950641,data/cats_round2/hf/hf_1065950641.jpg,21e5a256fdda946d23a3b54383e1841f630fb2e30098fb6fd8f54d7933193875,Russian Blue,pet_breeds/Russian_Blue/360_F_171159430_GVI2GwqoAyeYOxYe7daG1O2r32AptCJz.jpg,1,known
+hf_1144247342,data/cats_round2/hf/hf_1144247342.jpg,041a1e27c2894d1a09d14edc9b48f261ea37372c86ead0c7d41aa812f5119f32,Scottish Fold,pet_breeds/Scottish_Fold/12 (91).jpg,1,unknown_breed
+hf_1143271558,data/cats_round2/hf/hf_1143271558.jpg,10ec15c356127b6c7cdbfc6a31e6bf36b0c371bfb968729f99754e5d550c2b76,Scottish Fold,pet_breeds/Scottish_Fold/12 (862).jpg,1,unknown_breed
+hf_1143240453,data/cats_round2/hf/hf_1143240453.jpg,13977e2849a46c98b9fd9a963a7145e36c85eb8fe1eedec072ea76a37524f319,Scottish Fold,pet_breeds/Scottish_Fold/12 (859).jpg,1,unknown_breed
+hf_1143523908,data/cats_round2/hf/hf_1143523908.jpg,2238185aff6406ec04526400c454b8610c17456b1543564cb6472b3dea2a31ec,Scottish Fold,pet_breeds/Scottish_Fold/12 (899).jpg,1,unknown_breed
+hf_1143496339,data/cats_round2/hf/hf_1143496339.jpg,2309febad548786a7f709b82e7a9d94d61a667ff2d732c01c4d823bfaa8f5b0f,Scottish Fold,pet_breeds/Scottish_Fold/12 (895).jpg,1,unknown_breed
+hf_1143457027,data/cats_round2/hf/hf_1143457027.jpg,2ce0eb75602cee4e75d7de89bceec6b8c3a63ac7f10abd5a8dfe43bc4500b7b7,Scottish Fold,pet_breeds/Scottish_Fold/12 (889).jpg,1,unknown_breed
+hf_1143315197,data/cats_round2/hf/hf_1143315197.jpg,2d3c0489fa7fd8930fab42adc702cd898ed00f31dc714586dd6bd219b8c69632,Scottish Fold,pet_breeds/Scottish_Fold/12 (869).jpg,1,unknown_breed
+hf_1143380166,data/cats_round2/hf/hf_1143380166.jpg,3fa4768e107e45d2cf9d6338855e45e13e1b64c8451c975c32e96567c7511527,Scottish Fold,pet_breeds/Scottish_Fold/12 (879).jpg,1,unknown_breed
+hf_1143449787,data/cats_round2/hf/hf_1143449787.jpg,588587e72ebdd4b2676493e06a577bc6678fdf1de5092bb1904f0c0c2f5b1d11,Scottish Fold,pet_breeds/Scottish_Fold/12 (888).jpg,1,unknown_breed
+hf_1144271902,data/cats_round2/hf/hf_1144271902.jpg,61496005f4897a6494ae92e5cd20dab5c653088137277d539a63f6d292ba1486,Scottish Fold,pet_breeds/Scottish_Fold/12 (913).jpg,1,unknown_breed
+hf_1171472473,data/cats_round2/hf/hf_1171472473.jpg,05093ce1b90a5b603b0aaa7eaa51baaca8e5affb07f03b92c70467b8d532f762,Siamese,pet_breeds/Siamese/13 (876).jpg,1,known
+hf_1172171033,data/cats_round2/hf/hf_1172171033.jpg,0a9b4cfdee7a03042023ee5524abe49e5059819d7a4c690eaa1be65ef196f88e,Siamese,pet_breeds/Siamese/13 (895).jpg,1,known
+hf_1171177991,data/cats_round2/hf/hf_1171177991.jpg,0b0ee9f92d9ce5db3303246449734fbd30d0e44cdeb0b21c5fda164364168966,Siamese,pet_breeds/Siamese/13 (869).jpg,1,known
+hf_1172833808,data/cats_round2/hf/hf_1172833808.jpg,0fa08eb908b642042863a1b88107859d44f8812ebfc9c7f8052686b8b0617ba7,Siamese,pet_breeds/Siamese/13 (907).jpg,1,known
+hf_1172785393,data/cats_round2/hf/hf_1172785393.jpg,166876fd72f6bd52ff3da188c9aab85a8f96ab530e1648dd3dd13fc7931689e3,Siamese,pet_breeds/Siamese/13 (906).jpg,1,known
+hf_1172643270,data/cats_round2/hf/hf_1172643270.jpg,1d8886f47a6a7ba67017b35a9ae295b968aa2021f8947a1994c48534ec7ea933,Siamese,pet_breeds/Siamese/13 (903).jpg,1,known
+hf_1171355315,data/cats_round2/hf/hf_1171355315.jpg,235b1fd9d20b9003f72bc5f10e424a4ce27201a384b56668340ba860f55a8ad3,Siamese,pet_breeds/Siamese/13 (873).jpg,1,known
+hf_1172184934,data/cats_round2/hf/hf_1172184934.jpg,23ca283fab389287ebcf8b4c3ced4647dcb52e1ffca54ea7ba2593b26aa5f926,Siamese,pet_breeds/Siamese/13 (896).jpg,1,known
+hf_1171126752,data/cats_round2/hf/hf_1171126752.jpg,2a3786213dc84003bcbac96f100e3a287caf562fe387876677d8cf61c7ccaf55,Siamese,pet_breeds/Siamese/13 (868).jpg,1,known
+hf_1170514635,data/cats_round2/hf/hf_1170514635.jpg,42c57a88ef2884fd4d8079bf127eb05d0b5a244536081ea2d0a6370583056ab1,Siamese,pet_breeds/Siamese/13 (853).jpg,1,known
+hf_1320322889,data/cats_round2/hf/hf_1320322889.jpg,1464a6865af843516c74415cb68d4dd9919b7aa799e94c62c51617afcc7f4129,Siberian,pet_breeds/Siberian/14 (682).jpg,1,unknown_breed
+hf_1320367209,data/cats_round2/hf/hf_1320367209.jpg,320edc12436e0b4f8b5788fad8312e84a50450bc24f0004b7078b15f0f4d14af,Siberian,pet_breeds/Siberian/14 (683).jpg,1,unknown_breed
+hf_1323633717,data/cats_round2/hf/hf_1323633717.jpg,52c4636e1c8ee5e61ee414132ce58fb32c37a22c9743d9a6c5c33c713c3145e1,Siberian,pet_breeds/Siberian/14 (702).jpg,1,unknown_breed
+hf_1324658918,data/cats_round2/hf/hf_1324658918.jpg,5ab305aeaec49dfe2ce3b705efaa5fe0fb2c67b6f64021016c3f3b19f14f4759,Siberian,pet_breeds/Siberian/14 (709).jpg,1,unknown_breed
+hf_1323359730,data/cats_round2/hf/hf_1323359730.jpg,6fa3b8adc02a0905a53a1e23cd463428ffe53f7aed1fd5b1a534439db042e170,Siberian,pet_breeds/Siberian/14 (700).jpg,1,unknown_breed
+hf_1320677546,data/cats_round2/hf/hf_1320677546.jpg,709f5aad403d90cb7c0fa7aa0d8cdeb15fa9dc6e5102eb4b9be76a11e8da6ef0,Siberian,pet_breeds/Siberian/14 (685).jpg,1,unknown_breed
+hf_1320242750,data/cats_round2/hf/hf_1320242750.jpg,8816793e017325285fe5b58e436927d18cbee2cf14990cb50ec7fccd45e01e45,Siberian,pet_breeds/Siberian/14 (681).jpg,1,unknown_breed
+hf_1323322637,data/cats_round2/hf/hf_1323322637.jpg,8cc2125ae57733784e9e87160db7cc7340571cec09fe67c0c41de85fdcb430d7,Siberian,pet_breeds/Siberian/14 (70).jpg,1,unknown_breed
+hf_1329458464,data/cats_round2/hf/hf_1329458464.jpg,e17319822d5bf8c05b522fa9c6adc77b4b5b34192f159dab39428c5db379566c,Siberian,pet_breeds/Siberian/14 (738).jpg,1,unknown_breed
+hf_1328479738,data/cats_round2/hf/hf_1328479738.jpg,e363d928634dccaa32b3a0666fb13f40f99257459969387120da193c72f61e59,Siberian,pet_breeds/Siberian/14 (732).jpg,1,unknown_breed
+hf_1572809365,data/cats_round2/hf/hf_1572809365.jpg,063a931c6feb5fa87bd52dc0f141873531c6bb25a4a9f6538df92f0004718ead,Sphynx,pet_breeds/Sphynx/gettyimages-814678034-612x612.jpg,1,known
+hf_1573337303,data/cats_round2/hf/hf_1573337303.jpg,07b4784d4e561089b909850fc94475b6a69b9b06102d0e87beb20e580c897cf1,Sphynx,pet_breeds/Sphynx/istockphoto-1182725559-612x612.jpg,1,known
+hf_1573389395,data/cats_round2/hf/hf_1573389395.jpg,092e9f86ed5c1d1fb08ca4ee4ac9d3245d07b54e7754ec902a589252401504dd,Sphynx,pet_breeds/Sphynx/istockphoto-1343474731-612x612.jpg,1,known
+hf_1572986084,data/cats_round2/hf/hf_1572986084.jpg,13849b2ea701289bcf2978e5d9e975f267d6f10599f835c896bf44b33e5c8d8f,Sphynx,pet_breeds/Sphynx/gettyimages-904439072-612x612.jpg,1,known
+hf_1573022302,data/cats_round2/hf/hf_1573022302.jpg,1596593695eadfce5525d81d5c7d067f13d3393f74ceac70c3779be90d361196,Sphynx,pet_breeds/Sphynx/gettyimages-910143390-612x612.jpg,1,known
+hf_1572970828,data/cats_round2/hf/hf_1572970828.jpg,160c70e4466baaeadef00868198c41b9714817eb1ad4dcc10b45e10e21bae6a5,Sphynx,pet_breeds/Sphynx/gettyimages-90159492-612x612.jpg,1,known
+hf_1572066464,data/cats_round2/hf/hf_1572066464.jpg,1a6a396ac7fc6afb6d234a98eef0dd6b273413e76075d7d91b178d34d833cf7b,Sphynx,pet_breeds/Sphynx/gettyimages-1502962336-612x612.jpg,1,known
+hf_1573435887,data/cats_round2/hf/hf_1573435887.jpg,1dbc09e1a7f83de398976d5e502c46bddfb29af66c379d4eef4181e72c8e29c3,Sphynx,pet_breeds/Sphynx/istockphoto-1351280394-612x612.jpg,1,known
+hf_1571746737,data/cats_round2/hf/hf_1571746737.jpg,24c674a0372a3f75744526a60f8fb2aa16588810844082a8879434268f4dc1f7,Sphynx,pet_breeds/Sphynx/gettyimages-1344805775-612x612.jpg,1,known
+hf_1571693033,data/cats_round2/hf/hf_1571693033.jpg,26f407400ad3e8845d3a46d4ca3bf566114faa0f3b96079c32554bf05baedb93,Sphynx,pet_breeds/Sphynx/gettyimages-132313859-612x612.jpg,1,known
+hf_1648260316,data/cats_round2/hf/hf_1648260316.jpg,18f69d9dcd98ced3f9c3f733dc144a845b268e50f3a080c45711540867124e0d,Turkish Angora,pet_breeds/Turkish_Angora/white-fluffy-turkish-angora-cat-600nw-2537842247 (1).jpg,1,unknown_breed
+hf_1647167923,data/cats_round2/hf/hf_1647167923.jpg,1b2aa1319a2d0a2663149338bd6851ca8f402c341b4c942142c91b9c60d2a7f4,Turkish Angora,pet_breeds/Turkish_Angora/white-cat-different-color-eyes-260nw-1641420874.jpg,1,unknown_breed
+hf_1648631555,data/cats_round2/hf/hf_1648631555.jpg,22b8bb3a17435e51d0037d2c8d0ccf76c79ca320442b22fc468b1fccbbe5a200,Turkish Angora,pet_breeds/Turkish_Angora/white-turkish-angora-cat-different-600nw-2390459063.jpg,1,unknown_breed
+hf_1648560538,data/cats_round2/hf/hf_1648560538.jpg,243b46d961d0876424975e55a0b3ac741e29cedf1d9ac8860a98256dada395e5,Turkish Angora,pet_breeds/Turkish_Angora/white-turkish-angora-cat-different-600nw-2390459023.jpg,1,unknown_breed
+hf_1648355816,data/cats_round2/hf/hf_1648355816.jpg,26aa7fdd518e53eea53faf8a9f2e3cfb9a0dddcc3ccaace18c0be1b1f3db1172,Turkish Angora,pet_breeds/Turkish_Angora/white-kitty-portrait-breed-turkish-600nw-1882471237.jpg,1,unknown_breed
+hf_1647731090,data/cats_round2/hf/hf_1647731090.jpg,3cb6f3b0890ed1a669de864a94ccb9b52fef04771012165d7656b92c6ca99cf1,Turkish Angora,pet_breeds/Turkish_Angora/white-fluffy-turkish-angora-cat-600nw-1622664844.jpg,1,unknown_breed
+hf_1648030216,data/cats_round2/hf/hf_1648030216.jpg,3da2e2fc6a1e39eb845b269f6ada6c0a83b68aed3a82e781e9c168c644006811,Turkish Angora,pet_breeds/Turkish_Angora/white-fluffy-turkish-angora-cat-600nw-2535927409 (1).jpg,1,unknown_breed
+hf_1646241769,data/cats_round2/hf/hf_1646241769.jpg,41d1d0a829d0402026b309d789ad059bc36ec2508c3223e5393f841c0eb05de3,Turkish Angora,pet_breeds/Turkish_Angora/turkish-angora-cat-on-brown-600nw-699573478.jpg,1,unknown_breed
+hf_1648753493,data/cats_round2/hf/hf_1648753493.jpg,4849a7eea0239fc30062fce85090166ed86683defc48a82541f43357f50d6537,Turkish Angora,pet_breeds/Turkish_Angora/white-turkish-angora-cat-different-600nw-2403021311.jpg,1,unknown_breed
+hf_1646557139,data/cats_round2/hf/hf_1646557139.jpg,4962dc14af030046ad31e1a79873afb05dadcc5c83fb7435064e70a7d1e05404,Turkish Angora,pet_breeds/Turkish_Angora/turkish-angora-fluffy-white-cat-600nw-2531286257.jpg,1,unknown_breed

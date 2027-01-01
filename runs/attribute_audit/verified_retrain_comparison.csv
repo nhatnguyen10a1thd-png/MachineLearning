@@ -1,0 +1,7 @@
+﻿trait,label_source,n_train,n_test,test_macro_f1
+ear_shape,AI_original,256,58,0.9297
+ear_shape,Verified_human_merged,278,58,0.9117
+coat_length,AI_original,252,60,0.95
+coat_length,Verified_human_merged,285,60,0.9166
+white_patch,AI_original,239,57,0.7316
+white_patch,Verified_human_merged,280,57,0.8421

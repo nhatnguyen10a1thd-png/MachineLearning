@@ -1,0 +1,14 @@
+{
+  "version": "3.1",
+  "base": "cfb1824480c965940995b386ab0883d17496e509d5d679e0ffe895c3f4cf6a9e",
+  "encoder": "a154925b4865a12dda1d4ede8dcbfb3453446f216f50bc67217a8e49d5c0cbd3",
+  "splits": "ee95292353bbe5b9732881373464b27eff8a181372e788a1ce7aabf82b45f87f",
+  "verified": "87dc4fca55674769f85cb7451fc707c786c3263f20a046f9df10d3b09b61c7d7",
+  "C": 10,
+  "train": 280,
+  "validation": 59,
+  "selected_on": "val_model_blind_clear",
+  "min_coverage": 0.8,
+  "threshold": 0.7,
+  "sha256": "2b6bf07098ba2dcb65f8eecc28d4d760ab243a0045cdd1b515a20c8894e79742"
+}

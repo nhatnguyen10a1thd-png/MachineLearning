@@ -1,0 +1,7 @@
+trait,split,n,n_positive,errors_ai,errors_human,corrected,regressed,macro_f1_ai,macro_f1_human,delta,ci_low,ci_high
+ear_shape,val_model,59,32,2,2,2,2,0.966014,0.965618,-0.000396,-0.069364,0.068682
+ear_shape,test,58,33,4,5,0,1,0.929697,0.911666,-0.018031,-0.059047,0.000000
+coat_length,val_model,60,27,2,2,0,0,0.966518,0.966518,0.000000,0.000000,0.000000
+coat_length,test,60,29,3,5,0,2,0.949986,0.916644,-0.033343,-0.085102,0.000000
+white_patch,val_model,59,38,15,8,12,5,0.744589,0.848718,0.104129,-0.030185,0.241403
+white_patch,test,57,38,15,8,11,4,0.731554,0.842105,0.110551,-0.016106,0.240373

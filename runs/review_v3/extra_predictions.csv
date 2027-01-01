@@ -1,0 +1,151 @@
+image_id,scope,breed,accepted,prediction
+hf_48990986,known,Abyssinian,True,Abyssinian
+hf_47703954,known,Abyssinian,True,Abyssinian
+hf_47410832,known,Abyssinian,True,Abyssinian
+hf_47439089,known,Abyssinian,True,Abyssinian
+hf_48106365,known,Abyssinian,True,Abyssinian
+hf_50087739,known,Abyssinian,True,Abyssinian
+hf_48077037,known,Abyssinian,True,Abyssinian
+hf_50928795,known,Abyssinian,True,Abyssinian
+hf_48553975,known,Abyssinian,True,Abyssinian
+hf_50828397,known,Abyssinian,True,Abyssinian
+hf_305961085,known,Bengal,True,Bengal
+hf_303307699,known,Bengal,True,Bengal
+hf_303338023,known,Bengal,True,Bengal
+hf_303961878,known,Bengal,False,
+hf_304695159,known,Bengal,True,Bengal
+hf_303783317,known,Bengal,True,Bengal
+hf_305821931,known,Bengal,True,Bengal
+hf_303597444,known,Bengal,True,Bengal
+hf_304104417,known,Bengal,True,Bengal
+hf_304989754,known,Bengal,True,Bengal
+hf_347777078,known,Bombay,True,Bombay
+hf_348214467,known,Bombay,False,
+hf_348151498,known,Bombay,True,Bombay
+hf_348454830,known,Bombay,True,Bombay
+hf_348515473,known,Bombay,True,Bombay
+hf_348566897,known,Bombay,True,Bombay
+hf_348104025,known,Bombay,True,Bombay
+hf_348491977,known,Bombay,True,Bombay
+hf_348003886,known,Bombay,True,Bombay
+hf_348180537,known,Bombay,True,Bombay
+hf_675616812,known,British Shorthair,True,British Shorthair
+hf_676509025,known,British Shorthair,True,British Shorthair
+hf_680311091,known,British Shorthair,True,British Shorthair
+hf_676478726,known,British Shorthair,False,
+hf_676551253,known,British Shorthair,False,
+hf_677164588,known,British Shorthair,True,British Shorthair
+hf_680419533,known,British Shorthair,False,
+hf_677271816,known,British Shorthair,False,
+hf_680398657,known,British Shorthair,False,
+hf_676370808,known,British Shorthair,True,British Shorthair
+hf_727554614,unknown_breed,Exotic Shorthair,False,
+hf_727569478,unknown_breed,Exotic Shorthair,False,
+hf_725462641,unknown_breed,Exotic Shorthair,False,
+hf_725731955,unknown_breed,Exotic Shorthair,False,
+hf_726948332,unknown_breed,Exotic Shorthair,False,
+hf_725759070,unknown_breed,Exotic Shorthair,False,
+hf_726760239,unknown_breed,Exotic Shorthair,False,
+hf_726899918,unknown_breed,Exotic Shorthair,False,
+hf_728068946,unknown_breed,Exotic Shorthair,False,
+hf_726890955,unknown_breed,Exotic Shorthair,False,
+hf_818035729,known,Maine Coon,False,
+hf_819251933,known,Maine Coon,True,Maine Coon
+hf_817658457,known,Maine Coon,True,Maine Coon
+hf_817842779,known,Maine Coon,True,Maine Coon
+hf_818995500,known,Maine Coon,True,Maine Coon
+hf_817608901,known,Maine Coon,True,Maine Coon
+hf_819034859,known,Maine Coon,False,
+hf_817890792,known,Maine Coon,True,Maine Coon
+hf_818898414,known,Maine Coon,True,Maine Coon
+hf_818279121,known,Maine Coon,True,Maine Coon
+hf_930150923,unknown_breed,Munchkin,False,
+hf_929544469,unknown_breed,Munchkin,False,
+hf_926379191,unknown_breed,Munchkin,False,
+hf_927296146,unknown_breed,Munchkin,False,
+hf_928186376,unknown_breed,Munchkin,False,
+hf_929561622,unknown_breed,Munchkin,False,
+hf_930466212,unknown_breed,Munchkin,False,
+hf_927084468,unknown_breed,Munchkin,False,
+hf_926463983,unknown_breed,Munchkin,False,
+hf_927674634,unknown_breed,Munchkin,False,
+hf_969552330,known,Persian,True,Persian
+hf_968755151,known,Persian,True,Persian
+hf_969852991,known,Persian,False,
+hf_973939999,known,Persian,False,
+hf_969799747,known,Persian,False,
+hf_974257427,known,Persian,True,Persian
+hf_973853805,known,Persian,True,Persian
+hf_968908070,known,Persian,False,
+hf_973072996,known,Persian,True,Maine Coon
+hf_967632776,known,Persian,True,Maine Coon
+hf_1027348011,known,Ragdoll,False,
+hf_1030864439,known,Ragdoll,True,Ragdoll
+hf_1027370765,known,Ragdoll,True,Ragdoll
+hf_1027625510,known,Ragdoll,True,Ragdoll
+hf_1031065623,known,Ragdoll,True,Ragdoll
+hf_1030939116,known,Ragdoll,True,Ragdoll
+hf_1029961068,known,Ragdoll,True,Birman
+hf_1029643502,known,Ragdoll,True,Ragdoll
+hf_1027540273,known,Ragdoll,True,Ragdoll
+hf_1031513987,known,Ragdoll,True,Ragdoll
+hf_1066616992,known,Russian Blue,True,Russian Blue
+hf_1067406448,known,Russian Blue,True,Russian Blue
+hf_1065624076,known,Russian Blue,True,Russian Blue
+hf_1066303069,known,Russian Blue,True,Russian Blue
+hf_1067172249,known,Russian Blue,True,Russian Blue
+hf_1066635287,known,Russian Blue,True,Russian Blue
+hf_1065793383,known,Russian Blue,True,Russian Blue
+hf_1066518854,known,Russian Blue,True,Russian Blue
+hf_1066265123,known,Russian Blue,True,British Shorthair
+hf_1065950641,known,Russian Blue,True,Russian Blue
+hf_1144247342,unknown_breed,Scottish Fold,False,
+hf_1143271558,unknown_breed,Scottish Fold,False,
+hf_1143240453,unknown_breed,Scottish Fold,False,
+hf_1143523908,unknown_breed,Scottish Fold,False,
+hf_1143496339,unknown_breed,Scottish Fold,False,
+hf_1143457027,unknown_breed,Scottish Fold,False,
+hf_1143315197,unknown_breed,Scottish Fold,False,
+hf_1143380166,unknown_breed,Scottish Fold,False,
+hf_1143449787,unknown_breed,Scottish Fold,False,
+hf_1144271902,unknown_breed,Scottish Fold,False,
+hf_1171472473,known,Siamese,False,
+hf_1172171033,known,Siamese,True,Siamese
+hf_1171177991,known,Siamese,True,Siamese
+hf_1172833808,known,Siamese,False,
+hf_1172785393,known,Siamese,True,Birman
+hf_1172643270,known,Siamese,True,Siamese
+hf_1171355315,known,Siamese,True,Siamese
+hf_1172184934,known,Siamese,True,Ragdoll
+hf_1171126752,known,Siamese,True,Siamese
+hf_1170514635,known,Siamese,False,
+hf_1320322889,unknown_breed,Siberian,False,
+hf_1320367209,unknown_breed,Siberian,False,
+hf_1323633717,unknown_breed,Siberian,False,
+hf_1324658918,unknown_breed,Siberian,False,
+hf_1323359730,unknown_breed,Siberian,False,
+hf_1320677546,unknown_breed,Siberian,False,
+hf_1320242750,unknown_breed,Siberian,True,Ragdoll
+hf_1323322637,unknown_breed,Siberian,False,
+hf_1329458464,unknown_breed,Siberian,True,Maine Coon
+hf_1328479738,unknown_breed,Siberian,False,
+hf_1572809365,known,Sphynx,True,Sphynx
+hf_1573337303,known,Sphynx,True,Sphynx
+hf_1573389395,known,Sphynx,True,Sphynx
+hf_1572986084,known,Sphynx,True,Sphynx
+hf_1573022302,known,Sphynx,True,Sphynx
+hf_1572970828,known,Sphynx,False,
+hf_1572066464,known,Sphynx,True,Sphynx
+hf_1573435887,known,Sphynx,True,Sphynx
+hf_1571746737,known,Sphynx,True,Sphynx
+hf_1571693033,known,Sphynx,True,Sphynx
+hf_1648260316,unknown_breed,Turkish Angora,False,
+hf_1647167923,unknown_breed,Turkish Angora,False,
+hf_1648631555,unknown_breed,Turkish Angora,False,
+hf_1648560538,unknown_breed,Turkish Angora,False,
+hf_1648355816,unknown_breed,Turkish Angora,False,
+hf_1647731090,unknown_breed,Turkish Angora,False,
+hf_1648030216,unknown_breed,Turkish Angora,True,Maine Coon
+hf_1646241769,unknown_breed,Turkish Angora,False,
+hf_1648753493,unknown_breed,Turkish Angora,False,
+hf_1646557139,unknown_breed,Turkish Angora,False,
