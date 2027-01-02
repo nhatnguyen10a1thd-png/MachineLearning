@@ -1,0 +1,4 @@
+﻿tier,n,n_breeds,v59_reject,v3_reject,v3_reject_rate
+T1_seen_in_v3_fit,160,5,127,150,0.9375
+T2_unseen_in_clip_labels,25,5,24,20,0.8
+T3_unseen_not_in_clip_labels,16,5,12,13,0.8125

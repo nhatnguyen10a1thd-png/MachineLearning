@@ -1,0 +1,1250 @@
+﻿image_id,source,scope_true,breed_true,status,acceptance_score,breed_pred,breed_pred_raw,ear_shape_true,ear_shape_pred,coat_length_true,coat_length_pred,white_patch_true,white_patch_pred
+Abyssinian_103,Oxford-IIIT Pet,known,Abyssinian,accepted,3.138508,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_116,Oxford-IIIT Pet,known,Abyssinian,accepted,3.109005,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_119,Oxford-IIIT Pet,known,Abyssinian,accepted,4.62382,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_133,Oxford-IIIT Pet,known,Abyssinian,accepted,1.221361,Abyssinian,Abyssinian,upright,upright,short,short,no,no
+Abyssinian_137,Oxford-IIIT Pet,known,Abyssinian,accepted,0.799353,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_138,Oxford-IIIT Pet,known,Abyssinian,accepted,2.442457,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_140,Oxford-IIIT Pet,known,Abyssinian,accepted,3.522277,Abyssinian,Abyssinian,,upright,,short,,unclear
+Abyssinian_142,Oxford-IIIT Pet,known,Abyssinian,accepted,4.210979,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_145,Oxford-IIIT Pet,known,Abyssinian,accepted,5.818384,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_146,Oxford-IIIT Pet,known,Abyssinian,accepted,1.626096,Abyssinian,Abyssinian,,upright,,short,,unclear
+Abyssinian_151,Oxford-IIIT Pet,known,Abyssinian,accepted,2.62631,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_153,Oxford-IIIT Pet,known,Abyssinian,rejected,0.4339,,Abyssinian,,,,,,
+Abyssinian_157,Oxford-IIIT Pet,known,Abyssinian,accepted,4.420969,Abyssinian,Abyssinian,,upright,,short,,unclear
+Abyssinian_158,Oxford-IIIT Pet,known,Abyssinian,accepted,2.260368,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_165,Oxford-IIIT Pet,known,Abyssinian,accepted,4.763697,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_182,Oxford-IIIT Pet,known,Abyssinian,accepted,0.995131,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_183,Oxford-IIIT Pet,known,Abyssinian,accepted,3.040361,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_2,Oxford-IIIT Pet,known,Abyssinian,accepted,2.306006,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_215,Oxford-IIIT Pet,known,Abyssinian,accepted,0.332541,Ragdoll,Ragdoll,,upright,,long,,yes
+Abyssinian_22,Oxford-IIIT Pet,known,Abyssinian,accepted,5.096349,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_43,Oxford-IIIT Pet,known,Abyssinian,accepted,3.167692,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_45,Oxford-IIIT Pet,known,Abyssinian,accepted,4.168659,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_5,Oxford-IIIT Pet,known,Abyssinian,accepted,3.474866,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_57,Oxford-IIIT Pet,known,Abyssinian,accepted,0.839416,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_62,Oxford-IIIT Pet,known,Abyssinian,accepted,5.548297,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_79,Oxford-IIIT Pet,known,Abyssinian,accepted,0.837092,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_84,Oxford-IIIT Pet,known,Abyssinian,accepted,3.145786,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_87,Oxford-IIIT Pet,known,Abyssinian,accepted,2.57706,Abyssinian,Abyssinian,,upright,,short,,no
+Abyssinian_99,Oxford-IIIT Pet,known,Abyssinian,accepted,5.320348,Abyssinian,Abyssinian,,upright,,short,,no
+Bengal_103,Oxford-IIIT Pet,known,Bengal,accepted,2.453907,Bengal,Bengal,,upright,,short,,no
+Bengal_128,Oxford-IIIT Pet,known,Bengal,accepted,1.6406,Bengal,Bengal,,upright,,short,,no
+Bengal_133,Oxford-IIIT Pet,known,Bengal,rejected,-0.417645,,Bengal,,,,,,
+Bengal_137,Oxford-IIIT Pet,known,Bengal,accepted,3.061086,Bengal,Bengal,,upright,,short,,no
+Bengal_138,Oxford-IIIT Pet,known,Bengal,accepted,2.38893,Bengal,Bengal,,upright,,short,,no
+Bengal_149,Oxford-IIIT Pet,known,Bengal,accepted,1.39411,Bengal,Bengal,upright,upright,short,short,yes,unclear
+Bengal_158,Oxford-IIIT Pet,known,Bengal,accepted,1.248931,Bengal,Bengal,,upright,,long,,unclear
+Bengal_160,Oxford-IIIT Pet,known,Bengal,accepted,1.601601,Bengal,Bengal,,upright,,short,,no
+Bengal_161,Oxford-IIIT Pet,known,Bengal,accepted,3.786449,Bengal,Bengal,,upright,,short,,no
+Bengal_165,Oxford-IIIT Pet,known,Bengal,rejected,0.179205,,Bengal,,,,,,
+Bengal_173,Oxford-IIIT Pet,known,Bengal,accepted,3.002684,Bengal,Bengal,,upright,,short,,no
+Bengal_180,Oxford-IIIT Pet,known,Bengal,accepted,3.171109,Bengal,Bengal,,upright,,short,,no
+Bengal_188,Oxford-IIIT Pet,known,Bengal,accepted,3.755199,Bengal,Bengal,,upright,,short,,no
+Bengal_191,Oxford-IIIT Pet,known,Bengal,accepted,4.743031,Bengal,Bengal,,upright,,short,,no
+Bengal_192,Oxford-IIIT Pet,known,Bengal,accepted,2.625066,Bengal,Bengal,,upright,,short,,no
+Bengal_193,Oxford-IIIT Pet,known,Bengal,accepted,3.54973,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Bengal_200,Oxford-IIIT Pet,known,Bengal,accepted,4.410548,Bengal,Bengal,,upright,,short,,no
+Bengal_35,Oxford-IIIT Pet,known,Bengal,accepted,3.798669,Bengal,Bengal,,upright,,short,,no
+Bengal_4,Oxford-IIIT Pet,known,Bengal,accepted,5.359044,Bengal,Bengal,,upright,,short,,no
+Bengal_50,Oxford-IIIT Pet,known,Bengal,accepted,1.379408,Bengal,Bengal,,upright,,short,,no
+Bengal_57,Oxford-IIIT Pet,known,Bengal,accepted,6.835467,Bengal,Bengal,,upright,,short,,no
+Bengal_62,Oxford-IIIT Pet,known,Bengal,accepted,4.023459,Bengal,Bengal,,upright,,short,,no
+Bengal_65,Oxford-IIIT Pet,known,Bengal,accepted,5.093587,Bengal,Bengal,,upright,,short,,no
+Bengal_74,Oxford-IIIT Pet,known,Bengal,accepted,2.023223,Bengal,Bengal,,upright,,short,,no
+Bengal_75,Oxford-IIIT Pet,known,Bengal,accepted,2.566574,Bengal,Bengal,,upright,,short,,no
+Bengal_77,Oxford-IIIT Pet,known,Bengal,accepted,2.196503,Bengal,Bengal,,upright,,short,,no
+Bengal_84,Oxford-IIIT Pet,known,Bengal,accepted,3.873302,Bengal,Bengal,,upright,,short,,unclear
+Bengal_86,Oxford-IIIT Pet,known,Bengal,accepted,2.826992,Bengal,Bengal,,upright,,short,,no
+Bengal_89,Oxford-IIIT Pet,known,Bengal,accepted,3.025936,Bengal,Bengal,,upright,,short,,no
+Bengal_9,Oxford-IIIT Pet,known,Bengal,accepted,4.258904,Abyssinian,Abyssinian,,upright,,short,,unclear
+Birman_1,Oxford-IIIT Pet,known,Birman,accepted,3.387398,Ragdoll,Ragdoll,,upright,,long,,unclear
+Birman_107,Oxford-IIIT Pet,known,Birman,accepted,2.506958,Birman,Birman,,upright,,long,,unclear
+Birman_109,Oxford-IIIT Pet,known,Birman,accepted,3.557634,Birman,Birman,,upright,,long,,unclear
+Birman_116,Oxford-IIIT Pet,known,Birman,accepted,3.682284,Birman,Birman,,upright,,long,,unclear
+Birman_147,Oxford-IIIT Pet,known,Birman,accepted,2.828378,Birman,Birman,,upright,,long,,no
+Birman_149,Oxford-IIIT Pet,known,Birman,accepted,3.563499,Birman,Birman,,upright,,long,,unclear
+Birman_151,Oxford-IIIT Pet,known,Birman,accepted,4.231818,Birman,Birman,,upright,,long,,unclear
+Birman_152,Oxford-IIIT Pet,known,Birman,accepted,3.338345,Birman,Birman,,upright,,long,,unclear
+Birman_155,Oxford-IIIT Pet,known,Birman,accepted,4.3401,Birman,Birman,,upright,,long,,unclear
+Birman_16,Oxford-IIIT Pet,known,Birman,accepted,3.748821,Birman,Birman,,upright,,long,,unclear
+Birman_160,Oxford-IIIT Pet,known,Birman,accepted,2.425738,Birman,Birman,,upright,,long,,unclear
+Birman_162,Oxford-IIIT Pet,known,Birman,accepted,4.241722,Birman,Birman,,upright,,long,,unclear
+Birman_164,Oxford-IIIT Pet,known,Birman,accepted,4.649071,Birman,Birman,,upright,,long,,unclear
+Birman_174,Oxford-IIIT Pet,known,Birman,accepted,5.337779,Birman,Birman,,upright,,long,,unclear
+Birman_176,Oxford-IIIT Pet,known,Birman,accepted,2.742389,Birman,Birman,upright,upright,short,long,no,unclear
+Birman_185,Oxford-IIIT Pet,known,Birman,accepted,6.187941,Birman,Birman,,upright,,long,,yes
+Birman_20,Oxford-IIIT Pet,known,Birman,accepted,3.588679,Birman,Birman,,upright,,long,,unclear
+Birman_39,Oxford-IIIT Pet,known,Birman,accepted,5.905019,Birman,Birman,,upright,,long,,unclear
+Birman_46,Oxford-IIIT Pet,known,Birman,accepted,4.476708,Birman,Birman,,upright,,long,,unclear
+Birman_54,Oxford-IIIT Pet,known,Birman,accepted,4.671654,Birman,Birman,,upright,,long,,unclear
+Birman_57,Oxford-IIIT Pet,known,Birman,accepted,2.332089,Birman,Birman,,upright,,long,,unclear
+Birman_63,Oxford-IIIT Pet,known,Birman,accepted,2.071844,Birman,Birman,,upright,,long,,unclear
+Birman_66,Oxford-IIIT Pet,known,Birman,accepted,1.541777,Birman,Birman,,upright,,long,,unclear
+Birman_67,Oxford-IIIT Pet,known,Birman,accepted,4.919465,Birman,Birman,,upright,,long,,unclear
+Birman_76,Oxford-IIIT Pet,known,Birman,accepted,3.8013,Birman,Birman,,upright,,long,,unclear
+Birman_83,Oxford-IIIT Pet,known,Birman,accepted,4.332728,Birman,Birman,,upright,,long,,unclear
+Birman_89,Oxford-IIIT Pet,known,Birman,accepted,2.660654,Birman,Birman,,upright,,long,,no
+Birman_9,Oxford-IIIT Pet,known,Birman,accepted,2.691645,Birman,Birman,,upright,,long,,unclear
+Birman_94,Oxford-IIIT Pet,known,Birman,accepted,0.974589,Ragdoll,Ragdoll,upright,upright,short,short,yes,unclear
+Birman_96,Oxford-IIIT Pet,known,Birman,accepted,1.984633,Birman,Birman,,upright,,long,,unclear
+Bombay_105,Oxford-IIIT Pet,known,Bombay,accepted,4.961586,Bombay,Bombay,,upright,,short,,no
+Bombay_107,Oxford-IIIT Pet,known,Bombay,accepted,5.853999,Bombay,Bombay,,upright,,short,,no
+Bombay_109,Oxford-IIIT Pet,known,Bombay,accepted,6.281615,Bombay,Bombay,,upright,,short,,no
+Bombay_110,Oxford-IIIT Pet,known,Bombay,accepted,5.385703,Bombay,Bombay,upright,upright,short,short,no,no
+Bombay_112,Oxford-IIIT Pet,known,Bombay,accepted,4.346991,Bombay,Bombay,,upright,,short,,no
+Bombay_115,Oxford-IIIT Pet,known,Bombay,accepted,4.12192,Bombay,Bombay,,upright,,short,,no
+Bombay_117,Oxford-IIIT Pet,known,Bombay,accepted,5.102022,Bombay,Bombay,,upright,,short,,no
+Bombay_122,Oxford-IIIT Pet,known,Bombay,accepted,3.33689,Bombay,Bombay,,upright,,short,,no
+Bombay_125,Oxford-IIIT Pet,known,Bombay,accepted,5.545201,Bombay,Bombay,,upright,,short,,no
+Bombay_131,Oxford-IIIT Pet,known,Bombay,accepted,4.869583,Bombay,Bombay,,upright,,short,,no
+Bombay_132,Oxford-IIIT Pet,known,Bombay,accepted,4.69802,Bombay,Bombay,,upright,,short,,no
+Bombay_16,Oxford-IIIT Pet,known,Bombay,accepted,4.887167,Bombay,Bombay,,upright,,short,,no
+Bombay_164,Oxford-IIIT Pet,known,Bombay,accepted,5.899375,Bombay,Bombay,,upright,,short,,no
+Bombay_178,Oxford-IIIT Pet,known,Bombay,accepted,5.140479,Bombay,Bombay,,upright,,short,,no
+Bombay_188,Oxford-IIIT Pet,known,Bombay,accepted,5.310366,Bombay,Bombay,,upright,,short,,no
+Bombay_19,Oxford-IIIT Pet,known,Bombay,accepted,5.423334,Bombay,Bombay,,upright,,short,,no
+Bombay_191,Oxford-IIIT Pet,known,Bombay,accepted,4.170987,Bombay,Bombay,,upright,,short,,no
+Bombay_198,Oxford-IIIT Pet,known,Bombay,accepted,6.25552,Bombay,Bombay,,upright,,short,,no
+Bombay_215,Oxford-IIIT Pet,known,Bombay,accepted,3.482927,Bombay,Bombay,,upright,,short,,no
+Bombay_24,Oxford-IIIT Pet,known,Bombay,accepted,5.244526,Bombay,Bombay,,upright,,short,,no
+Bombay_25,Oxford-IIIT Pet,known,Bombay,accepted,2.673431,Bombay,Bombay,,upright,,short,,no
+Bombay_33,Oxford-IIIT Pet,known,Bombay,accepted,2.346168,Bombay,Bombay,,upright,,short,,no
+Bombay_40,Oxford-IIIT Pet,known,Bombay,accepted,6.536302,Bombay,Bombay,,upright,,short,,no
+Bombay_41,Oxford-IIIT Pet,known,Bombay,accepted,5.256206,Bombay,Bombay,,upright,,short,,no
+Bombay_42,Oxford-IIIT Pet,known,Bombay,accepted,5.675865,Bombay,Bombay,,upright,,short,,no
+Bombay_5,Oxford-IIIT Pet,known,Bombay,accepted,4.393677,Bombay,Bombay,upright,upright,short,short,no,no
+Bombay_72,Oxford-IIIT Pet,known,Bombay,accepted,4.832989,Bombay,Bombay,,upright,,short,,no
+Bombay_87,Oxford-IIIT Pet,known,Bombay,accepted,6.052952,Bombay,Bombay,,upright,,short,,no
+British_Shorthair_114,Oxford-IIIT Pet,known,British Shorthair,accepted,4.931052,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_116,Oxford-IIIT Pet,known,British Shorthair,accepted,0.482635,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_117,Oxford-IIIT Pet,known,British Shorthair,accepted,3.788427,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_134,Oxford-IIIT Pet,known,British Shorthair,accepted,3.443602,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_157,Oxford-IIIT Pet,known,British Shorthair,accepted,2.161688,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_164,Oxford-IIIT Pet,known,British Shorthair,accepted,5.961372,British Shorthair,British Shorthair,upright,upright,short,short,no,no
+British_Shorthair_170,Oxford-IIIT Pet,known,British Shorthair,accepted,3.344213,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_175,Oxford-IIIT Pet,known,British Shorthair,accepted,2.415321,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_188,Oxford-IIIT Pet,known,British Shorthair,accepted,3.587388,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_193,Oxford-IIIT Pet,known,British Shorthair,accepted,2.967855,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_197,Oxford-IIIT Pet,known,British Shorthair,accepted,2.932427,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_199,Oxford-IIIT Pet,known,British Shorthair,accepted,0.840676,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_201,Oxford-IIIT Pet,known,British Shorthair,accepted,1.377589,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_210,Oxford-IIIT Pet,known,British Shorthair,accepted,2.986967,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_218,Oxford-IIIT Pet,known,British Shorthair,accepted,2.781918,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_223,Oxford-IIIT Pet,known,British Shorthair,accepted,2.319267,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_25,Oxford-IIIT Pet,known,British Shorthair,accepted,3.587709,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_26,Oxford-IIIT Pet,known,British Shorthair,accepted,2.595259,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_275,Oxford-IIIT Pet,known,British Shorthair,accepted,1.199632,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_277,Oxford-IIIT Pet,known,British Shorthair,accepted,1.056502,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_29,Oxford-IIIT Pet,known,British Shorthair,accepted,3.806926,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_3,Oxford-IIIT Pet,known,British Shorthair,accepted,2.848345,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_37,Oxford-IIIT Pet,known,British Shorthair,accepted,2.495782,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_53,Oxford-IIIT Pet,known,British Shorthair,accepted,2.298733,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_54,Oxford-IIIT Pet,known,British Shorthair,accepted,1.891037,Ragdoll,Ragdoll,upright,upright,long,long,no,unclear
+British_Shorthair_72,Oxford-IIIT Pet,known,British Shorthair,accepted,4.323894,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_77,Oxford-IIIT Pet,known,British Shorthair,accepted,3.613095,British Shorthair,British Shorthair,,upright,,long,,no
+British_Shorthair_84,Oxford-IIIT Pet,known,British Shorthair,accepted,4.050234,British Shorthair,British Shorthair,,upright,,short,,no
+British_Shorthair_87,Oxford-IIIT Pet,known,British Shorthair,accepted,5.025803,British Shorthair,British Shorthair,,upright,,long,,no
+British_Shorthair_88,Oxford-IIIT Pet,known,British Shorthair,accepted,4.619907,British Shorthair,British Shorthair,,upright,,short,,no
+Egyptian_Mau_10,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.996804,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_107,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.478978,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_115,Oxford-IIIT Pet,known,Egyptian Mau,accepted,1.701376,Egyptian Mau,Egyptian Mau,upright,upright,short,short,unclear,no
+Egyptian_Mau_132,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.123854,Russian Blue,Russian Blue,,upright,,short,,no
+Egyptian_Mau_133,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.023708,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_134,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.19895,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_153,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.318109,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_157,Oxford-IIIT Pet,known,Egyptian Mau,accepted,1.666459,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_175,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.159915,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_184,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.378461,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_197,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.722264,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_20,Oxford-IIIT Pet,known,Egyptian Mau,accepted,1.220103,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_201,Oxford-IIIT Pet,known,Egyptian Mau,accepted,3.808677,Russian Blue,Russian Blue,,upright,,short,,no
+Egyptian_Mau_204,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.430259,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_26,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.394182,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_35,Oxford-IIIT Pet,known,Egyptian Mau,accepted,0.659891,Bengal,Bengal,,upright,,short,,no
+Egyptian_Mau_4,Oxford-IIIT Pet,known,Egyptian Mau,rejected,-0.39902,,Bengal,,,,,,
+Egyptian_Mau_40,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.943205,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_44,Oxford-IIIT Pet,known,Egyptian Mau,accepted,3.720125,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_46,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.453467,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_52,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.629881,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_62,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.407171,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_77,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.290695,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_8,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.844049,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_80,Oxford-IIIT Pet,known,Egyptian Mau,accepted,5.948381,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Egyptian_Mau_85,Oxford-IIIT Pet,known,Egyptian Mau,accepted,2.165436,Bengal,Bengal,,upright,,short,,no
+Egyptian_Mau_98,Oxford-IIIT Pet,known,Egyptian Mau,accepted,4.016499,Egyptian Mau,Egyptian Mau,,upright,,short,,no
+Maine_Coon_102,Oxford-IIIT Pet,known,Maine Coon,accepted,1.332885,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_103,Oxford-IIIT Pet,known,Maine Coon,accepted,3.712226,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_109,Oxford-IIIT Pet,known,Maine Coon,rejected,-0.696735,,Maine Coon,,,,,,
+Maine_Coon_127,Oxford-IIIT Pet,known,Maine Coon,accepted,2.393978,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_128,Oxford-IIIT Pet,known,Maine Coon,accepted,2.71139,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_131,Oxford-IIIT Pet,known,Maine Coon,accepted,3.082151,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_132,Oxford-IIIT Pet,known,Maine Coon,accepted,2.336251,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_145,Oxford-IIIT Pet,known,Maine Coon,accepted,1.244214,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_153,Oxford-IIIT Pet,known,Maine Coon,accepted,2.881436,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_159,Oxford-IIIT Pet,known,Maine Coon,accepted,6.015651,Maine Coon,Maine Coon,upright,upright,long,long,no,unclear
+Maine_Coon_162,Oxford-IIIT Pet,known,Maine Coon,rejected,0.100375,,Maine Coon,,,,,,
+Maine_Coon_164,Oxford-IIIT Pet,known,Maine Coon,accepted,4.1375,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_169,Oxford-IIIT Pet,known,Maine Coon,accepted,1.165148,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_171,Oxford-IIIT Pet,known,Maine Coon,accepted,5.788725,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_180,Oxford-IIIT Pet,known,Maine Coon,rejected,0.084165,,Maine Coon,,,,,,
+Maine_Coon_196,Oxford-IIIT Pet,known,Maine Coon,accepted,1.378727,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_204,Oxford-IIIT Pet,known,Maine Coon,accepted,4.682394,Maine Coon,Maine Coon,,upright,,long,,no
+Maine_Coon_206,Oxford-IIIT Pet,known,Maine Coon,accepted,0.496866,Maine Coon,Maine Coon,upright,upright,long,long,yes,yes
+Maine_Coon_227,Oxford-IIIT Pet,known,Maine Coon,accepted,3.761296,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_23,Oxford-IIIT Pet,known,Maine Coon,accepted,4.666564,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_242,Oxford-IIIT Pet,known,Maine Coon,accepted,3.441275,Bengal,Bengal,,upright,,short,,no
+Maine_Coon_246,Oxford-IIIT Pet,known,Maine Coon,rejected,0.038332,,Maine Coon,,,,,,
+Maine_Coon_247,Oxford-IIIT Pet,known,Maine Coon,accepted,0.996277,Maine Coon,Maine Coon,,upright,,long,,no
+Maine_Coon_264,Oxford-IIIT Pet,known,Maine Coon,accepted,4.974941,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_271,Oxford-IIIT Pet,known,Maine Coon,rejected,-2.18426,,Maine Coon,,,,,,
+Maine_Coon_37,Oxford-IIIT Pet,known,Maine Coon,accepted,2.961021,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_39,Oxford-IIIT Pet,known,Maine Coon,accepted,2.766194,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_60,Oxford-IIIT Pet,known,Maine Coon,accepted,1.549888,Maine Coon,Maine Coon,,upright,,long,,yes
+Maine_Coon_63,Oxford-IIIT Pet,known,Maine Coon,accepted,0.783375,Maine Coon,Maine Coon,,upright,,long,,unclear
+Maine_Coon_91,Oxford-IIIT Pet,known,Maine Coon,accepted,3.514033,Maine Coon,Maine Coon,,upright,,long,,unclear
+Persian_100,Oxford-IIIT Pet,known,Persian,accepted,2.188239,Persian,Persian,,upright,,long,,no
+Persian_132,Oxford-IIIT Pet,known,Persian,accepted,0.920502,Persian,Persian,,upright,,long,,no
+Persian_143,Oxford-IIIT Pet,known,Persian,accepted,1.109659,Ragdoll,Ragdoll,,upright,,long,,yes
+Persian_144,Oxford-IIIT Pet,known,Persian,accepted,2.151236,Ragdoll,Ragdoll,,upright,,long,,unclear
+Persian_156,Oxford-IIIT Pet,known,Persian,accepted,1.654065,Persian,Persian,,upright,,long,,no
+Persian_163,Oxford-IIIT Pet,known,Persian,accepted,4.005265,Persian,Persian,,upright,,long,,no
+Persian_168,Oxford-IIIT Pet,known,Persian,accepted,2.664569,Persian,Persian,,upright,,long,,no
+Persian_171,Oxford-IIIT Pet,known,Persian,accepted,2.770816,Persian,Persian,,upright,,long,,no
+Persian_173,Oxford-IIIT Pet,known,Persian,accepted,0.805945,Persian,Persian,upright,upright,long,long,no,no
+Persian_174,Oxford-IIIT Pet,known,Persian,accepted,4.091314,Persian,Persian,,upright,,long,,no
+Persian_194,Oxford-IIIT Pet,known,Persian,accepted,3.371658,Persian,Persian,,upright,,long,,no
+Persian_200,Oxford-IIIT Pet,known,Persian,accepted,3.101241,Persian,Persian,,upright,,long,,unclear
+Persian_201,Oxford-IIIT Pet,known,Persian,accepted,4.380513,Persian,Persian,,upright,,long,,no
+Persian_21,Oxford-IIIT Pet,known,Persian,accepted,1.508064,Persian,Persian,,upright,,long,,no
+Persian_233,Oxford-IIIT Pet,known,Persian,accepted,3.766877,Persian,Persian,,upright,,long,,no
+Persian_260,Oxford-IIIT Pet,known,Persian,accepted,2.772963,Persian,Persian,,upright,,long,,no
+Persian_266,Oxford-IIIT Pet,known,Persian,rejected,-1.97478,,Ragdoll,,,,,,
+Persian_267,Oxford-IIIT Pet,known,Persian,accepted,3.823823,Persian,Persian,,upright,,long,,no
+Persian_29,Oxford-IIIT Pet,known,Persian,accepted,2.381773,Persian,Persian,,upright,,long,,unclear
+Persian_4,Oxford-IIIT Pet,known,Persian,accepted,1.327631,Persian,Persian,,upright,,long,,no
+Persian_40,Oxford-IIIT Pet,known,Persian,accepted,3.372279,Persian,Persian,,upright,,long,,no
+Persian_41,Oxford-IIIT Pet,known,Persian,accepted,1.500791,Persian,Persian,,upright,,long,,no
+Persian_45,Oxford-IIIT Pet,known,Persian,accepted,2.130901,Persian,Persian,,upright,,long,,no
+Persian_56,Oxford-IIIT Pet,known,Persian,accepted,3.960999,Persian,Persian,,upright,,long,,no
+Persian_70,Oxford-IIIT Pet,known,Persian,accepted,3.295262,Persian,Persian,,upright,,long,,no
+Persian_72,Oxford-IIIT Pet,known,Persian,accepted,2.358234,Persian,Persian,,upright,,long,,no
+Persian_84,Oxford-IIIT Pet,known,Persian,accepted,1.983128,Persian,Persian,,upright,,long,,no
+Persian_88,Oxford-IIIT Pet,known,Persian,accepted,1.836779,Persian,Persian,,upright,,long,,no
+Persian_95,Oxford-IIIT Pet,known,Persian,accepted,2.952193,Persian,Persian,,upright,,long,,unclear
+Ragdoll_106,Oxford-IIIT Pet,known,Ragdoll,accepted,4.144868,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_111,Oxford-IIIT Pet,known,Ragdoll,accepted,4.801852,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_115,Oxford-IIIT Pet,known,Ragdoll,accepted,1.793267,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_116,Oxford-IIIT Pet,known,Ragdoll,accepted,2.603733,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_12,Oxford-IIIT Pet,known,Ragdoll,accepted,4.700845,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_125,Oxford-IIIT Pet,known,Ragdoll,rejected,-0.251998,,Ragdoll,,,,,,
+Ragdoll_140,Oxford-IIIT Pet,known,Ragdoll,accepted,3.405767,Birman,Birman,,upright,,long,,yes
+Ragdoll_141,Oxford-IIIT Pet,known,Ragdoll,accepted,4.438186,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_142,Oxford-IIIT Pet,known,Ragdoll,accepted,1.211988,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_151,Oxford-IIIT Pet,known,Ragdoll,accepted,2.260819,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_156,Oxford-IIIT Pet,known,Ragdoll,accepted,2.816398,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_162,Oxford-IIIT Pet,known,Ragdoll,accepted,2.12381,Ragdoll,Ragdoll,upright,upright,long,long,yes,yes
+Ragdoll_166,Oxford-IIIT Pet,known,Ragdoll,rejected,-0.662119,,Ragdoll,,,,,,
+Ragdoll_178,Oxford-IIIT Pet,known,Ragdoll,accepted,4.491554,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_181,Oxford-IIIT Pet,known,Ragdoll,accepted,3.96146,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_188,Oxford-IIIT Pet,known,Ragdoll,accepted,2.199021,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_191,Oxford-IIIT Pet,known,Ragdoll,accepted,3.397508,Ragdoll,Ragdoll,upright,upright,long,long,yes,yes
+Ragdoll_198,Oxford-IIIT Pet,known,Ragdoll,accepted,4.231657,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_199,Oxford-IIIT Pet,known,Ragdoll,accepted,4.63697,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_204,Oxford-IIIT Pet,known,Ragdoll,accepted,3.360355,Birman,Birman,,upright,,long,,unclear
+Ragdoll_252,Oxford-IIIT Pet,known,Ragdoll,accepted,3.308778,Birman,Birman,,upright,,long,,no
+Ragdoll_26,Oxford-IIIT Pet,known,Ragdoll,accepted,2.210948,Ragdoll,Ragdoll,,upright,,long,,no
+Ragdoll_5,Oxford-IIIT Pet,known,Ragdoll,accepted,2.450404,Ragdoll,Ragdoll,,upright,,unclear,,unclear
+Ragdoll_57,Oxford-IIIT Pet,known,Ragdoll,accepted,4.29564,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_58,Oxford-IIIT Pet,known,Ragdoll,accepted,5.849632,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_67,Oxford-IIIT Pet,known,Ragdoll,accepted,4.045612,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_74,Oxford-IIIT Pet,known,Ragdoll,accepted,2.68692,Ragdoll,Ragdoll,,upright,,long,,unclear
+Ragdoll_86,Oxford-IIIT Pet,known,Ragdoll,accepted,5.001399,Birman,Birman,,upright,,long,,yes
+Ragdoll_92,Oxford-IIIT Pet,known,Ragdoll,accepted,2.153517,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_96,Oxford-IIIT Pet,known,Ragdoll,accepted,2.749826,Ragdoll,Ragdoll,,upright,,long,,yes
+Ragdoll_97,Oxford-IIIT Pet,known,Ragdoll,accepted,2.691598,Ragdoll,Ragdoll,,upright,,long,,yes
+Russian_Blue_104,Oxford-IIIT Pet,known,Russian Blue,accepted,3.122151,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_108,Oxford-IIIT Pet,known,Russian Blue,accepted,2.304379,Russian Blue,Russian Blue,upright,upright,short,short,no,no
+Russian_Blue_114,Oxford-IIIT Pet,known,Russian Blue,accepted,4.35303,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_116,Oxford-IIIT Pet,known,Russian Blue,accepted,3.241042,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_13,Oxford-IIIT Pet,known,Russian Blue,accepted,3.215856,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_130,Oxford-IIIT Pet,known,Russian Blue,accepted,2.980889,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_131,Oxford-IIIT Pet,known,Russian Blue,accepted,2.3555,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_139,Oxford-IIIT Pet,known,Russian Blue,accepted,1.98796,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_150,Oxford-IIIT Pet,known,Russian Blue,accepted,3.764204,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_155,Oxford-IIIT Pet,known,Russian Blue,accepted,3.012342,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_172,Oxford-IIIT Pet,known,Russian Blue,accepted,3.679971,Russian Blue,Russian Blue,upright,upright,short,short,no,no
+Russian_Blue_177,Oxford-IIIT Pet,known,Russian Blue,accepted,4.041849,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_184,Oxford-IIIT Pet,known,Russian Blue,accepted,2.47889,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_193,Oxford-IIIT Pet,known,Russian Blue,accepted,2.864473,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_203,Oxford-IIIT Pet,known,Russian Blue,accepted,3.738517,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_207,Oxford-IIIT Pet,known,Russian Blue,accepted,4.693068,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_212,Oxford-IIIT Pet,known,Russian Blue,accepted,2.279267,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_216,Oxford-IIIT Pet,known,Russian Blue,accepted,4.038767,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_232,Oxford-IIIT Pet,known,Russian Blue,accepted,2.858679,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_239,Oxford-IIIT Pet,known,Russian Blue,accepted,2.925787,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_24,Oxford-IIIT Pet,known,Russian Blue,accepted,2.489472,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_43,Oxford-IIIT Pet,known,Russian Blue,accepted,3.307623,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_49,Oxford-IIIT Pet,known,Russian Blue,accepted,1.750338,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_62,Oxford-IIIT Pet,known,Russian Blue,accepted,3.94124,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_67,Oxford-IIIT Pet,known,Russian Blue,accepted,3.812632,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_75,Oxford-IIIT Pet,known,Russian Blue,accepted,3.098405,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_79,Oxford-IIIT Pet,known,Russian Blue,accepted,2.453369,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_80,Oxford-IIIT Pet,known,Russian Blue,accepted,3.823242,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_84,Oxford-IIIT Pet,known,Russian Blue,accepted,2.896744,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_86,Oxford-IIIT Pet,known,Russian Blue,accepted,2.513783,Russian Blue,Russian Blue,,upright,,short,,no
+Russian_Blue_89,Oxford-IIIT Pet,known,Russian Blue,accepted,3.660608,Russian Blue,Russian Blue,,upright,,short,,no
+Siamese_108,Oxford-IIIT Pet,known,Siamese,accepted,5.064921,Siamese,Siamese,,upright,,short,,no
+Siamese_115,Oxford-IIIT Pet,known,Siamese,accepted,3.412848,Siamese,Siamese,,upright,,short,,no
+Siamese_122,Oxford-IIIT Pet,known,Siamese,accepted,4.035095,Siamese,Siamese,,upright,,short,,no
+Siamese_130,Oxford-IIIT Pet,known,Siamese,accepted,4.523207,Siamese,Siamese,,upright,,short,,no
+Siamese_144,Oxford-IIIT Pet,known,Siamese,accepted,2.729685,Siamese,Siamese,upright,upright,short,short,no,no
+Siamese_153,Oxford-IIIT Pet,known,Siamese,accepted,4.253461,Siamese,Siamese,,upright,,short,,no
+Siamese_155,Oxford-IIIT Pet,known,Siamese,accepted,4.474554,Siamese,Siamese,,upright,,short,,no
+Siamese_160,Oxford-IIIT Pet,known,Siamese,accepted,5.339308,Siamese,Siamese,,upright,,short,,no
+Siamese_163,Oxford-IIIT Pet,known,Siamese,accepted,5.402142,Siamese,Siamese,,upright,,short,,no
+Siamese_167,Oxford-IIIT Pet,known,Siamese,accepted,5.161632,Siamese,Siamese,,upright,,short,,no
+Siamese_17,Oxford-IIIT Pet,known,Siamese,accepted,5.881287,Siamese,Siamese,,upright,,short,,no
+Siamese_179,Oxford-IIIT Pet,known,Siamese,accepted,2.615856,Siamese,Siamese,,upright,,short,,no
+Siamese_206,Oxford-IIIT Pet,known,Siamese,accepted,3.382994,Siamese,Siamese,,upright,,short,,no
+Siamese_210,Oxford-IIIT Pet,known,Siamese,accepted,4.598302,Siamese,Siamese,,upright,,short,,no
+Siamese_240,Oxford-IIIT Pet,known,Siamese,accepted,3.815036,Ragdoll,Ragdoll,,upright,,long,,unclear
+Siamese_247,Oxford-IIIT Pet,known,Siamese,accepted,5.119531,Siamese,Siamese,,upright,,short,,no
+Siamese_249,Oxford-IIIT Pet,known,Siamese,accepted,5.844552,Siamese,Siamese,,upright,,short,,no
+Siamese_25,Oxford-IIIT Pet,known,Siamese,accepted,4.771496,Siamese,Siamese,,upright,,short,,no
+Siamese_41,Oxford-IIIT Pet,known,Siamese,accepted,4.010737,Siamese,Siamese,upright,upright,short,short,no,no
+Siamese_49,Oxford-IIIT Pet,known,Siamese,accepted,3.836179,Siamese,Siamese,,upright,,short,,no
+Siamese_52,Oxford-IIIT Pet,known,Siamese,accepted,4.917101,Siamese,Siamese,,upright,,short,,no
+Siamese_57,Oxford-IIIT Pet,known,Siamese,accepted,4.025347,Birman,Birman,,upright,,long,,no
+Siamese_71,Oxford-IIIT Pet,known,Siamese,accepted,4.202091,Siamese,Siamese,,upright,,short,,no
+Siamese_72,Oxford-IIIT Pet,known,Siamese,accepted,4.304041,Siamese,Siamese,,upright,,short,,no
+Siamese_76,Oxford-IIIT Pet,known,Siamese,accepted,5.509733,Siamese,Siamese,,upright,,short,,no
+Siamese_81,Oxford-IIIT Pet,known,Siamese,accepted,3.487922,Siamese,Siamese,,upright,,short,,no
+Siamese_83,Oxford-IIIT Pet,known,Siamese,accepted,3.952671,Siamese,Siamese,,upright,,short,,no
+Siamese_87,Oxford-IIIT Pet,known,Siamese,accepted,5.267414,Siamese,Siamese,,upright,,short,,no
+Siamese_91,Oxford-IIIT Pet,known,Siamese,accepted,5.835245,Siamese,Siamese,,upright,,short,,no
+Siamese_93,Oxford-IIIT Pet,known,Siamese,accepted,4.918787,Siamese,Siamese,,upright,,short,,no
+Sphynx_102,Oxford-IIIT Pet,known,Sphynx,accepted,1.992675,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_105,Oxford-IIIT Pet,known,Sphynx,accepted,3.476283,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_111,Oxford-IIIT Pet,known,Sphynx,accepted,3.776713,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_116,Oxford-IIIT Pet,known,Sphynx,accepted,5.142413,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_119,Oxford-IIIT Pet,known,Sphynx,accepted,4.107439,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_12,Oxford-IIIT Pet,known,Sphynx,accepted,3.452447,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_122,Oxford-IIIT Pet,known,Sphynx,accepted,4.075326,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_127,Oxford-IIIT Pet,known,Sphynx,accepted,3.595732,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_137,Oxford-IIIT Pet,known,Sphynx,accepted,4.288504,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_141,Oxford-IIIT Pet,known,Sphynx,accepted,6.209748,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_143,Oxford-IIIT Pet,known,Sphynx,accepted,2.265317,Sphynx,Sphynx,upright,upright,unclear,short,unclear,unclear
+Sphynx_145,Oxford-IIIT Pet,known,Sphynx,accepted,3.749076,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_165,Oxford-IIIT Pet,known,Sphynx,accepted,3.51045,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_186,Oxford-IIIT Pet,known,Sphynx,accepted,1.129765,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_190,Oxford-IIIT Pet,known,Sphynx,accepted,4.958029,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_202,Oxford-IIIT Pet,known,Sphynx,accepted,2.302334,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_206,Oxford-IIIT Pet,known,Sphynx,accepted,2.788213,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_211,Oxford-IIIT Pet,known,Sphynx,accepted,2.427974,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_228,Oxford-IIIT Pet,known,Sphynx,accepted,3.197292,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_233,Oxford-IIIT Pet,known,Sphynx,accepted,2.725757,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_237,Oxford-IIIT Pet,known,Sphynx,accepted,2.406877,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_239,Oxford-IIIT Pet,known,Sphynx,accepted,2.461937,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_248,Oxford-IIIT Pet,known,Sphynx,accepted,3.650086,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_251,Oxford-IIIT Pet,known,Sphynx,rejected,0.152777,,Sphynx,,,,,,
+Sphynx_36,Oxford-IIIT Pet,known,Sphynx,accepted,2.997275,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_39,Oxford-IIIT Pet,known,Sphynx,accepted,3.433349,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_44,Oxford-IIIT Pet,known,Sphynx,accepted,3.047751,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_75,Oxford-IIIT Pet,known,Sphynx,accepted,1.850181,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_76,Oxford-IIIT Pet,known,Sphynx,accepted,4.015613,Sphynx,Sphynx,,upright,,short,,no
+Sphynx_77,Oxford-IIIT Pet,known,Sphynx,accepted,1.700781,Sphynx,Sphynx,,upright,,short,,no
+american_bulldog_100,Oxford-IIIT Pet,known,American Bulldog,accepted,0.511594,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+american_bulldog_104,Oxford-IIIT Pet,known,American Bulldog,accepted,0.57459,American Bulldog,American Bulldog,drooping,drooping,short,short,yes,yes
+american_bulldog_136,Oxford-IIIT Pet,known,American Bulldog,accepted,0.815965,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_138,Oxford-IIIT Pet,known,American Bulldog,accepted,0.875608,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_152,Oxford-IIIT Pet,known,American Bulldog,accepted,0.50485,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_158,Oxford-IIIT Pet,known,American Bulldog,accepted,0.562136,American Bulldog,American Bulldog,,drooping,,short,,unclear
+american_bulldog_180,Oxford-IIIT Pet,known,American Bulldog,accepted,0.803957,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_185,Oxford-IIIT Pet,known,American Bulldog,accepted,0.524679,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_192,Oxford-IIIT Pet,known,American Bulldog,accepted,0.741117,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_20,Oxford-IIIT Pet,known,American Bulldog,accepted,0.725789,American Bulldog,American Bulldog,,drooping,,short,,unclear
+american_bulldog_202,Oxford-IIIT Pet,known,American Bulldog,accepted,0.752057,American Bulldog,American Bulldog,,drooping,,short,,unclear
+american_bulldog_23,Oxford-IIIT Pet,known,American Bulldog,accepted,0.603563,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_40,Oxford-IIIT Pet,known,American Bulldog,accepted,0.83255,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_41,Oxford-IIIT Pet,known,American Bulldog,accepted,0.743719,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_43,Oxford-IIIT Pet,known,American Bulldog,accepted,0.784756,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_50,Oxford-IIIT Pet,known,American Bulldog,accepted,0.74183,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_51,Oxford-IIIT Pet,known,American Bulldog,accepted,0.66239,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_59,Oxford-IIIT Pet,known,American Bulldog,accepted,0.509468,American Bulldog,American Bulldog,,drooping,,short,,unclear
+american_bulldog_6,Oxford-IIIT Pet,known,American Bulldog,accepted,0.537757,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_65,Oxford-IIIT Pet,known,American Bulldog,accepted,0.554385,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_68,Oxford-IIIT Pet,known,American Bulldog,rejected,0.294346,,Saint Bernard,,,,,,
+american_bulldog_7,Oxford-IIIT Pet,known,American Bulldog,accepted,0.855216,American Bulldog,American Bulldog,,drooping,,short,,unclear
+american_bulldog_71,Oxford-IIIT Pet,known,American Bulldog,accepted,0.876537,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_73,Oxford-IIIT Pet,known,American Bulldog,accepted,0.618026,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_79,Oxford-IIIT Pet,known,American Bulldog,accepted,0.827263,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_8,Oxford-IIIT Pet,known,American Bulldog,accepted,0.397432,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_82,Oxford-IIIT Pet,known,American Bulldog,accepted,0.901949,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_9,Oxford-IIIT Pet,known,American Bulldog,accepted,0.944399,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_bulldog_93,Oxford-IIIT Pet,known,American Bulldog,accepted,1.028573,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_pit_bull_terrier_101,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.341046,,American Pit Bull Terrier,,,,,,
+american_pit_bull_terrier_143,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.50919,American Pit Bull Terrier,American Pit Bull Terrier,unclear,drooping,short,short,yes,yes
+american_pit_bull_terrier_144,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.278878,,American Pit Bull Terrier,,,,,,
+american_pit_bull_terrier_154,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.352323,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_158,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.179152,,American Pit Bull Terrier,,,,,,
+american_pit_bull_terrier_172,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.586316,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_181,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.62628,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_184,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.348294,,American Pit Bull Terrier,,,,,,
+american_pit_bull_terrier_188,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.241967,,American Pit Bull Terrier,,,,,,
+american_pit_bull_terrier_19,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.603628,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_193,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.695765,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_201,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.639178,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_28,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.778033,American Bulldog,American Bulldog,,drooping,,short,,yes
+american_pit_bull_terrier_33,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.387879,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_48,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.692948,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_50,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.491613,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_55,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.537172,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_57,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.583375,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_60,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.352035,Boxer,Boxer,,drooping,,short,,yes
+american_pit_bull_terrier_64,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.587874,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_7,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.671849,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_76,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.59104,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_77,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.630818,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_78,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.486372,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_81,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.614549,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_87,Oxford-IIIT Pet,known,American Pit Bull Terrier,rejected,0.147273,,Staffordshire Bull Terrier,,,,,,
+american_pit_bull_terrier_89,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.361856,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_90,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.613621,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+american_pit_bull_terrier_95,Oxford-IIIT Pet,known,American Pit Bull Terrier,accepted,0.596784,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+basset_hound_105,Oxford-IIIT Pet,known,Basset Hound,accepted,0.733637,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_115,Oxford-IIIT Pet,known,Basset Hound,accepted,0.940967,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_117,Oxford-IIIT Pet,known,Basset Hound,accepted,0.855037,Basset Hound,Basset Hound,drooping,drooping,short,short,yes,yes
+basset_hound_128,Oxford-IIIT Pet,known,Basset Hound,accepted,0.828295,Basset Hound,Basset Hound,drooping,drooping,short,short,yes,yes
+basset_hound_134,Oxford-IIIT Pet,known,Basset Hound,accepted,0.475548,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_137,Oxford-IIIT Pet,known,Basset Hound,rejected,0.314397,,Beagle,,,,,,
+basset_hound_141,Oxford-IIIT Pet,known,Basset Hound,accepted,0.524814,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_145,Oxford-IIIT Pet,known,Basset Hound,accepted,0.352139,Basset Hound,Basset Hound,,drooping,,unclear,,yes
+basset_hound_153,Oxford-IIIT Pet,known,Basset Hound,accepted,1.003723,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_155,Oxford-IIIT Pet,known,Basset Hound,accepted,0.914241,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_17,Oxford-IIIT Pet,known,Basset Hound,accepted,0.694011,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_179,Oxford-IIIT Pet,known,Basset Hound,accepted,0.960331,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_189,Oxford-IIIT Pet,known,Basset Hound,accepted,0.913218,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_19,Oxford-IIIT Pet,known,Basset Hound,accepted,0.99309,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_199,Oxford-IIIT Pet,known,Basset Hound,accepted,0.742812,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_28,Oxford-IIIT Pet,known,Basset Hound,accepted,0.798546,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_32,Oxford-IIIT Pet,known,Basset Hound,accepted,0.648804,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_37,Oxford-IIIT Pet,known,Basset Hound,accepted,1.001563,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_40,Oxford-IIIT Pet,known,Basset Hound,accepted,0.902399,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_41,Oxford-IIIT Pet,known,Basset Hound,accepted,0.44553,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_46,Oxford-IIIT Pet,known,Basset Hound,accepted,0.743758,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_48,Oxford-IIIT Pet,known,Basset Hound,accepted,0.600876,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_6,Oxford-IIIT Pet,known,Basset Hound,accepted,0.856646,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_61,Oxford-IIIT Pet,known,Basset Hound,accepted,0.875598,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_65,Oxford-IIIT Pet,known,Basset Hound,accepted,0.832162,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_67,Oxford-IIIT Pet,known,Basset Hound,accepted,0.831798,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_78,Oxford-IIIT Pet,known,Basset Hound,accepted,0.808556,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_82,Oxford-IIIT Pet,known,Basset Hound,accepted,0.905224,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_87,Oxford-IIIT Pet,known,Basset Hound,accepted,0.828749,Basset Hound,Basset Hound,,drooping,,short,,yes
+basset_hound_92,Oxford-IIIT Pet,known,Basset Hound,accepted,0.787015,Basset Hound,Basset Hound,,drooping,,short,,yes
+beagle_107,Oxford-IIIT Pet,known,Beagle,accepted,0.809376,Beagle,Beagle,,drooping,,short,,yes
+beagle_111,Oxford-IIIT Pet,known,Beagle,accepted,0.966322,Beagle,Beagle,,drooping,,short,,yes
+beagle_120,Oxford-IIIT Pet,known,Beagle,accepted,0.705522,Beagle,Beagle,,drooping,,short,,yes
+beagle_121,Oxford-IIIT Pet,known,Beagle,accepted,0.727299,Beagle,Beagle,drooping,drooping,short,short,yes,yes
+beagle_124,Oxford-IIIT Pet,known,Beagle,accepted,0.624613,Beagle,Beagle,,drooping,,short,,yes
+beagle_136,Oxford-IIIT Pet,known,Beagle,accepted,0.619264,Beagle,Beagle,,drooping,,short,,yes
+beagle_144,Oxford-IIIT Pet,known,Beagle,accepted,0.893315,Beagle,Beagle,,drooping,,short,,yes
+beagle_146,Oxford-IIIT Pet,known,Beagle,accepted,0.387219,Beagle,Beagle,,drooping,,short,,yes
+beagle_148,Oxford-IIIT Pet,known,Beagle,accepted,0.741705,Beagle,Beagle,,drooping,,short,,yes
+beagle_163,Oxford-IIIT Pet,known,Beagle,accepted,0.448642,Beagle,Beagle,,drooping,,short,,yes
+beagle_165,Oxford-IIIT Pet,known,Beagle,accepted,0.443149,Beagle,Beagle,,drooping,,short,,yes
+beagle_171,Oxford-IIIT Pet,known,Beagle,accepted,0.561584,Beagle,Beagle,,drooping,,short,,yes
+beagle_18,Oxford-IIIT Pet,known,Beagle,accepted,0.408475,Beagle,Beagle,,drooping,,short,,yes
+beagle_181,Oxford-IIIT Pet,known,Beagle,accepted,0.642675,Beagle,Beagle,,drooping,,short,,yes
+beagle_182,Oxford-IIIT Pet,known,Beagle,accepted,0.792831,Beagle,Beagle,,drooping,,short,,yes
+beagle_193,Oxford-IIIT Pet,known,Beagle,accepted,0.78684,Beagle,Beagle,,drooping,,short,,yes
+beagle_194,Oxford-IIIT Pet,known,Beagle,accepted,0.603615,Beagle,Beagle,,drooping,,short,,yes
+beagle_195,Oxford-IIIT Pet,known,Beagle,rejected,0.339737,,Beagle,,,,,,
+beagle_196,Oxford-IIIT Pet,known,Beagle,accepted,0.593113,Beagle,Beagle,,drooping,,short,,yes
+beagle_202,Oxford-IIIT Pet,known,Beagle,accepted,0.801573,Beagle,Beagle,drooping,drooping,short,short,yes,yes
+beagle_204,Oxford-IIIT Pet,known,Beagle,accepted,0.743386,Beagle,Beagle,,drooping,,short,,yes
+beagle_27,Oxford-IIIT Pet,known,Beagle,accepted,0.815101,Beagle,Beagle,,drooping,,short,,yes
+beagle_33,Oxford-IIIT Pet,known,Beagle,accepted,0.44415,Beagle,Beagle,,drooping,,short,,yes
+beagle_37,Oxford-IIIT Pet,known,Beagle,accepted,0.676076,Beagle,Beagle,,drooping,,short,,yes
+beagle_41,Oxford-IIIT Pet,known,Beagle,accepted,0.825522,Beagle,Beagle,,drooping,,short,,yes
+beagle_46,Oxford-IIIT Pet,known,Beagle,accepted,0.915925,Beagle,Beagle,,drooping,,short,,yes
+beagle_47,Oxford-IIIT Pet,known,Beagle,accepted,0.787753,Beagle,Beagle,,drooping,,short,,yes
+beagle_63,Oxford-IIIT Pet,known,Beagle,accepted,0.756035,Beagle,Beagle,,drooping,,short,,yes
+beagle_75,Oxford-IIIT Pet,known,Beagle,accepted,0.798992,Beagle,Beagle,,drooping,,short,,yes
+beagle_9,Oxford-IIIT Pet,known,Beagle,accepted,0.747618,Beagle,Beagle,,drooping,,short,,yes
+beagle_93,Oxford-IIIT Pet,known,Beagle,accepted,0.835546,Beagle,Beagle,,drooping,,short,,yes
+boxer_10,Oxford-IIIT Pet,known,Boxer,accepted,0.85771,Boxer,Boxer,,drooping,,short,,yes
+boxer_102,Oxford-IIIT Pet,known,Boxer,accepted,1.01107,Boxer,Boxer,,drooping,,short,,yes
+boxer_104,Oxford-IIIT Pet,known,Boxer,accepted,0.873823,Boxer,Boxer,,drooping,,short,,yes
+boxer_107,Oxford-IIIT Pet,known,Boxer,accepted,0.916964,Boxer,Boxer,,drooping,,short,,unclear
+boxer_11,Oxford-IIIT Pet,known,Boxer,accepted,0.845082,Boxer,Boxer,drooping,drooping,short,short,yes,yes
+boxer_122,Oxford-IIIT Pet,known,Boxer,rejected,0.066989,,Boxer,,,,,,
+boxer_125,Oxford-IIIT Pet,known,Boxer,accepted,0.901408,Boxer,Boxer,,drooping,,short,,yes
+boxer_128,Oxford-IIIT Pet,known,Boxer,accepted,0.603329,Boxer,Boxer,,drooping,,short,,yes
+boxer_13,Oxford-IIIT Pet,known,Boxer,accepted,0.807267,Boxer,Boxer,,drooping,,short,,yes
+boxer_134,Oxford-IIIT Pet,known,Boxer,accepted,0.675154,Boxer,Boxer,,drooping,,short,,unclear
+boxer_145,Oxford-IIIT Pet,known,Boxer,accepted,0.378125,Boxer,Boxer,,unclear,,short,,yes
+boxer_158,Oxford-IIIT Pet,known,Boxer,accepted,0.680192,Boxer,Boxer,,drooping,,short,,yes
+boxer_16,Oxford-IIIT Pet,known,Boxer,accepted,0.763869,Boxer,Boxer,,drooping,,short,,yes
+boxer_177,Oxford-IIIT Pet,known,Boxer,accepted,0.68263,Boxer,Boxer,,drooping,,short,,unclear
+boxer_184,Oxford-IIIT Pet,known,Boxer,rejected,0.282553,,Boxer,drooping,,short,,yes,
+boxer_189,Oxford-IIIT Pet,known,Boxer,rejected,-0.313997,,Chihuahua,,,,,,
+boxer_190,Oxford-IIIT Pet,known,Boxer,accepted,0.825579,Boxer,Boxer,,drooping,,short,,unclear
+boxer_195,Oxford-IIIT Pet,known,Boxer,accepted,0.467769,Boxer,Boxer,,drooping,,short,,yes
+boxer_198,Oxford-IIIT Pet,known,Boxer,accepted,0.646172,American Bulldog,American Bulldog,,drooping,,short,,unclear
+boxer_3,Oxford-IIIT Pet,known,Boxer,accepted,0.458376,Boxer,Boxer,,drooping,,short,,yes
+boxer_39,Oxford-IIIT Pet,known,Boxer,accepted,0.905698,Boxer,Boxer,,drooping,,short,,yes
+boxer_58,Oxford-IIIT Pet,known,Boxer,accepted,0.839465,Boxer,Boxer,,drooping,,short,,yes
+boxer_59,Oxford-IIIT Pet,known,Boxer,accepted,0.847494,American Bulldog,American Bulldog,,drooping,,short,,unclear
+boxer_6,Oxford-IIIT Pet,known,Boxer,accepted,0.769681,Boxer,Boxer,,drooping,,short,,yes
+boxer_60,Oxford-IIIT Pet,known,Boxer,accepted,0.519339,Boxer,Boxer,,drooping,,short,,yes
+boxer_74,Oxford-IIIT Pet,known,Boxer,accepted,0.923732,Boxer,Boxer,,drooping,,short,,unclear
+boxer_8,Oxford-IIIT Pet,known,Boxer,accepted,0.683832,Boxer,Boxer,,drooping,,short,,yes
+boxer_80,Oxford-IIIT Pet,known,Boxer,accepted,0.842552,Boxer,Boxer,,drooping,,short,,unclear
+boxer_9,Oxford-IIIT Pet,known,Boxer,accepted,0.923153,Boxer,Boxer,,drooping,,short,,yes
+boxer_96,Oxford-IIIT Pet,known,Boxer,accepted,0.908935,Boxer,Boxer,,drooping,,short,,unclear
+chihuahua_105,Oxford-IIIT Pet,known,Chihuahua,rejected,0.221089,,Chihuahua,,,,,,
+chihuahua_110,Oxford-IIIT Pet,known,Chihuahua,accepted,0.458219,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_124,Oxford-IIIT Pet,known,Chihuahua,accepted,0.72454,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_126,Oxford-IIIT Pet,known,Chihuahua,accepted,0.744611,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_128,Oxford-IIIT Pet,known,Chihuahua,accepted,1.110335,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_132,Oxford-IIIT Pet,known,Chihuahua,accepted,0.373123,Chihuahua,Chihuahua,,upright,,short,,yes
+chihuahua_134,Oxford-IIIT Pet,known,Chihuahua,accepted,0.532105,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_137,Oxford-IIIT Pet,known,Chihuahua,accepted,0.894178,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_143,Oxford-IIIT Pet,known,Chihuahua,accepted,0.84645,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_146,Oxford-IIIT Pet,known,Chihuahua,accepted,0.539366,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+chihuahua_148,Oxford-IIIT Pet,known,Chihuahua,accepted,0.457018,Chihuahua,Chihuahua,upright,upright,short,short,yes,no
+chihuahua_15,Oxford-IIIT Pet,known,Chihuahua,accepted,0.462425,Chihuahua,Chihuahua,,drooping,,long,,yes
+chihuahua_155,Oxford-IIIT Pet,known,Chihuahua,accepted,0.757703,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_156,Oxford-IIIT Pet,known,Chihuahua,accepted,0.398814,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_167,Oxford-IIIT Pet,known,Chihuahua,accepted,0.755075,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_179,Oxford-IIIT Pet,known,Chihuahua,accepted,0.47779,Miniature Pinscher,Miniature Pinscher,upright,upright,short,short,unclear,no
+chihuahua_191,Oxford-IIIT Pet,known,Chihuahua,accepted,0.832183,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_21,Oxford-IIIT Pet,known,Chihuahua,accepted,1.041609,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_24,Oxford-IIIT Pet,known,Chihuahua,rejected,0.194774,,Chihuahua,,,,,,
+chihuahua_3,Oxford-IIIT Pet,known,Chihuahua,accepted,0.611863,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_36,Oxford-IIIT Pet,known,Chihuahua,accepted,1.011897,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_40,Oxford-IIIT Pet,known,Chihuahua,accepted,0.795765,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_47,Oxford-IIIT Pet,known,Chihuahua,accepted,0.969447,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_48,Oxford-IIIT Pet,known,Chihuahua,accepted,0.963432,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_60,Oxford-IIIT Pet,known,Chihuahua,accepted,0.713258,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_61,Oxford-IIIT Pet,known,Chihuahua,accepted,0.831876,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_68,Oxford-IIIT Pet,known,Chihuahua,accepted,1.057945,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_77,Oxford-IIIT Pet,known,Chihuahua,accepted,0.534972,Chihuahua,Chihuahua,,upright,,short,,unclear
+chihuahua_83,Oxford-IIIT Pet,known,Chihuahua,accepted,0.981099,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_95,Oxford-IIIT Pet,known,Chihuahua,accepted,0.857085,Chihuahua,Chihuahua,,upright,,short,,no
+chihuahua_96,Oxford-IIIT Pet,known,Chihuahua,accepted,0.58427,Chihuahua,Chihuahua,,upright,,short,,no
+commons_100496909,Wikimedia Commons,known,Samoyed,accepted,0.766367,Samoyed,Samoyed,,upright,,long,,no
+commons_10109216,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.026598,,Miniature Pinscher,,,,,,
+commons_101576343,Wikimedia Commons,non_pet,,rejected,-0.588133,,Havanese,,,,,,
+commons_102987755,Wikimedia Commons,unknown_breed,Great Dane,accepted,0.362748,Boxer,Boxer,,drooping,,short,,yes
+commons_108616532,Wikimedia Commons,non_pet,,rejected,-0.490213,,Bengal,,,,,,
+commons_108616811,Wikimedia Commons,non_pet,,rejected,-0.584084,,Bengal,,,,,,
+commons_108617476,Wikimedia Commons,non_pet,,rejected,-0.814218,,Bengal,,,,,,
+commons_111629715,Wikimedia Commons,known,Russian Blue,accepted,3.798125,Russian Blue,Russian Blue,,upright,,short,,no
+commons_112600893,Wikimedia Commons,unknown_breed,Weimaraner,rejected,-0.235315,,American Pit Bull Terrier,,,,,,
+commons_113998546,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,-0.382884,,Basset Hound,,,,,,
+commons_1140545,Wikimedia Commons,unknown_breed,Great Dane,accepted,0.381615,Boxer,Boxer,,drooping,,short,,yes
+commons_115232894,Wikimedia Commons,known,Shiba Inu,rejected,0.259488,,Shiba Inu,,,,,,
+commons_115294787,Wikimedia Commons,known,Shiba Inu,accepted,0.644788,Shiba Inu,Shiba Inu,,upright,,short,,yes
+commons_115396471,Wikimedia Commons,known,Shiba Inu,accepted,0.801379,Shiba Inu,Shiba Inu,,upright,,short,,yes
+commons_11794095,Wikimedia Commons,unknown_breed,Whippet,rejected,0.041225,,Boxer,,,,,,
+commons_122369272,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-8.829009,,Maine Coon,,,,,,
+commons_1254011,Wikimedia Commons,unknown_breed,Irish Setter,rejected,-0.16617,,English Setter,,,,,,
+commons_127085654,Wikimedia Commons,mixed,,rejected,0.349215,,Beagle,,,,,,
+commons_128206405,Wikimedia Commons,known,Russian Blue,accepted,2.314192,Russian Blue,Russian Blue,,upright,,short,,no
+commons_129579803,Wikimedia Commons,known,Shiba Inu,accepted,0.727135,Shiba Inu,Shiba Inu,,upright,,short,,yes
+commons_130466740,Wikimedia Commons,non_pet,,rejected,-0.372325,,Basset Hound,,,,,,
+commons_130729206,Wikimedia Commons,known,British Shorthair,rejected,-3.603298,,Ragdoll,,,,,,
+commons_1352232,Wikimedia Commons,unknown_breed,Irish Setter,rejected,-0.188151,,English Cocker Spaniel,,,,,,
+commons_136697394,Wikimedia Commons,unknown_breed,Ocicats,accepted,0.543776,Bengal,Bengal,,upright,,short,,no
+commons_138471015,Wikimedia Commons,mixed,,rejected,-0.084886,,Leonberger,,,,,,
+commons_138899640,Wikimedia Commons,known,Persian,rejected,0.18793,,Persian,,,,,,
+commons_143417527,Wikimedia Commons,unknown_breed,Ocicats,rejected,-0.48443,,Egyptian Mau,,,,,,
+commons_143965027,Wikimedia Commons,known,Persian,accepted,2.163752,Persian,Persian,,upright,,long,,no
+commons_144023851,Wikimedia Commons,unknown_breed,Balinese cats,accepted,1.919484,Siamese,Siamese,,upright,,short,,unclear
+commons_14676752,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-0.452271,,Persian,,,,,,
+commons_148653205,Wikimedia Commons,known,Ragdoll,accepted,0.861446,Ragdoll,Ragdoll,,upright,,long,,yes
+commons_155466564,Wikimedia Commons,unknown_breed,Ocicats,rejected,-0.34006,,Bengal,,,,,,
+commons_155466568,Wikimedia Commons,unknown_breed,Ocicats,rejected,-0.541444,,Bengal,,,,,,
+commons_155466573,Wikimedia Commons,unknown_breed,Ocicats,rejected,-0.203512,,Bengal,,,,,,
+commons_159039385,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.042985,,Staffordshire Bull Terrier,,,,,,
+commons_159039628,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.323133,,German Shorthaired,,,,,,
+commons_159544464,Wikimedia Commons,known,Persian,rejected,-1.810961,,Maine Coon,,,,,,
+commons_1600084,Wikimedia Commons,unknown_breed,Weimaraner,rejected,-0.018042,,Staffordshire Bull Terrier,,,,,,
+commons_161132852,Wikimedia Commons,unknown_breed,Scottish Fold cats,rejected,-3.464467,,Abyssinian,,,,,,
+commons_167943569,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.194657,,Shiba Inu,,,,,,
+commons_1716606,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.146409,,English Cocker Spaniel,,,,,,
+commons_17212005,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.100585,,English Cocker Spaniel,,,,,,
+commons_17385646,Wikimedia Commons,known,Pug,accepted,1.070207,Pug,Pug,,drooping,,short,,no
+commons_176174045,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,-0.410232,,English Setter,,,,,,
+commons_176174046,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,-0.153471,,English Setter,,,,,,
+commons_176776013,Wikimedia Commons,unknown_breed,Ocicats,rejected,-0.327739,,Egyptian Mau,,,,,,
+commons_18125357,Wikimedia Commons,non_pet,,rejected,-0.174343,,Beagle,,,,,,
+commons_18125358,Wikimedia Commons,non_pet,,rejected,-0.271911,,Beagle,,,,,,
+commons_18125359,Wikimedia Commons,non_pet,,rejected,-0.159808,,Shiba Inu,,,,,,
+commons_182018186,Wikimedia Commons,known,Siamese,rejected,-0.516482,,Siamese,,,,,,
+commons_185081499,Wikimedia Commons,unknown_breed,Burmese cats,rejected,-1.795013,,Abyssinian,,,,,,
+commons_1870367,Wikimedia Commons,mixed,,accepted,0.572471,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+commons_187046668,Wikimedia Commons,known,Bengal,rejected,-2.291078,,Ragdoll,,,,,,
+commons_18822965,Wikimedia Commons,unknown_breed,Selkirk Rex,accepted,1.559667,British Shorthair,British Shorthair,,upright,,short,,no
+commons_189867790,Wikimedia Commons,known,Siamese,accepted,1.959456,Siamese,Siamese,,upright,,short,,no
+commons_192666582,Wikimedia Commons,known,British Shorthair,accepted,1.385023,British Shorthair,British Shorthair,,upright,,short,,no
+commons_194018620,Wikimedia Commons,unknown_breed,European Shorthair cats,rejected,-3.098774,,Maine Coon,,,,,,
+commons_194399882,Wikimedia Commons,mixed,,rejected,-0.518563,,German Shorthaired,,,,,,
+commons_195949593,Wikimedia Commons,unknown_breed,Scottish Fold cats,rejected,-4.293518,,Bengal,,,,,,
+commons_196422646,Wikimedia Commons,known,Siamese,rejected,-2.33528,,Russian Blue,,,,,,
+commons_196570780,Wikimedia Commons,unknown_breed,Scottish Fold cats,rejected,-5.106616,,Maine Coon,,,,,,
+commons_199694238,Wikimedia Commons,known,Ragdoll,rejected,0.25874,,Ragdoll,,,,,,
+commons_201544174,Wikimedia Commons,known,Persian,accepted,0.776898,Persian,Persian,,upright,,long,,no
+commons_201716579,Wikimedia Commons,known,Bengal,accepted,0.447569,Bengal,Bengal,,upright,,short,,no
+commons_203421692,Wikimedia Commons,unknown_breed,Scottish Fold cats,rejected,-1.061813,,British Shorthair,,,,,,
+commons_203944308,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,-0.031255,,Chihuahua,,,,,,
+commons_21577839,Wikimedia Commons,unknown_breed,Weimaraner,rejected,0.131674,,American Pit Bull Terrier,,,,,,
+commons_21606870,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-2.190931,,British Shorthair,,,,,,
+commons_2293634,Wikimedia Commons,mixed,,rejected,-0.048067,,Pomeranian,,,,,,
+commons_27039662,Wikimedia Commons,unknown_breed,Weimaraner,rejected,0.024508,,Boxer,,,,,,
+commons_27882868,Wikimedia Commons,known,Russian Blue,accepted,1.942455,Russian Blue,Russian Blue,,upright,,short,,no
+commons_2943456,Wikimedia Commons,unknown_breed,Scottish Fold cats,rejected,-1.964205,,British Shorthair,,,,,,
+commons_30149034,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,-0.104726,,Shiba Inu,,,,,,
+commons_30271819,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-8.579571,,Persian,,,,,,
+commons_30271820,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-3.384751,,Persian,,,,,,
+commons_30271821,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-6.589891,,Ragdoll,,,,,,
+commons_30271823,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,0.386246,,Maine Coon,,,,,,
+commons_30820462,Wikimedia Commons,unknown_breed,Great Dane,rejected,-0.100366,,Boxer,,,,,,
+commons_31412860,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,-0.001713,,English Cocker Spaniel,,,,,,
+commons_31427540,Wikimedia Commons,known,Shiba Inu,accepted,0.618625,Shiba Inu,Shiba Inu,,upright,,short,,yes
+commons_31675980,Wikimedia Commons,unknown_breed,Chow Chow,rejected,-0.186439,,Keeshond,,,,,,
+commons_31676018,Wikimedia Commons,unknown_breed,Chow Chow,rejected,-0.327568,,Keeshond,,,,,,
+commons_31676136,Wikimedia Commons,unknown_breed,Chow Chow,rejected,-0.235342,,Keeshond,,,,,,
+commons_31676282,Wikimedia Commons,unknown_breed,Chow Chow,rejected,-0.152139,,Keeshond,,,,,,
+commons_31691476,Wikimedia Commons,unknown_breed,Chow Chow,rejected,0.107789,,Pomeranian,,,,,,
+commons_31691501,Wikimedia Commons,unknown_breed,Chow Chow,rejected,0.006356,,Maine Coon,,,,,,
+commons_31843220,Wikimedia Commons,known,Boxer,accepted,0.604143,Boxer,Boxer,,drooping,,short,,unclear
+commons_31843346,Wikimedia Commons,known,Boxer,accepted,0.689344,Boxer,Boxer,,drooping,,short,,yes
+commons_3280118,Wikimedia Commons,unknown_breed,European Shorthair cats,rejected,-0.75028,,Egyptian Mau,,,,,,
+commons_3280130,Wikimedia Commons,unknown_breed,European Shorthair cats,rejected,-1.127673,,Bengal,,,,,,
+commons_32824130,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.166898,,Staffordshire Bull Terrier,,,,,,
+commons_32973370,Wikimedia Commons,unknown_breed,Weimaraner,rejected,-0.041017,,American Pit Bull Terrier,,,,,,
+commons_3352175,Wikimedia Commons,unknown_breed,Great Dane,rejected,0.058868,,American Pit Bull Terrier,,,,,,
+commons_34928622,Wikimedia Commons,non_pet,,rejected,-0.74964,,Bengal,,,,,,
+commons_36366023,Wikimedia Commons,unknown_breed,Weimaraner,rejected,0.0862,,American Pit Bull Terrier,,,,,,
+commons_37808647,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-3.269925,,Persian,,,,,,
+commons_37808673,Wikimedia Commons,unknown_breed,Selkirk Rex,rejected,-7.109832,,British Shorthair,,,,,,
+commons_38613115,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,0.238161,,American Bulldog,,,,,,
+commons_39128831,Wikimedia Commons,unknown_breed,Great Dane,rejected,-0.09053,,American Pit Bull Terrier,,,,,,
+commons_39128835,Wikimedia Commons,unknown_breed,Great Dane,rejected,-0.116701,,American Pit Bull Terrier,,,,,,
+commons_39129162,Wikimedia Commons,known,Samoyed,accepted,0.826493,Samoyed,Samoyed,,upright,,long,,no
+commons_39129171,Wikimedia Commons,unknown_breed,Weimaraner,rejected,-0.183083,,American Pit Bull Terrier,,,,,,
+commons_40589730,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,0.022674,,English Setter,,,,,,
+commons_40590534,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,-0.079305,,Shiba Inu,,,,,,
+commons_4059863,Wikimedia Commons,unknown_breed,Weimaraner,rejected,0.121036,,American Pit Bull Terrier,,,,,,
+commons_42073765,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,0.201156,,American Bulldog,,,,,,
+commons_43253740,Wikimedia Commons,unknown_breed,Irish Setter,rejected,0.196573,,English Cocker Spaniel,,,,,,
+commons_43976532,Wikimedia Commons,non_pet,,rejected,-0.311174,,American Bulldog,,,,,,
+commons_46927839,Wikimedia Commons,unknown_breed,Bernese Mountain Dog,rejected,-0.287582,,Shiba Inu,,,,,,
+commons_47122900,Wikimedia Commons,mixed,,accepted,0.406845,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+commons_47669118,Wikimedia Commons,unknown_breed,Irish Setter,rejected,0.314082,,English Cocker Spaniel,,,,,,
+commons_47879325,Wikimedia Commons,unknown_breed,Weimaraner,rejected,0.216912,,American Pit Bull Terrier,,,,,,
+commons_47920412,Wikimedia Commons,unknown_breed,Balinese cats,rejected,-0.255639,,Siamese,,,,,,
+commons_49867251,Wikimedia Commons,non_pet,,rejected,-0.553984,,Basset Hound,,,,,,
+commons_505817,Wikimedia Commons,unknown_breed,Irish Setter,rejected,0.069425,,English Cocker Spaniel,,,,,,
+commons_5224214,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.087981,,American Pit Bull Terrier,,,,,,
+commons_53525073,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.103909,,Miniature Pinscher,,,,,,
+commons_53611133,Wikimedia Commons,non_pet,,rejected,-0.85967,,Basset Hound,,,,,,
+commons_5469538,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,0.046303,,Beagle,,,,,,
+commons_57529349,Wikimedia Commons,mixed,,rejected,0.24482,,Havanese,,,,,,
+commons_59475696,Wikimedia Commons,known,Pug,accepted,0.935637,Pug,Pug,,drooping,,short,,no
+commons_5999084,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,0.06818,,Staffordshire Bull Terrier,,,,,,
+commons_5999133,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.01112,,Shiba Inu,,,,,,
+commons_5999144,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.031579,,Miniature Pinscher,,,,,,
+commons_5999269,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.112577,,Shiba Inu,,,,,,
+commons_5999285,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.3709,,German Shorthaired,,,,,,
+commons_60036228,Wikimedia Commons,known,Pug,accepted,0.615496,Pug,Pug,,drooping,,short,,unclear
+commons_62174511,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.299565,,English Cocker Spaniel,,,,,,
+commons_62174665,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.121496,,English Cocker Spaniel,,,,,,
+commons_62174887,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.061092,,English Cocker Spaniel,,,,,,
+commons_68291187,Wikimedia Commons,non_pet,,rejected,-0.50514,,Beagle,,,,,,
+commons_69223576,Wikimedia Commons,unknown_breed,European Shorthair cats,rejected,-1.014047,,Egyptian Mau,,,,,,
+commons_70357589,Wikimedia Commons,unknown_breed,Irish Setter,rejected,0.217573,,English Cocker Spaniel,,,,,,
+commons_7129802,Wikimedia Commons,known,Pug,accepted,1.169114,Pug,Pug,,drooping,,short,,no
+commons_72995239,Wikimedia Commons,unknown_breed,Balinese cats,rejected,-1.039934,,Ragdoll,,,,,,
+commons_73896751,Wikimedia Commons,known,Boxer,accepted,0.48364,Boxer,Boxer,,drooping,,short,,yes
+commons_7406059,Wikimedia Commons,unknown_breed,Australian Cattle Dog,accepted,0.658105,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+commons_76527981,Wikimedia Commons,unknown_breed,Whippet,rejected,0.200699,,American Pit Bull Terrier,,,,,,
+commons_7710319,Wikimedia Commons,unknown_breed,Irish Setter,rejected,-0.090863,,English Cocker Spaniel,,,,,,
+commons_77365947,Wikimedia Commons,known,Boxer,accepted,0.593745,Boxer,Boxer,,drooping,,short,,yes
+commons_77976842,Wikimedia Commons,known,Boxer,accepted,0.831889,Boxer,Boxer,,drooping,,short,,yes
+commons_78767753,Wikimedia Commons,unknown_breed,Cavalier King Charles Spaniel,rejected,0.150801,,English Cocker Spaniel,,,,,,
+commons_82551910,Wikimedia Commons,known,Pug,rejected,0.082299,,Basset Hound,,,,,,
+commons_8837014,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,-0.036217,,Miniature Pinscher,,,,,,
+commons_9014792,Wikimedia Commons,unknown_breed,Australian Cattle Dog,rejected,0.067573,,Shiba Inu,,,,,,
+commons_90725743,Wikimedia Commons,unknown_breed,Whippet,rejected,-0.077081,,Beagle,,,,,,
+commons_9520162,Wikimedia Commons,mixed,,rejected,-0.259229,,Havanese,,,,,,
+commons_9579523,Wikimedia Commons,mixed,,accepted,0.355514,Havanese,Havanese,,drooping,,long,,yes
+commons_96049889,Wikimedia Commons,unknown_breed,Jack Russell Terrier,rejected,-0.129126,,American Bulldog,,,,,,
+commons_96212998,Wikimedia Commons,unknown_breed,Chow Chow,rejected,0.217118,,Shiba Inu,,,,,,
+english_cocker_spaniel_109,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.668085,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_110,Oxford-IIIT Pet,known,English Cocker Spaniel,rejected,0.193848,,English Cocker Spaniel,,,,,,
+english_cocker_spaniel_119,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.458857,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_124,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.580125,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_132,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.657278,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,unclear
+english_cocker_spaniel_136,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.465579,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_138,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.821603,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_142,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.496786,English Cocker Spaniel,English Cocker Spaniel,drooping,drooping,long,long,unclear,yes
+english_cocker_spaniel_153,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.676435,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_166,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.657265,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_167,Oxford-IIIT Pet,known,English Cocker Spaniel,rejected,0.030126,,English Cocker Spaniel,,,,,,
+english_cocker_spaniel_168,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.381167,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,no
+english_cocker_spaniel_182,Oxford-IIIT Pet,known,English Cocker Spaniel,rejected,0.229203,,English Cocker Spaniel,,,,,,
+english_cocker_spaniel_186,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.51021,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_192,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.534211,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,unclear
+english_cocker_spaniel_200,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.745337,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_24,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.577689,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,unclear
+english_cocker_spaniel_32,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.656175,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_56,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.684358,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_58,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.646862,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_6,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.741377,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_64,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.583715,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_67,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.693962,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_76,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.497453,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_78,Oxford-IIIT Pet,known,English Cocker Spaniel,rejected,0.237835,,English Cocker Spaniel,,,,,,
+english_cocker_spaniel_83,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.600827,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_94,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.61102,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_cocker_spaniel_96,Oxford-IIIT Pet,known,English Cocker Spaniel,accepted,0.679895,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_setter_105,Oxford-IIIT Pet,known,English Setter,accepted,0.407928,English Setter,English Setter,,drooping,,long,,yes
+english_setter_119,Oxford-IIIT Pet,known,English Setter,accepted,0.838548,English Setter,English Setter,,drooping,,long,,yes
+english_setter_130,Oxford-IIIT Pet,known,English Setter,accepted,0.683741,English Setter,English Setter,drooping,drooping,unclear,long,yes,yes
+english_setter_135,Oxford-IIIT Pet,known,English Setter,accepted,0.817554,English Setter,English Setter,,drooping,,long,,yes
+english_setter_137,Oxford-IIIT Pet,known,English Setter,accepted,0.602777,English Setter,English Setter,,drooping,,long,,yes
+english_setter_142,Oxford-IIIT Pet,known,English Setter,accepted,0.948014,English Setter,English Setter,,drooping,,long,,yes
+english_setter_156,Oxford-IIIT Pet,known,English Setter,rejected,0.037869,,English Setter,,,,,,
+english_setter_165,Oxford-IIIT Pet,known,English Setter,accepted,0.462628,English Setter,English Setter,,drooping,,long,,yes
+english_setter_166,Oxford-IIIT Pet,known,English Setter,accepted,0.457435,English Setter,English Setter,,drooping,,long,,yes
+english_setter_175,Oxford-IIIT Pet,known,English Setter,accepted,0.688196,English Setter,English Setter,,drooping,,long,,yes
+english_setter_183,Oxford-IIIT Pet,known,English Setter,accepted,0.754002,English Setter,English Setter,,drooping,,long,,yes
+english_setter_189,Oxford-IIIT Pet,known,English Setter,accepted,0.923514,English Setter,English Setter,drooping,drooping,unclear,long,yes,yes
+english_setter_193,Oxford-IIIT Pet,known,English Setter,accepted,0.811616,English Setter,English Setter,,drooping,,long,,yes
+english_setter_200,Oxford-IIIT Pet,known,English Setter,accepted,0.765195,English Setter,English Setter,,drooping,,long,,yes
+english_setter_21,Oxford-IIIT Pet,known,English Setter,accepted,0.923087,English Setter,English Setter,,drooping,,long,,yes
+english_setter_25,Oxford-IIIT Pet,known,English Setter,accepted,0.909794,English Setter,English Setter,,drooping,,long,,yes
+english_setter_26,Oxford-IIIT Pet,known,English Setter,accepted,0.703136,English Setter,English Setter,,drooping,,long,,yes
+english_setter_27,Oxford-IIIT Pet,known,English Setter,accepted,0.704494,English Setter,English Setter,,drooping,,long,,yes
+english_setter_37,Oxford-IIIT Pet,known,English Setter,accepted,0.58346,English Cocker Spaniel,English Cocker Spaniel,,drooping,,long,,yes
+english_setter_47,Oxford-IIIT Pet,known,English Setter,rejected,0.286983,,English Setter,,,,,,
+english_setter_51,Oxford-IIIT Pet,known,English Setter,accepted,0.875004,English Setter,English Setter,,drooping,,long,,yes
+english_setter_52,Oxford-IIIT Pet,known,English Setter,accepted,0.835746,English Setter,English Setter,,drooping,,long,,yes
+english_setter_56,Oxford-IIIT Pet,known,English Setter,accepted,0.810574,English Setter,English Setter,,drooping,,long,,yes
+english_setter_60,Oxford-IIIT Pet,known,English Setter,accepted,0.612816,English Setter,English Setter,,drooping,,long,,yes
+english_setter_65,Oxford-IIIT Pet,known,English Setter,accepted,0.809553,English Setter,English Setter,,drooping,,long,,yes
+english_setter_70,Oxford-IIIT Pet,known,English Setter,accepted,0.693273,English Setter,English Setter,,drooping,,long,,yes
+english_setter_71,Oxford-IIIT Pet,known,English Setter,accepted,0.477557,English Setter,English Setter,,drooping,,long,,yes
+english_setter_78,Oxford-IIIT Pet,known,English Setter,accepted,0.809101,English Setter,English Setter,,drooping,,long,,yes
+english_setter_86,Oxford-IIIT Pet,known,English Setter,accepted,0.597087,English Setter,English Setter,,drooping,,long,,yes
+english_setter_88,Oxford-IIIT Pet,known,English Setter,accepted,0.559002,English Setter,English Setter,,drooping,,long,,yes
+english_setter_98,Oxford-IIIT Pet,known,English Setter,accepted,0.831788,English Setter,English Setter,,drooping,,long,,yes
+german_shorthaired_101,Oxford-IIIT Pet,known,German Shorthaired,accepted,1.013813,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_113,Oxford-IIIT Pet,known,German Shorthaired,accepted,1.014378,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_115,Oxford-IIIT Pet,known,German Shorthaired,accepted,1.006813,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_12,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.907372,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_133,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.634693,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_136,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.632687,German Shorthaired,German Shorthaired,drooping,drooping,short,short,yes,unclear
+german_shorthaired_144,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.755909,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_161,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.476314,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_172,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.71499,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_176,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.418677,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_181,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.787218,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_2,Oxford-IIIT Pet,known,German Shorthaired,rejected,0.234617,,German Shorthaired,,,,,,
+german_shorthaired_21,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.964534,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_27,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.833023,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_28,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.658537,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_30,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.817753,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_33,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.68718,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_38,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.869305,German Shorthaired,German Shorthaired,drooping,drooping,short,short,unclear,unclear
+german_shorthaired_41,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.655254,German Shorthaired,German Shorthaired,,drooping,,short,,yes
+german_shorthaired_6,Oxford-IIIT Pet,known,German Shorthaired,accepted,1.06437,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_62,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.928347,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_65,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.987895,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_66,Oxford-IIIT Pet,known,German Shorthaired,accepted,1.014727,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_68,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.859796,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_7,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.491346,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_71,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.93395,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_86,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.996008,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+german_shorthaired_87,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.798281,German Shorthaired,German Shorthaired,,drooping,,short,,no
+german_shorthaired_88,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.844772,German Shorthaired,German Shorthaired,,drooping,,short,,yes
+german_shorthaired_92,Oxford-IIIT Pet,known,German Shorthaired,accepted,0.977383,German Shorthaired,German Shorthaired,,drooping,,short,,unclear
+great_pyrenees_106,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.719206,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_109,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.505523,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_118,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.553475,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_126,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.637787,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_136,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.763028,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_142,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.645451,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_155,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.700175,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_157,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.726781,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_158,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.737264,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_162,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.70454,Great Pyrenees,Great Pyrenees,unclear,drooping,long,long,no,no
+great_pyrenees_166,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.75293,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_168,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.602548,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_171,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.582791,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_184,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.416753,Pomeranian,Pomeranian,,drooping,,long,,no
+great_pyrenees_185,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.574527,Samoyed,Samoyed,,upright,,long,,no
+great_pyrenees_187,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.804125,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_195,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.545083,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_198,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.730439,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_27,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.662586,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_29,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.522309,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_3,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.710136,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_32,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.697005,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_39,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.755641,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_52,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.736157,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_58,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.620925,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_73,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.583482,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_8,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.652374,Great Pyrenees,Great Pyrenees,,drooping,,long,,no
+great_pyrenees_90,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.52112,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+great_pyrenees_97,Oxford-IIIT Pet,known,Great Pyrenees,accepted,0.879987,Great Pyrenees,Great Pyrenees,,drooping,,long,,unclear
+havanese_10,Oxford-IIIT Pet,known,Havanese,accepted,0.492125,Havanese,Havanese,,drooping,,long,,no
+havanese_107,Oxford-IIIT Pet,known,Havanese,accepted,0.567436,Havanese,Havanese,,drooping,,long,,unclear
+havanese_117,Oxford-IIIT Pet,known,Havanese,accepted,0.834476,Havanese,Havanese,,drooping,,long,,yes
+havanese_122,Oxford-IIIT Pet,known,Havanese,rejected,-0.011347,,Havanese,,,,,,
+havanese_124,Oxford-IIIT Pet,known,Havanese,rejected,0.226437,,Havanese,unclear,,unclear,,no,
+havanese_128,Oxford-IIIT Pet,known,Havanese,accepted,0.521726,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+havanese_135,Oxford-IIIT Pet,known,Havanese,accepted,0.632316,Havanese,Havanese,,drooping,,long,,unclear
+havanese_149,Oxford-IIIT Pet,known,Havanese,rejected,0.330059,,Havanese,,,,,,
+havanese_15,Oxford-IIIT Pet,known,Havanese,accepted,0.685509,Havanese,Havanese,,drooping,,long,,no
+havanese_158,Oxford-IIIT Pet,known,Havanese,accepted,0.728301,Havanese,Havanese,,drooping,,long,,unclear
+havanese_16,Oxford-IIIT Pet,known,Havanese,accepted,0.547589,Havanese,Havanese,,drooping,,long,,no
+havanese_160,Oxford-IIIT Pet,known,Havanese,accepted,0.724314,Havanese,Havanese,,drooping,,long,,yes
+havanese_165,Oxford-IIIT Pet,known,Havanese,accepted,0.740238,Havanese,Havanese,,drooping,,long,,unclear
+havanese_168,Oxford-IIIT Pet,known,Havanese,accepted,0.649267,Havanese,Havanese,,drooping,,long,,unclear
+havanese_197,Oxford-IIIT Pet,known,Havanese,accepted,0.746316,Havanese,Havanese,,drooping,,long,,yes
+havanese_199,Oxford-IIIT Pet,known,Havanese,rejected,0.104987,,Havanese,,,,,,
+havanese_25,Oxford-IIIT Pet,known,Havanese,accepted,0.695413,Havanese,Havanese,,drooping,,long,,yes
+havanese_35,Oxford-IIIT Pet,known,Havanese,accepted,0.661849,Havanese,Havanese,,drooping,,long,,yes
+havanese_54,Oxford-IIIT Pet,known,Havanese,accepted,0.578171,Havanese,Havanese,,drooping,,long,,no
+havanese_59,Oxford-IIIT Pet,known,Havanese,accepted,0.579273,Havanese,Havanese,,drooping,,long,,no
+havanese_61,Oxford-IIIT Pet,known,Havanese,accepted,0.533305,Havanese,Havanese,,drooping,,long,,yes
+havanese_64,Oxford-IIIT Pet,known,Havanese,accepted,0.525694,Havanese,Havanese,,drooping,,long,,no
+havanese_65,Oxford-IIIT Pet,known,Havanese,accepted,0.596638,Havanese,Havanese,,drooping,,long,,no
+havanese_69,Oxford-IIIT Pet,known,Havanese,rejected,0.100161,,Havanese,,,,,,
+havanese_81,Oxford-IIIT Pet,known,Havanese,accepted,0.635725,Havanese,Havanese,,drooping,,long,,yes
+havanese_88,Oxford-IIIT Pet,known,Havanese,accepted,0.743776,Havanese,Havanese,,drooping,,long,,yes
+havanese_9,Oxford-IIIT Pet,known,Havanese,accepted,0.803328,Havanese,Havanese,,drooping,,long,,yes
+havanese_91,Oxford-IIIT Pet,known,Havanese,accepted,0.614523,Havanese,Havanese,,drooping,,long,,no
+havanese_97,Oxford-IIIT Pet,known,Havanese,accepted,0.710174,Havanese,Havanese,,drooping,,long,,yes
+japanese_chin_10,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.761748,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_100,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.667238,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_108,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.748792,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_11,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.611845,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_119,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.77015,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_120,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.758559,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_136,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.874201,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_139,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.911214,Japanese Chin,Japanese Chin,unclear,drooping,long,long,yes,yes
+japanese_chin_144,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.682598,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_153,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.859038,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_163,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.588779,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_167,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.612875,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_17,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.796371,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_194,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.631976,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_198,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.498542,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_21,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.752635,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_29,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.654705,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_42,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.880042,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_43,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.880563,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_62,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.916424,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_65,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.827814,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_72,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.870102,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_74,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.757337,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_79,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.630298,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_81,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.664684,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_82,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.606146,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+japanese_chin_97,Oxford-IIIT Pet,known,Japanese Chin,rejected,0.343974,,Japanese Chin,,,,,,
+japanese_chin_98,Oxford-IIIT Pet,known,Japanese Chin,accepted,0.698613,Japanese Chin,Japanese Chin,,drooping,,long,,yes
+keeshond_101,Oxford-IIIT Pet,known,Keeshond,accepted,1.024249,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_104,Oxford-IIIT Pet,known,Keeshond,accepted,0.927596,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_113,Oxford-IIIT Pet,known,Keeshond,accepted,0.687762,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_115,Oxford-IIIT Pet,known,Keeshond,accepted,0.97343,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_124,Oxford-IIIT Pet,known,Keeshond,accepted,0.844128,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_144,Oxford-IIIT Pet,known,Keeshond,accepted,1.046198,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_149,Oxford-IIIT Pet,known,Keeshond,accepted,0.99993,Keeshond,Keeshond,,upright,,long,,no
+keeshond_162,Oxford-IIIT Pet,known,Keeshond,accepted,1.028918,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_170,Oxford-IIIT Pet,known,Keeshond,accepted,0.926141,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_172,Oxford-IIIT Pet,known,Keeshond,accepted,1.151966,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_177,Oxford-IIIT Pet,known,Keeshond,accepted,1.073238,Keeshond,Keeshond,unclear,upright,long,long,yes,yes
+keeshond_183,Oxford-IIIT Pet,known,Keeshond,accepted,1.037954,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_187,Oxford-IIIT Pet,known,Keeshond,accepted,0.964266,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_193,Oxford-IIIT Pet,known,Keeshond,accepted,0.723675,Keeshond,Keeshond,,upright,,long,,no
+keeshond_196,Oxford-IIIT Pet,known,Keeshond,accepted,1.071773,Keeshond,Keeshond,upright,upright,long,long,yes,yes
+keeshond_198,Oxford-IIIT Pet,known,Keeshond,accepted,1.161286,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_22,Oxford-IIIT Pet,known,Keeshond,accepted,0.916636,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_24,Oxford-IIIT Pet,known,Keeshond,accepted,1.048174,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_32,Oxford-IIIT Pet,known,Keeshond,accepted,0.817776,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_34,Oxford-IIIT Pet,known,Keeshond,accepted,0.800612,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_37,Oxford-IIIT Pet,known,Keeshond,accepted,1.24323,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_52,Oxford-IIIT Pet,known,Keeshond,accepted,0.833518,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_56,Oxford-IIIT Pet,known,Keeshond,accepted,1.131796,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_60,Oxford-IIIT Pet,known,Keeshond,accepted,1.009311,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_62,Oxford-IIIT Pet,known,Keeshond,accepted,1.116568,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_8,Oxford-IIIT Pet,known,Keeshond,accepted,0.897708,Keeshond,Keeshond,,upright,,long,,unclear
+keeshond_80,Oxford-IIIT Pet,known,Keeshond,rejected,0.310388,,Keeshond,,,,,,
+keeshond_86,Oxford-IIIT Pet,known,Keeshond,accepted,1.118432,Keeshond,Keeshond,,upright,,long,,yes
+keeshond_97,Oxford-IIIT Pet,known,Keeshond,accepted,0.957398,Keeshond,Keeshond,,upright,,long,,unclear
+leonberger_101,Oxford-IIIT Pet,known,Leonberger,accepted,0.764858,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_114,Oxford-IIIT Pet,known,Leonberger,accepted,0.993696,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_12,Oxford-IIIT Pet,known,Leonberger,accepted,0.861413,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_121,Oxford-IIIT Pet,known,Leonberger,accepted,1.081903,Leonberger,Leonberger,drooping,drooping,unclear,long,no,unclear
+leonberger_122,Oxford-IIIT Pet,known,Leonberger,rejected,0.096253,,Leonberger,,,,,,
+leonberger_125,Oxford-IIIT Pet,known,Leonberger,accepted,0.791248,Leonberger,Leonberger,drooping,drooping,long,long,no,no
+leonberger_129,Oxford-IIIT Pet,known,Leonberger,accepted,0.957202,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_138,Oxford-IIIT Pet,known,Leonberger,accepted,0.869912,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_150,Oxford-IIIT Pet,known,Leonberger,accepted,1.05319,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_155,Oxford-IIIT Pet,known,Leonberger,rejected,0.290694,,Leonberger,,,,,,
+leonberger_158,Oxford-IIIT Pet,known,Leonberger,rejected,0.090251,,Leonberger,,,,,,
+leonberger_159,Oxford-IIIT Pet,known,Leonberger,accepted,0.782667,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_163,Oxford-IIIT Pet,known,Leonberger,accepted,0.829537,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_180,Oxford-IIIT Pet,known,Leonberger,accepted,0.616324,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_181,Oxford-IIIT Pet,known,Leonberger,accepted,0.87415,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_2,Oxford-IIIT Pet,known,Leonberger,accepted,1.151433,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_22,Oxford-IIIT Pet,known,Leonberger,accepted,0.825662,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_25,Oxford-IIIT Pet,known,Leonberger,accepted,0.877449,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_35,Oxford-IIIT Pet,known,Leonberger,accepted,0.818553,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_36,Oxford-IIIT Pet,known,Leonberger,accepted,0.89965,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_37,Oxford-IIIT Pet,known,Leonberger,accepted,0.495046,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_5,Oxford-IIIT Pet,known,Leonberger,accepted,0.838585,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_52,Oxford-IIIT Pet,known,Leonberger,accepted,0.61971,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_56,Oxford-IIIT Pet,known,Leonberger,accepted,1.047616,Leonberger,Leonberger,,drooping,,long,,unclear
+leonberger_61,Oxford-IIIT Pet,known,Leonberger,accepted,0.753292,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_69,Oxford-IIIT Pet,known,Leonberger,accepted,0.847215,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_70,Oxford-IIIT Pet,known,Leonberger,accepted,0.617449,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_75,Oxford-IIIT Pet,known,Leonberger,accepted,0.954647,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_91,Oxford-IIIT Pet,known,Leonberger,accepted,0.906117,Leonberger,Leonberger,,drooping,,long,,no
+leonberger_96,Oxford-IIIT Pet,known,Leonberger,accepted,0.660628,Leonberger,Leonberger,,drooping,,long,,no
+miniature_pinscher_102,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.533722,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_112,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.489317,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_136,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.49428,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_137,Oxford-IIIT Pet,known,Miniature Pinscher,rejected,0.28272,,Chihuahua,,,,,,
+miniature_pinscher_142,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.682671,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_15,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.546586,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_154,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.759643,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_158,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.674665,Miniature Pinscher,Miniature Pinscher,,unclear,,short,,no
+miniature_pinscher_163,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.451847,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,unclear
+miniature_pinscher_164,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.635721,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_167,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.525835,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_168,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.459195,Miniature Pinscher,Miniature Pinscher,upright,upright,short,short,no,no
+miniature_pinscher_173,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.729459,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_181,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.498491,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_184,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.534119,Miniature Pinscher,Miniature Pinscher,,upright,,short,,unclear
+miniature_pinscher_192,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.397121,Chihuahua,Chihuahua,,upright,,short,,no
+miniature_pinscher_198,Oxford-IIIT Pet,known,Miniature Pinscher,rejected,0.261882,,Miniature Pinscher,,,,,,
+miniature_pinscher_27,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.627162,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_30,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.660435,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_42,Oxford-IIIT Pet,known,Miniature Pinscher,rejected,0.343864,,Miniature Pinscher,,,,,,
+miniature_pinscher_43,Oxford-IIIT Pet,known,Miniature Pinscher,rejected,0.29925,,Miniature Pinscher,,,,,,
+miniature_pinscher_46,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.586651,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_56,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.625808,Miniature Pinscher,Miniature Pinscher,,drooping,,short,,no
+miniature_pinscher_61,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.567536,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_80,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.488514,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_82,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.433887,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_86,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.652916,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_90,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.444706,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+miniature_pinscher_98,Oxford-IIIT Pet,known,Miniature Pinscher,accepted,0.694205,Miniature Pinscher,Miniature Pinscher,,upright,,short,,no
+newfoundland_103,Oxford-IIIT Pet,known,Newfoundland,accepted,0.954151,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_111,Oxford-IIIT Pet,known,Newfoundland,accepted,0.960498,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_124,Oxford-IIIT Pet,known,Newfoundland,accepted,0.740335,Newfoundland,Newfoundland,drooping,drooping,long,long,no,no
+newfoundland_131,Oxford-IIIT Pet,known,Newfoundland,accepted,0.555921,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_133,Oxford-IIIT Pet,known,Newfoundland,accepted,0.704856,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_15,Oxford-IIIT Pet,known,Newfoundland,accepted,0.829037,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_157,Oxford-IIIT Pet,known,Newfoundland,accepted,0.601424,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_160,Oxford-IIIT Pet,known,Newfoundland,accepted,0.983396,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_173,Oxford-IIIT Pet,known,Newfoundland,accepted,0.707441,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_175,Oxford-IIIT Pet,known,Newfoundland,accepted,0.83402,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_179,Oxford-IIIT Pet,known,Newfoundland,accepted,0.363226,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_185,Oxford-IIIT Pet,known,Newfoundland,accepted,0.506207,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_187,Oxford-IIIT Pet,known,Newfoundland,accepted,0.498324,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_191,Oxford-IIIT Pet,known,Newfoundland,rejected,0.323673,,Newfoundland,,,,,,
+newfoundland_2,Oxford-IIIT Pet,known,Newfoundland,accepted,0.598869,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_37,Oxford-IIIT Pet,known,Newfoundland,accepted,0.473612,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_39,Oxford-IIIT Pet,known,Newfoundland,accepted,0.69687,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_41,Oxford-IIIT Pet,known,Newfoundland,accepted,0.96656,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_49,Oxford-IIIT Pet,known,Newfoundland,accepted,0.799355,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_52,Oxford-IIIT Pet,known,Newfoundland,accepted,0.514498,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_53,Oxford-IIIT Pet,known,Newfoundland,accepted,0.979131,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_57,Oxford-IIIT Pet,known,Newfoundland,accepted,0.825188,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_58,Oxford-IIIT Pet,known,Newfoundland,accepted,0.874222,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_59,Oxford-IIIT Pet,known,Newfoundland,accepted,1.047982,Newfoundland,Newfoundland,drooping,drooping,long,long,no,no
+newfoundland_60,Oxford-IIIT Pet,known,Newfoundland,accepted,1.051418,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_62,Oxford-IIIT Pet,known,Newfoundland,accepted,0.411725,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_64,Oxford-IIIT Pet,known,Newfoundland,accepted,0.721604,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_68,Oxford-IIIT Pet,known,Newfoundland,accepted,0.496741,Newfoundland,Newfoundland,,upright,,long,,no
+newfoundland_72,Oxford-IIIT Pet,known,Newfoundland,accepted,0.507324,Newfoundland,Newfoundland,,drooping,,long,,no
+newfoundland_9,Oxford-IIIT Pet,known,Newfoundland,accepted,0.721961,Newfoundland,Newfoundland,,drooping,,long,,no
+pomeranian_100,Oxford-IIIT Pet,known,Pomeranian,accepted,0.990419,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_103,Oxford-IIIT Pet,known,Pomeranian,accepted,0.906104,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_139,Oxford-IIIT Pet,known,Pomeranian,accepted,0.963873,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_147,Oxford-IIIT Pet,known,Pomeranian,rejected,0.34458,,Pomeranian,,,,,,
+pomeranian_154,Oxford-IIIT Pet,known,Pomeranian,accepted,0.770036,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_155,Oxford-IIIT Pet,known,Pomeranian,accepted,0.860924,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_156,Oxford-IIIT Pet,known,Pomeranian,accepted,0.858019,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_158,Oxford-IIIT Pet,known,Pomeranian,accepted,0.939778,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_16,Oxford-IIIT Pet,known,Pomeranian,accepted,0.846479,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_163,Oxford-IIIT Pet,known,Pomeranian,accepted,0.784219,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_173,Oxford-IIIT Pet,known,Pomeranian,accepted,1.049336,Pomeranian,Pomeranian,upright,upright,long,long,yes,no
+pomeranian_174,Oxford-IIIT Pet,known,Pomeranian,accepted,1.022517,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_198,Oxford-IIIT Pet,known,Pomeranian,accepted,0.944989,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_20,Oxford-IIIT Pet,known,Pomeranian,accepted,0.906537,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_22,Oxford-IIIT Pet,known,Pomeranian,accepted,1.037766,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_30,Oxford-IIIT Pet,known,Pomeranian,accepted,0.760052,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_41,Oxford-IIIT Pet,known,Pomeranian,accepted,0.722876,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_45,Oxford-IIIT Pet,known,Pomeranian,accepted,0.829591,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_49,Oxford-IIIT Pet,known,Pomeranian,accepted,0.997982,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_51,Oxford-IIIT Pet,known,Pomeranian,accepted,0.917536,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_6,Oxford-IIIT Pet,known,Pomeranian,accepted,1.013821,Pomeranian,Pomeranian,upright,upright,long,long,no,no
+pomeranian_77,Oxford-IIIT Pet,known,Pomeranian,accepted,0.839607,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_8,Oxford-IIIT Pet,known,Pomeranian,accepted,0.968205,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_80,Oxford-IIIT Pet,known,Pomeranian,accepted,0.508453,Pomeranian,Pomeranian,,unclear,,long,,yes
+pomeranian_84,Oxford-IIIT Pet,known,Pomeranian,accepted,0.857523,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_85,Oxford-IIIT Pet,known,Pomeranian,accepted,0.920734,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_89,Oxford-IIIT Pet,known,Pomeranian,accepted,0.75986,Pomeranian,Pomeranian,,upright,,long,,unclear
+pomeranian_91,Oxford-IIIT Pet,known,Pomeranian,accepted,0.813451,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_96,Oxford-IIIT Pet,known,Pomeranian,accepted,0.869241,Pomeranian,Pomeranian,,upright,,long,,no
+pomeranian_98,Oxford-IIIT Pet,known,Pomeranian,accepted,1.001494,Pomeranian,Pomeranian,,upright,,long,,no
+pug_100,Oxford-IIIT Pet,known,Pug,accepted,1.16225,Pug,Pug,,drooping,,short,,no
+pug_118,Oxford-IIIT Pet,known,Pug,accepted,1.104096,Pug,Pug,,drooping,,short,,no
+pug_119,Oxford-IIIT Pet,known,Pug,accepted,0.984951,Pug,Pug,,drooping,,short,,no
+pug_12,Oxford-IIIT Pet,known,Pug,accepted,1.164686,Pug,Pug,,drooping,,short,,no
+pug_126,Oxford-IIIT Pet,known,Pug,accepted,1.105988,Pug,Pug,,drooping,,short,,no
+pug_133,Oxford-IIIT Pet,known,Pug,accepted,1.002001,Pug,Pug,,drooping,,short,,no
+pug_14,Oxford-IIIT Pet,known,Pug,accepted,1.140937,Pug,Pug,drooping,drooping,short,short,no,no
+pug_147,Oxford-IIIT Pet,known,Pug,accepted,1.201057,Pug,Pug,,drooping,,short,,no
+pug_149,Oxford-IIIT Pet,known,Pug,accepted,0.867222,Pug,Pug,,drooping,,short,,no
+pug_15,Oxford-IIIT Pet,known,Pug,accepted,1.041958,Pug,Pug,,drooping,,short,,no
+pug_159,Oxford-IIIT Pet,known,Pug,accepted,0.987271,Pug,Pug,,drooping,,short,,no
+pug_189,Oxford-IIIT Pet,known,Pug,rejected,0.30339,,American Pit Bull Terrier,,,,,,
+pug_198,Oxford-IIIT Pet,known,Pug,accepted,1.119947,Pug,Pug,drooping,drooping,short,short,no,no
+pug_199,Oxford-IIIT Pet,known,Pug,accepted,1.031664,Pug,Pug,,drooping,,short,,no
+pug_2,Oxford-IIIT Pet,known,Pug,accepted,1.071008,Pug,Pug,,drooping,,short,,no
+pug_28,Oxford-IIIT Pet,known,Pug,accepted,1.166295,Pug,Pug,,drooping,,short,,no
+pug_29,Oxford-IIIT Pet,known,Pug,accepted,1.209062,Pug,Pug,,drooping,,short,,no
+pug_39,Oxford-IIIT Pet,known,Pug,accepted,1.107142,Pug,Pug,,drooping,,short,,no
+pug_45,Oxford-IIIT Pet,known,Pug,accepted,1.056458,Pug,Pug,,drooping,,short,,no
+pug_60,Oxford-IIIT Pet,known,Pug,accepted,1.009837,Pug,Pug,,drooping,,short,,no
+pug_68,Oxford-IIIT Pet,known,Pug,accepted,0.974167,Pug,Pug,,drooping,,short,,no
+pug_69,Oxford-IIIT Pet,known,Pug,accepted,1.113722,Pug,Pug,,drooping,,short,,no
+pug_7,Oxford-IIIT Pet,known,Pug,accepted,0.893483,Pug,Pug,,drooping,,short,,no
+pug_76,Oxford-IIIT Pet,known,Pug,accepted,0.949327,Pug,Pug,,drooping,,short,,no
+pug_77,Oxford-IIIT Pet,known,Pug,accepted,0.837307,Pug,Pug,,drooping,,short,,no
+pug_8,Oxford-IIIT Pet,known,Pug,accepted,1.176234,Pug,Pug,,drooping,,short,,no
+pug_87,Oxford-IIIT Pet,known,Pug,accepted,1.158302,Pug,Pug,,drooping,,short,,no
+pug_9,Oxford-IIIT Pet,known,Pug,accepted,0.553075,Pug,Pug,,drooping,,short,,no
+pug_95,Oxford-IIIT Pet,known,Pug,accepted,1.156255,Pug,Pug,,drooping,,short,,no
+pug_97,Oxford-IIIT Pet,known,Pug,accepted,1.114269,Pug,Pug,,drooping,,short,,no
+saint_bernard_100,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.902013,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_105,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.89257,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_111,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.645243,Saint Bernard,Saint Bernard,,drooping,,short,,yes
+saint_bernard_120,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.62802,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_124,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.121818,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_127,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.985504,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_128,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.958633,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_135,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.859671,Saint Bernard,Saint Bernard,drooping,drooping,long,long,yes,yes
+saint_bernard_140,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.898664,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_141,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.957039,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_153,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.089479,Saint Bernard,Saint Bernard,,drooping,,unclear,,yes
+saint_bernard_154,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.84382,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_156,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.926046,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_164,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.071369,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_167,Oxford-IIIT Pet,known,Saint Bernard,rejected,-0.108804,,English Setter,,,,,,
+saint_bernard_182,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.927832,Saint Bernard,Saint Bernard,drooping,drooping,long,long,yes,yes
+saint_bernard_191,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.925863,Saint Bernard,Saint Bernard,,drooping,,short,,yes
+saint_bernard_193,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.858632,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_2,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.879323,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_27,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.829561,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_29,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.693901,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_31,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.01876,Saint Bernard,Saint Bernard,,drooping,,short,,yes
+saint_bernard_40,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.061227,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_42,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.609353,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_5,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.791171,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_55,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.081096,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_56,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.897317,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_59,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.610885,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_82,Oxford-IIIT Pet,known,Saint Bernard,accepted,0.768874,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_84,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.014667,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+saint_bernard_87,Oxford-IIIT Pet,known,Saint Bernard,accepted,1.133893,Saint Bernard,Saint Bernard,,drooping,,long,,yes
+samoyed_107,Oxford-IIIT Pet,known,Samoyed,accepted,0.77305,Samoyed,Samoyed,,upright,,long,,no
+samoyed_113,Oxford-IIIT Pet,known,Samoyed,accepted,0.79472,Samoyed,Samoyed,,upright,,long,,no
+samoyed_116,Oxford-IIIT Pet,known,Samoyed,accepted,0.872816,Samoyed,Samoyed,,upright,,long,,no
+samoyed_119,Oxford-IIIT Pet,known,Samoyed,accepted,0.699289,Samoyed,Samoyed,,upright,,long,,no
+samoyed_121,Oxford-IIIT Pet,known,Samoyed,accepted,0.717886,Samoyed,Samoyed,,upright,,long,,no
+samoyed_123,Oxford-IIIT Pet,known,Samoyed,accepted,0.857065,Samoyed,Samoyed,,upright,,long,,no
+samoyed_125,Oxford-IIIT Pet,known,Samoyed,accepted,0.761611,Samoyed,Samoyed,,upright,,long,,no
+samoyed_128,Oxford-IIIT Pet,known,Samoyed,accepted,0.619006,Samoyed,Samoyed,,upright,,long,,no
+samoyed_13,Oxford-IIIT Pet,known,Samoyed,accepted,0.644653,Samoyed,Samoyed,,upright,,long,,no
+samoyed_139,Oxford-IIIT Pet,known,Samoyed,accepted,0.671443,Samoyed,Samoyed,,upright,,long,,no
+samoyed_140,Oxford-IIIT Pet,known,Samoyed,accepted,0.542752,Pomeranian,Pomeranian,,upright,,long,,no
+samoyed_141,Oxford-IIIT Pet,known,Samoyed,accepted,0.554238,Samoyed,Samoyed,,upright,,long,,no
+samoyed_144,Oxford-IIIT Pet,known,Samoyed,accepted,0.943668,Samoyed,Samoyed,unclear,upright,long,long,no,no
+samoyed_152,Oxford-IIIT Pet,known,Samoyed,accepted,0.888251,Samoyed,Samoyed,,upright,,long,,no
+samoyed_16,Oxford-IIIT Pet,known,Samoyed,accepted,0.74463,Samoyed,Samoyed,,upright,,long,,no
+samoyed_165,Oxford-IIIT Pet,known,Samoyed,accepted,0.636122,Samoyed,Samoyed,,upright,,long,,no
+samoyed_167,Oxford-IIIT Pet,known,Samoyed,accepted,0.756731,Samoyed,Samoyed,,upright,,long,,no
+samoyed_171,Oxford-IIIT Pet,known,Samoyed,accepted,0.631093,Samoyed,Samoyed,upright,upright,long,long,no,no
+samoyed_199,Oxford-IIIT Pet,known,Samoyed,accepted,0.834608,Samoyed,Samoyed,,upright,,long,,no
+samoyed_22,Oxford-IIIT Pet,known,Samoyed,accepted,0.763625,Samoyed,Samoyed,,upright,,long,,no
+samoyed_31,Oxford-IIIT Pet,known,Samoyed,accepted,0.766259,Samoyed,Samoyed,,upright,,long,,no
+samoyed_41,Oxford-IIIT Pet,known,Samoyed,accepted,0.896271,Samoyed,Samoyed,,upright,,long,,no
+samoyed_55,Oxford-IIIT Pet,known,Samoyed,accepted,0.744258,Samoyed,Samoyed,,upright,,long,,no
+samoyed_71,Oxford-IIIT Pet,known,Samoyed,accepted,0.748895,Samoyed,Samoyed,,upright,,long,,no
+samoyed_76,Oxford-IIIT Pet,known,Samoyed,accepted,0.808332,Samoyed,Samoyed,,upright,,long,,no
+samoyed_77,Oxford-IIIT Pet,known,Samoyed,accepted,0.789545,Samoyed,Samoyed,,upright,,long,,no
+samoyed_8,Oxford-IIIT Pet,known,Samoyed,accepted,0.549832,Samoyed,Samoyed,,upright,,long,,no
+samoyed_84,Oxford-IIIT Pet,known,Samoyed,accepted,0.686599,Samoyed,Samoyed,,upright,,long,,no
+samoyed_85,Oxford-IIIT Pet,known,Samoyed,accepted,0.734743,Samoyed,Samoyed,,upright,,long,,no
+samoyed_94,Oxford-IIIT Pet,known,Samoyed,accepted,0.554542,Samoyed,Samoyed,,upright,,long,,no
+samoyed_98,Oxford-IIIT Pet,known,Samoyed,accepted,0.705955,Samoyed,Samoyed,,upright,,long,,no
+scottish_terrier_102,Oxford-IIIT Pet,known,Scottish Terrier,rejected,0.051893,,Chihuahua,,,,,,
+scottish_terrier_112,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.889972,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_115,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.911363,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_129,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.754143,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_132,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.959544,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_136,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.414975,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_142,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.780716,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_144,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.586417,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_151,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.839199,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_158,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.975541,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_163,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.907006,Scottish Terrier,Scottish Terrier,upright,upright,long,long,no,no
+scottish_terrier_166,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.728331,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_178,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.483165,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_193,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.656942,Scottish Terrier,Scottish Terrier,upright,upright,long,long,no,no
+scottish_terrier_194,Oxford-IIIT Pet,known,Scottish Terrier,accepted,1.02217,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_199,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.526797,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_22,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.916483,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_27,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.548474,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_28,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.871803,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_33,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.714456,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_57,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.789318,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_63,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.855155,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_65,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.907757,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_74,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.405174,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_75,Oxford-IIIT Pet,known,Scottish Terrier,rejected,0.300993,,Scottish Terrier,,,,,,
+scottish_terrier_80,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.966113,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_85,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.424838,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_86,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.582264,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+scottish_terrier_88,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.890073,Scottish Terrier,Scottish Terrier,,upright,,long,,unclear
+scottish_terrier_95,Oxford-IIIT Pet,known,Scottish Terrier,accepted,0.6573,Scottish Terrier,Scottish Terrier,,upright,,long,,no
+shiba_inu_1,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.363177,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_101,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.450042,Shiba Inu,Shiba Inu,,upright,,unclear,,yes
+shiba_inu_105,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.581277,Shiba Inu,Shiba Inu,,upright,,short,,unclear
+shiba_inu_113,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.741768,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_114,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.832757,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_118,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.643786,Shiba Inu,Shiba Inu,upright,upright,short,short,yes,yes
+shiba_inu_12,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.701248,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_125,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.856094,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_130,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.626473,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_152,Oxford-IIIT Pet,known,Shiba Inu,rejected,0.254971,,Shiba Inu,,,,,,
+shiba_inu_168,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.689301,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_171,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.646185,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_182,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.86413,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_186,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.601509,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_193,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.457457,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_205,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.366443,Samoyed,Samoyed,,upright,,long,,no
+shiba_inu_208,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.877115,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_212,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.413005,Shiba Inu,Shiba Inu,,upright,,short,,unclear
+shiba_inu_25,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.507851,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_37,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.751212,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_46,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.729702,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_51,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.416288,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_58,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.865222,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_59,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.867013,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_64,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.892517,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_7,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.809781,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_71,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.896804,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_83,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.625191,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_89,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.803209,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_9,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.841373,Shiba Inu,Shiba Inu,,upright,,short,,yes
+shiba_inu_97,Oxford-IIIT Pet,known,Shiba Inu,accepted,0.724044,Shiba Inu,Shiba Inu,upright,upright,unclear,unclear,yes,yes
+staffordshire_bull_terrier_105,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.432469,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_110,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.594664,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_111,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,rejected,0.268899,,Staffordshire Bull Terrier,,,,,,
+staffordshire_bull_terrier_130,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.692804,Staffordshire Bull Terrier,Staffordshire Bull Terrier,drooping,drooping,short,short,no,yes
+staffordshire_bull_terrier_133,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,rejected,0.314283,,American Bulldog,,,,,,
+staffordshire_bull_terrier_144,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.393452,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_145,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.473107,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_149,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.405429,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_156,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.412764,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_162,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.570043,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_184,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.722255,Staffordshire Bull Terrier,Staffordshire Bull Terrier,unclear,drooping,short,short,yes,yes
+staffordshire_bull_terrier_19,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,rejected,0.140365,,Staffordshire Bull Terrier,,,,,,
+staffordshire_bull_terrier_199,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.685179,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,unclear
+staffordshire_bull_terrier_201,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.703834,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_25,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.598392,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_27,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.526761,American Pit Bull Terrier,American Pit Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_30,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.56375,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,unclear
+staffordshire_bull_terrier_46,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.653403,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_49,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.680584,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_58,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.525378,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_70,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.447591,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_80,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.537839,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_81,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.68755,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_82,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.579098,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_83,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.468873,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,no
+staffordshire_bull_terrier_9,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.465106,American Bulldog,American Bulldog,,drooping,,short,,yes
+staffordshire_bull_terrier_92,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.603787,Staffordshire Bull Terrier,Staffordshire Bull Terrier,,drooping,,short,,yes
+staffordshire_bull_terrier_93,Oxford-IIIT Pet,known,Staffordshire Bull Terrier,accepted,0.49028,American Bulldog,American Bulldog,,drooping,,short,,yes
+wheaten_terrier_112,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.866076,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_12,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.818804,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_120,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.523277,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,unclear
+wheaten_terrier_134,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.54487,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_141,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.720836,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_149,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.813401,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_150,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.782507,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_152,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.643566,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_17,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.615483,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_176,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.774677,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_177,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.789228,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_181,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.771415,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_182,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.737781,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_193,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.818177,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_195,Oxford-IIIT Pet,known,Wheaten Terrier,rejected,0.248523,,Wheaten Terrier,,,,,,
+wheaten_terrier_197,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.843112,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_200,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.773412,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_23,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.566623,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_25,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.779623,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_27,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.652138,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,unclear
+wheaten_terrier_33,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.958959,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_36,Oxford-IIIT Pet,known,Wheaten Terrier,rejected,0.012685,,Wheaten Terrier,,,,,,
+wheaten_terrier_39,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.563515,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_54,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.744551,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_60,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.648468,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_7,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.493089,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_8,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.742444,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+wheaten_terrier_82,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.726348,Wheaten Terrier,Wheaten Terrier,unclear,drooping,long,long,no,no
+wheaten_terrier_99,Oxford-IIIT Pet,known,Wheaten Terrier,accepted,0.948951,Wheaten Terrier,Wheaten Terrier,,drooping,,long,,no
+yorkshire_terrier_105,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.759784,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_109,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.594628,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_113,Oxford-IIIT Pet,known,Yorkshire Terrier,rejected,-0.00862,,Yorkshire Terrier,,,,,,
+yorkshire_terrier_124,Oxford-IIIT Pet,known,Yorkshire Terrier,rejected,0.31551,,Yorkshire Terrier,,,,,,
+yorkshire_terrier_140,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.82493,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_141,Oxford-IIIT Pet,known,Yorkshire Terrier,rejected,0.222915,,Scottish Terrier,,,,,,
+yorkshire_terrier_144,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.547893,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_150,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.37388,Yorkshire Terrier,Yorkshire Terrier,,drooping,,long,,no
+yorkshire_terrier_153,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.441339,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_16,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.794387,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_170,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.710149,Yorkshire Terrier,Yorkshire Terrier,upright,upright,long,long,no,no
+yorkshire_terrier_173,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.825725,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_175,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.82452,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_179,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.775679,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_196,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.71367,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_197,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.529538,Yorkshire Terrier,Yorkshire Terrier,,unclear,,long,,no
+yorkshire_terrier_199,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.629673,Yorkshire Terrier,Yorkshire Terrier,drooping,upright,long,long,no,no
+yorkshire_terrier_24,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.55212,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_32,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.627845,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_36,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.542824,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_45,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.642288,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_7,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.579156,Yorkshire Terrier,Yorkshire Terrier,,unclear,,long,,unclear
+yorkshire_terrier_71,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.462704,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_76,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.728716,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_80,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.753653,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_82,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.768024,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_85,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.640198,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_88,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.72786,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_91,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.639166,Yorkshire Terrier,Yorkshire Terrier,,upright,,long,,no
+yorkshire_terrier_93,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.385,Yorkshire Terrier,Yorkshire Terrier,,drooping,,long,,unclear
+yorkshire_terrier_94,Oxford-IIIT Pet,known,Yorkshire Terrier,accepted,0.431678,Yorkshire Terrier,Yorkshire Terrier,,unclear,,long,,no

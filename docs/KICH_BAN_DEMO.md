@@ -1,10 +1,12 @@
 # Kịch bản demo và bảo vệ PetLens
 
-Tài liệu gồm hai phần khớp với hai chế độ chạy dùng chung bộ trích đặc trưng ResNet-50 `c91e31`: **Phần A** trình diễn bản mặc định gọn nhẹ thuần CPU (`PetLens 37`) và **Phần B** trình diễn bản đầy đủ 3 bài toán con có cổng từ chối OOD (`PETLENS_MODELS=v3.1`).
+> Tài liệu đối chiếu 3 chế độ chạy trên cùng `app.py` và bộ trích ResNet-50 `c91e31`: đặt `$env:PETLENS_MODELS='models'` để trình diễn đúng **báo cáo cuối kỳ V3 / bản nộp CSV**; đặt `$env:PETLENS_MODELS='v3.1'` để bật thêm đối chiếu mảng trắng nhãn người V3.1; bỏ biến môi trường để chạy **PetLens 37** gọn nhẹ thuần CPU. Xem thêm [README](../README.md).
+
+Tài liệu trình bày kịch bản demo cho cả bản gọn nhẹ thuần CPU (**Phần A · PetLens 37**) và bản đầy đủ 3 bài toán con có cổng từ chối OOD (**Phần B · V3 với `PETLENS_MODELS=models` hoặc V3.1 với `PETLENS_MODELS=v3.1`**).
 
 ## Phần A · Bản gọn nhẹ CPU mặc định (`PetLens 37`, 1–2 phút)
 
-Chạy `python -X utf8 -B app.py` khi chưa đặt `PETLENS_MODELS`. Mở [trang demo](http://127.0.0.1:5000). Phần này dùng bốn ảnh Oxford và [notebook 37 giống](../notebooks/PetLens_Training.ipynb).
+Chạy `python -X utf8 -B app.py` khi chưa đặt `PETLENS_MODELS`. Mở [trang demo](http://127.0.0.1:5000). Phần này dùng bốn ảnh Oxford và [notebook 37 giống](../notebooks/archive/PetLens_Training_37.ipynb).
 
 1. Mở mẫu **American Bulldog**, đọc tên và ba điểm dự đoán. Mỗi ảnh nhận ba lựa chọn trong danh sách đã học. Điểm ba lựa chọn có thể cộng lại dưới 100% vì còn 34 lớp khác.
 2. Chuyển sang **Abyssinian** và **Bengal**. Phân biệt nhãn giống thật của ảnh mẫu với ba thuộc tính ngoại hình bổ sung. Mô hình chỉ nhận dữ liệu ảnh.

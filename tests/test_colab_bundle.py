@@ -26,10 +26,10 @@ class ColabBundle(unittest.TestCase):
         self.assertEqual(re.findall(r"^INPUT_HASH = (.+)$", program, re.M), [repr(expected_hash)])
         return program
 
-    def test_main_notebook_and_inputs(self):
+    def test_c91e31_notebook_and_inputs(self):
         # Lượt c91e31 dùng gói phát hành riêng, khác gói V3 tạo lại từ mã nguồn hiện tại.
         expected = "11bc330576c047af76a704c7a1b5679179bcdece26c869386d2d23431c847874"
-        program = self.check_notebook("PetLens_Training.ipynb", ["I", "II", "III", "IV", "V"], expected)
+        program = self.check_notebook("archive/PetLens_Training_c91e31.ipynb", ["I", "II", "III", "IV", "V"], expected)
         self.assertLess(program.index("lock_hash = digest(RUN_DIR / 'lock.json')"),
                         program.index("evaluation_inputs(RUN_DIR)"))
         self.assertIn("INPUT_HASH=" + expected, (ROOT / "README.md").read_text(encoding="utf8"))
