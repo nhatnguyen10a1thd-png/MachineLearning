@@ -1,6 +1,6 @@
 # Dữ liệu đầu vào của PetLens V3 · c91e31
 
-[Tải petlens-colab-v3-c91e31.zip](https://github.com/nhatnguyen10a1thd-png/MachineLearning/blob/main/runs/gpu_v3_20261231_171536_c91e31/petlens-colab-v3-c91e31.zip?raw=true) · [Notebook gốc](../../notebooks/archive/PetLens_Training_c91e31.ipynb) · [Tạo CSV](../../notebooks/PetLens_Features.ipynb) · [Báo cáo](../../docs/PetLens_Bao_cao_cuoi_ky_V3.pdf)
+[Tải petlens-colab-v3-c91e31.zip](https://github.com/nhatnguyen10a1thd-png/MachineLearning/blob/main/runs/gpu_v3_20261231_171536_c91e31/petlens-colab-v3-c91e31.zip?raw=true) · [Notebook gốc](../../notebooks/archive/PetLens_Training_c91e31.ipynb) · [Tạo CSV](../../notebooks/PetLens_Features.ipynb) · [Báo cáo](../../docs/BaoCaoCuoiKy_MachineLearning.pdf)
 
 Chọn tệp ZIP 91.370.023 byte khi ô chuẩn bị dữ liệu trên Colab yêu cầu. Không chọn tệp kết quả `petlens_gpu_*.zip`. Nếu Git LFS mới tải tệp con trỏ, chạy lệnh sau ở thư mục gốc của kho.
 

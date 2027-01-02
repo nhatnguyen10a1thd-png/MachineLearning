@@ -1,7 +1,7 @@
 # PetLens V3 · Gói nộp & Hướng dẫn chạy
 
 **Gói nộp chính (3 tệp):**
-- [Báo cáo cuối kỳ PDF](docs/PetLens_Bao_cao_cuoi_ky_V3.pdf) · [Bản Word chỉnh sửa](docs/PetLens_Bao_cao_cuoi_ky_V3.docx)
+- [Báo cáo cuối kỳ PDF](docs/BaoCaoCuoiKy_MachineLearning.pdf) · [Bản Word chỉnh sửa](docs/BaoCaoCuoiKy_MachineLearning.docx)
 - [Notebook huấn luyện nộp](notebooks/PetLens_Training.ipynb) (chạy CPU từ CSV, 5 giai đoạn / 14 bước)
 - [Slide thuyết trình 15 phút](docs/PetLens_Presentation_15m.pptx) (15 slide chính + 3 phụ lục Q&A)
 

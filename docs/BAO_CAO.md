@@ -1,6 +1,6 @@
 # PetLens · Nhận diện giống chó mèo và đặc điểm ngoại hình
 
-> **Gói nộp chính (3 tệp):** [Báo cáo cuối kỳ PDF](PetLens_Bao_cao_cuoi_ky_V3.pdf) · [Notebook huấn luyện từ CSV](../notebooks/PetLens_Training.ipynb) · [Slide 15 phút](PetLens_Presentation_15m.pptx). Tài liệu `BAO_CAO.md` này là nhật ký thực nghiệm đầy đủ trên GitHub (các thí nghiệm mở rộng được tóm lược tại Mục 4.6.8 của báo cáo PDF). Để chạy Flask từ ảnh gốc, xem [README](../README.md).
+> **Gói nộp chính (3 tệp):** [Báo cáo cuối kỳ PDF](BaoCaoCuoiKy_MachineLearning.pdf) · [Notebook huấn luyện từ CSV](../notebooks/PetLens_Training.ipynb) · [Slide 15 phút](PetLens_Presentation_15m.pptx). Tài liệu `BAO_CAO.md` này là nhật ký thực nghiệm đầy đủ trên GitHub (các thí nghiệm mở rộng được tóm lược tại Mục 4.6.8 của báo cáo PDF). Để chạy Flask từ ảnh gốc, xem [README](../README.md).
 >
 > **Chú thích nhanh các mã định danh kỹ thuật trong nhật ký này:**
 > - `c91e31`: mã rút gọn (6 ký tự cuối) của lượt huấn luyện GPU T4 chính thức (`runs/gpu_v3_20261231_171536_c91e31/`), nơi tinh chỉnh ResNet-50 và chốt phép chia `splits.csv`.
@@ -811,7 +811,7 @@ Tuy nhiên, các thí nghiệm mở rộng cũng chỉ ra ba hạn chế thực 
 
 ## Phụ lục · Đối chiếu với tiêu chí chấm và câu hỏi bảo vệ
 
-Đối chiếu theo [rubric của đồ án](RUBRIC_CHAM_DIEM.md). Các mục dưới đây chỉ dẫn tới minh chứng trong [notebook nộp V3 đọc CSV](../notebooks/PetLens_Training.ipynb), [notebook PetLens 37](../notebooks/archive/PetLens_Training_37.ipynb) (tái lập CPU), [notebook V3 gốc](../notebooks/archive/PetLens_Training_c91e31.ipynb) (huấn luyện ResNet-50 & cổng OOD trên Colab T4) và [báo cáo cuối kỳ PDF](PetLens_Bao_cao_cuoi_ky_V3.pdf).
+Đối chiếu theo [rubric của đồ án](RUBRIC_CHAM_DIEM.md). Các mục dưới đây chỉ dẫn tới minh chứng trong [notebook nộp V3 đọc CSV](../notebooks/PetLens_Training.ipynb), [notebook PetLens 37](../notebooks/archive/PetLens_Training_37.ipynb) (tái lập CPU), [notebook V3 gốc](../notebooks/archive/PetLens_Training_c91e31.ipynb) (huấn luyện ResNet-50 & cổng OOD trên Colab T4) và [báo cáo cuối kỳ PDF](BaoCaoCuoiKy_MachineLearning.pdf).
 
 | Tiêu chí | Minh chứng | Điều cần trình bày |
 |---|---|---|
