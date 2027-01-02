@@ -5,7 +5,7 @@
 - [Notebook huấn luyện nộp](notebooks/PetLens_Training.ipynb) (chạy CPU từ CSV, 5 giai đoạn / 14 bước)
 - [Slide thuyết trình 15 phút](docs/PetLens_Presentation_15m.pptx) (15 slide chính + 3 phụ lục Q&A)
 
-**Bản nộp V3** huấn luyện từ CSV trên Colab T4 (`csv_20270102_045337_613612`). Bản demo Flask nhận ảnh gốc bằng bộ trọng số `c91e31`. Hai bản cùng nhận diện 37 giống chó mèo, dự đoán ba đặc điểm ngoại hình và có thể từ chối ảnh ngoài phạm vi. Các tài nguyên đối chiếu khác (CSV đặc trưng, notebook tạo CSV, báo cáo thực nghiệm mở rộng [BAO_CAO.md](docs/BAO_CAO.md), kịch bản demo [KICH_BAN_DEMO.md](docs/KICH_BAN_DEMO.md), mã nguồn Flask và bộ kiểm thử **58/58 unit tests**) được lưu đầy đủ trong kho GitHub này.
+**Bản nộp V3** huấn luyện từ CSV trên Colab T4 (kết quả tại [lượt chạy từ CSV](runs/csv_20270102_045337_613612/)). Bản demo Flask nhận ảnh gốc bằng bộ trọng số của [lượt huấn luyện GPU gốc](runs/gpu_v3_20261231_171536_c91e31/). Hai bản cùng nhận diện 37 giống chó mèo, dự đoán ba đặc điểm ngoại hình và có thể từ chối ảnh ngoài phạm vi. Các tài nguyên đối chiếu khác (CSV đặc trưng, notebook tạo CSV, báo cáo thực nghiệm mở rộng [BAO_CAO.md](docs/BAO_CAO.md), kịch bản demo [KICH_BAN_DEMO.md](docs/KICH_BAN_DEMO.md), mã nguồn Flask và bộ kiểm thử **58/58 unit tests**) được lưu đầy đủ trong kho GitHub này.
 
 ## Hai notebook và một CSV
 

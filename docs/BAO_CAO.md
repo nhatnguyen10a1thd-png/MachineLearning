@@ -1,6 +1,12 @@
 # PetLens · Nhận diện giống chó mèo và đặc điểm ngoại hình
 
 > **Gói nộp chính (3 tệp):** [Báo cáo cuối kỳ PDF](PetLens_Bao_cao_cuoi_ky_V3.pdf) · [Notebook huấn luyện từ CSV](../notebooks/PetLens_Training.ipynb) · [Slide 15 phút](PetLens_Presentation_15m.pptx). Tài liệu `BAO_CAO.md` này là nhật ký thực nghiệm đầy đủ trên GitHub (các thí nghiệm mở rộng được tóm lược tại Mục 4.6.8 của báo cáo PDF). Để chạy Flask từ ảnh gốc, xem [README](../README.md).
+>
+> **Chú thích nhanh các mã định danh kỹ thuật trong nhật ký này:**
+> - `c91e31`: mã rút gọn (6 ký tự cuối) của lượt huấn luyện GPU T4 chính thức (`runs/gpu_v3_20261231_171536_c91e31/`), nơi tinh chỉnh ResNet-50 và chốt phép chia `splits.csv`.
+> - `36f643`: mã rút gọn của lượt huấn luyện GPU T4 ban đầu dùng làm mốc đối chứng (`runs/gpu_70_15_15_20261231_083006_36f643/`).
+> - `613612`: mã rút gọn của lượt huấn luyện nộp bài từ tệp CSV (`runs/csv_20270102_045337_613612/`).
+> - `d0a7fb8`: mã commit cố định của bộ dữ liệu mèo bổ sung `mus4towa/cat_breeds_dataset` trên Hugging Face.
 
 ## Kết quả bản nộp từ CSV
 

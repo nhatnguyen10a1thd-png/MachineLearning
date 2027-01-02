@@ -394,7 +394,7 @@ def apply_chrome(slide, kicker, title, page_label, time_badge=None):
     # Chân trang
     add_rule(slide, MARGIN_X, 7.06, CONTENT_W, color=RULE, thickness_pt=0.65)
     add_text(slide, MARGIN_X, 7.11, 7.8, 0.25,
-             "PetLens  ·  Đồ án Học máy  ·  V3 (CSV & c91e31), V3.1 & PetLens 37",
+             "PetLens  ·  Đồ án Học máy  ·  V3 (CSV & bản GPU gốc), V3.1 & PetLens 37",
              font=FONT_SANS, size=8.3, color=MUTED, margin=(0, 0, 0, 0))
     add_text(slide, 13.333 - MARGIN_X - 2.0, 7.11, 2.0, 0.25, page_label,
              font=FONT_SERIF, size=9.2, color=NAVY, bold=True,
@@ -428,7 +428,7 @@ def build_slide_01_cover(prs):
              font=FONT_SERIF, size=20, color=INK, italic=False,
              line_spacing=1.22, margin=(0, 0, 0, 0))
     add_text(slide, lx, 3.22, lw, 0.56,
-             "Bản nộp V3 đọc CSV (PetLens_Training.ipynb · 14 bước), kiến trúc 3 bài toán con có cổng OOD (c91e31), kiểm chứng mù 407 nhãn (V3.1) & bản CPU gọn nhẹ (PetLens 37).",
+             "Bản nộp V3 đọc CSV (PetLens_Training.ipynb · 14 bước), kiến trúc 3 bài toán con có cổng OOD (lượt GPU gốc), kiểm chứng mù 407 nhãn (V3.1) & bản CPU gọn nhẹ (PetLens 37).",
              font=FONT_SANS, size=11.0, color=MUTED, line_spacing=1.25, margin=(0, 0, 0, 0))
 
     # 3 huy hiệu chỉ số cốt lõi
@@ -439,21 +439,20 @@ def build_slide_01_cover(prs):
     add_pill(slide, lx + 4.10, 4.02, 1.80, 0.36, "58/58 Unit Tests",
              fill=UMBER_SOFT, border=UMBER, color=UMBER, size=9.5)
 
-    # Khung thông tin người trình bày (dễ điền trực tiếp trong PowerPoint)
+    # Khung thông tin nhóm thực hiện (đồng bộ theo báo cáo cuối kỳ V3)
     add_rect(slide, lx, 4.68, 5.95, 1.92, fill=CARD, border=BORDER, border_pt=0.75)
     add_rect(slide, lx, 4.68, 0.06, 1.92, fill=NAVY, border=None)
     add_text(slide, lx + 0.18, 4.78, 5.6, 0.22,
-             "THÔNG TIN BÁO CÁO (CHỈNH SỬA TRỰC TIẾP)",
+             "THÔNG TIN BÁO CÁO",
              font=FONT_SANS, size=8.0, color=UMBER, bold=True, margin=(0, 0, 0, 0))
     meta_items = [
-        ("Sinh viên / Nhóm:  ", "[Nhập họ tên sinh viên hoặc nhóm]"),
-        ("MSSV:  ", "[Nhập mã số sinh viên]"),
-        ("Giảng viên hướng dẫn:  ", "[Nhập họ tên GVHD]"),
-        ("Trường / Khoa · Ngày bảo vệ:  ", "[Nhập tên trường/khoa · DD/MM/YYYY]"),
+        ("Nhóm thực hiện:  ", "Hà Nguyễn Nhật Nguyên (24110288) · Võ Lê Vương (24110391) · Nông Văn Cường (24110176)"),
+        ("Giảng viên hướng dẫn:  ", "TS. Phan Thị Huyền Trang"),
+        ("Đơn vị · Thời gian:  ", "Trường ĐH Công nghệ Kỹ thuật TP.HCM · Khoa CNTT · 01/2027"),
         ("GitHub:  ", "github.com/nhatnguyen10a1thd-png/MachineLearning"),
     ]
     add_rich_bullets(slide, lx + 0.18, 5.04, 5.62, 1.50, meta_items,
-                     size=10.0, bullet_char="", space_after=4.2, line_spacing=1.15,
+                     size=9.4, bullet_char="", space_after=5.0, line_spacing=1.18,
                      margin=(0, 0, 0, 0))
 
     # Cột phải: Bảng mẫu ảnh archival 2×2
@@ -545,13 +544,13 @@ def build_slide_02_problem(prs):
 
     # Bảng so sánh 2 cấu hình triển khai thống nhất
     add_text(slide, MARGIN_X, 4.18, CONTENT_W, 0.24,
-             "MỘT ĐỒ ÁN THỐNG NHẤT  ·  BA CHẾ ĐỘ TRIỂN KHAI (DÙNG CHUNG RESNET-50 c91e31)",
+             "MỘT ĐỒ ÁN THỐNG NHẤT  ·  BA CHẾ ĐỘ TRIỂN KHAI (DÙNG CHUNG RESNET-50 TINH CHỈNH)",
              font=FONT_SANS, size=8.6, color=UMBER, bold=True, margin=(0, 0, 0, 0))
     headers = ["Chế độ chạy", "Lệnh khởi động", "Phạm vi bài toán", "Tài nguyên & Mô hình", "Notebook / Nguồn tái lập"]
     rows = [
         ["PetLens V3\n(bản nộp chính)",
          "$env:PETLENS_MODELS='models'\npython -X utf8 -B app.py",
-         "Đủ 3 bài toán con + cổng OOD (c91e31);\nkhớp 100% bản nộp CSV trên T4",
+         "Đủ 3 bài toán con + cổng OOD (bản GPU gốc);\nkhớp 100% bản nộp CSV trên T4",
          "ResNet-50 + CLIP + SigLIP2\n(chấm bài chỉ cần CSV trên CPU)",
          "notebooks/PetLens_Training.ipynb\n+ petlens_features.csv (14 bước)"],
         ["PetLens V3.1\n(bản vá mảng trắng)",
@@ -580,7 +579,7 @@ def build_slide_02_problem(prs):
     add_notes(slide, """[0:40 – 1:30 | 50 giây]
 - Vấn đề thực tế rất rõ: một bộ phân loại đóng chỉ học 37 giống vẫn buộc phải chọn một trong 37 nhãn khi nhận ảnh giống lạ, chó lai hay đồ vật.
 - Vì vậy PetLens chia thành 3 bài toán con: (1) nhận diện 37 giống, (2) dự đoán 3 đặc điểm ngoại hình có ngưỡng "Chưa đủ chắc" và (3) cổng từ chối OOD với mục tiêu kép ≥90% nhận quen và >90% loại giống lạ.
-- Điểm quan trọng về tính thống nhất: toàn bộ đồ án dùng chung backbone ResNet-50 c91e31. Bản nộp chính là PetLens V3 đọc CSV (notebooks/PetLens_Training.ipynb + petlens_features.csv) chạy được trên CPU. Khi demo Flask từ ảnh gốc có 3 chế độ: V3 (PETLENS_MODELS=models), V3.1 (vá mảng trắng nhãn người) và PetLens 37 mặc định gọn nhẹ thuần CPU.
+- Điểm quan trọng về tính thống nhất: toàn bộ đồ án dùng chung backbone ResNet-50 đã tinh chỉnh ở lượt GPU gốc. Bản nộp chính là PetLens V3 đọc CSV (notebooks/PetLens_Training.ipynb + petlens_features.csv) chạy được trên CPU. Khi demo Flask từ ảnh gốc có 3 chế độ: V3 (PETLENS_MODELS=models), V3.1 (vá mảng trắng nhãn người) và PetLens 37 mặc định gọn nhẹ thuần CPU.
 - [Chuyển ý]: Tiếp theo là quy trình 5 giai đoạn, 14 bước và nền tảng lý thuyết em đã áp dụng.""")
 
 
@@ -627,7 +626,7 @@ def build_slide_03_pipeline(prs):
     # Nhấn mạch tái lập song song
     add_rect(slide, MARGIN_X, 3.34, CONTENT_W, 0.34, fill=SAND, border=RULE, border_pt=0.6)
     add_text(slide, MARGIN_X + 0.14, 3.38, CONTENT_W - 0.28, 0.26,
-             "Tái lập trọn vẹn:   Bản nộp CPU đọc CSV (PetLens_Training.ipynb + petlens_features.csv, 14 bước)   |   Tái lập gốc Colab T4 (PetLens_Features.ipynb & c91e31 khóa SHA-256)",
+             "Tái lập trọn vẹn:   Bản nộp CPU đọc CSV (PetLens_Training.ipynb + petlens_features.csv, 14 bước)   |   Tái lập gốc Colab T4 (PetLens_Features.ipynb & khóa SHA-256)",
              font=FONT_SANS, size=8.9, color=NAVY, bold=True,
              align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE, margin=(0, 0, 0, 0))
 
@@ -823,7 +822,7 @@ def build_slide_06_architecture(prs):
              "Đã xoay EXIF, co giãn giữ tỷ lệ & đệm viền (124, 116, 104)", fill=SAND, border=UMBER, tcolor=UMBER)
     add_arrow_down(slide, lx + lw / 2 - 0.10, 2.32, 0.20, 0.20, fill=NAVY)
 
-    arch_box(cx - 0.25, 2.56, bw + 0.50, 0.88, "ResNet-50 (IMAGENET1K_V2) · c91e31",
+    arch_box(cx - 0.25, 2.56, bw + 0.50, 0.88, "ResNet-50 (ImageNet V2 · lượt GPU gốc)",
              "Đóng băng conv1..layer2 (BatchNorm eval) · Tinh chỉnh layer3 & layer4\nAdamW (wd = 0,01) · OneCycleLR · Batch 48 · 8 epoch · Tesla T4 (151–156s)",
              fill=NAVY_SOFT, border=NAVY, tcolor=NAVY)
     add_arrow_down(slide, lx + lw / 2 - 0.10, 3.48, 0.20, 0.20, fill=NAVY)
@@ -902,7 +901,7 @@ def build_slide_07_breed37(prs):
     # Trái giữa: Thiết kế thí nghiệm + Bảng 4 dòng test
     lx, lw = MARGIN_X, 6.85
     add_text(slide, lx, 2.44, lw, 0.22,
-             "SO SÁNH TRÊN CÙNG 1.099 ẢNH OXFORD TEST (CỐ ĐỊNH ENCODER c91e31)",
+             "SO SÁNH TRÊN CÙNG 1.099 ẢNH OXFORD TEST (CỐ ĐỊNH ENCODER GPU GỐC)",
              font=FONT_SANS, size=8.5, color=UMBER, bold=True, margin=(0, 0, 0, 0))
     headers = ["Cấu hình", "Đúng", "Top-1", "Top-3", "Macro-F1", "Log loss", "ECE"]
     rows = [
@@ -942,7 +941,7 @@ def build_slide_07_breed37(prs):
              anchor=MSO_ANCHOR.MIDDLE, line_spacing=1.12, margin=(0, 0, 0, 0))
 
     add_notes(slide, """[4:45 – 5:40 | 55 giây]
-- Ở nhánh PetLens 37, ta cố định ResNet-50 c91e31 để chạy thuần CPU và thử học lại Softmax trên đủ 5.130 ảnh train với 4 mức C và tùy chọn lật ngang (TTA 2 hướng).
+- Ở nhánh PetLens 37, ta cố định bộ trích đặc trưng ResNet-50 từ lượt GPU gốc để chạy thuần CPU và thử học lại Softmax trên đủ 5.130 ảnh train với 4 mức C và tùy chọn lật ngang (TTA 2 hướng).
 - Trên 886 ảnh validation, C=1.000 hai hướng đứng đầu (842/886). Sau đó khớp nhiệt độ toàn cục T=1,1273 trên 213 ảnh riêng.
 - Tuy nhiên khi mở test (1.099 ảnh Oxford), ứng viên sửa được 5 lỗi nhưng lại làm sai thêm 8 ảnh mới — chênh lệch −3 ảnh, khoảng bootstrap 95% từ −0,91 đến +0,36 điểm %, chưa có ý nghĩa thống kê.
 - Vì vậy nhóm quyết định giữ nguyên bộ phân loại V3 một hướng kết hợp T=0,8871 cho bản demo CPU mặc định: đạt 95,36% Top-1, 99,09% Top-3, 95,37% Macro-F1 và giảm log loss từ 0,1921 xuống 0,1904 (dù ECE tăng nhẹ 0,10 điểm %). Ta ghi rõ đây là quyết định sau khi xem test.
@@ -1084,7 +1083,7 @@ def build_slide_09_attributes(prs):
     add_notes(slide, """[6:30 – 7:25 | 55 giây]
 - Vì 407 nhãn ngoại hình ban đầu do AI gán, nhóm xây dựng hẳn một ứng dụng web duyệt mù (tools/review_attributes.py) ẩn mặc định nhãn AI để tránh thiên lệch neo giữ.
 - Đã duyệt đủ 407/407 ảnh (399 ảnh mù hoàn toàn). Dáng tai và độ dài lông đồng thuận rất cao (κ = 0,769 và 0,733), riêng mảng lông trắng thấp nhất (κ = 0,381; 69 ảnh AI ghi Không nhưng người ghi Có).
-- Khi huấn luyện lại bằng nhãn người trên đặc trưng c91e31 cố định, chỉ nhánh mảng trắng tăng rõ rệt (73,16% → 84,21%), còn tai và lông giảm nhẹ. Do đó V3.1 chỉ thay đúng 3 tham số của nhánh mảng trắng.
+- Khi huấn luyện lại bằng nhãn người trên đặc trưng của lượt GPU gốc cố định, chỉ nhánh mảng trắng tăng rõ rệt (73,16% → 84,21%), còn tai và lông giảm nhẹ. Do đó V3.1 chỉ thay đúng 3 tham số của nhánh mảng trắng.
 - Trên giao diện V3.1, số câu trả lời mảng trắng đúng sau lọc tăng từ 36 lên 44 trên 57 ảnh test mù rõ. Ta vẫn ghi rõ CI 95% còn chứa 0 và cần người duyệt thứ hai.
 - [Chuyển ý]: Bây giờ đến nhánh 3 — hành trình phát triển cổng từ chối OOD.""")
 
@@ -1092,7 +1091,7 @@ def build_slide_09_attributes(prs):
 def build_slide_10_ood(prs):
     slide = prs.slides.add_slide(prs.slide_layouts[6])
     apply_chrome(slide, "Chương 4  ·  Mục 4.5.3–4.5.4 · Tiến hóa cổng từ chối OOD",
-                 "Tiến hóa cổng từ chối: Max-Softmax → CLIP → V5.9 → V3",
+                 "Tiến hóa cổng từ chối: Max-Softmax → CLIP → Mốc trước V3 → V3",
                  "10 / 15", "7:25 – 8:20")
 
     # Trái trên: Bảng tiến hóa
@@ -1105,8 +1104,8 @@ def build_slide_10_ood(prs):
         ["A0 · Max-Softmax (Hendrycks)", "69,61%", "97,89%", "48,80%", "81,01%"],
         ["A1 · ResNet 2-tín hiệu Logistic", "77,56%", "95,79%", "60,84%", "74,05%"],
         ["A2 · ResNet + CLIP text-margin", "88,34%", "88,42%", "78,92%", "78,48%"],
-        ["V5.9 · Tích hợp (+SigLIP2 mèo)", "92,05%", "96,84%", "81,93%", "77,85%"],
-        ["A5 · Full V3 (c91e31 · xuất xưởng)", "93,64%", "93,68%", "86,75%", "93,04%"],
+        ["Mốc trước V3 (+SigLIP2 mèo)", "92,05%", "96,84%", "81,93%", "77,85%"],
+        ["A5 · Full V3 (xuất xưởng)", "93,64%", "93,68%", "86,75%", "93,04%"],
     ]
     aligns = [PP_ALIGN.LEFT] + [PP_ALIGN.RIGHT] * 4
     add_table(slide, lx, 1.48,
@@ -1128,7 +1127,7 @@ def build_slide_10_ood(prs):
     # Hàng dưới: Hình 28b_v3_external.png (tỷ lệ 2.597 → rộng 12.23 cao ~2.80)
     add_picture_fit(slide, "docs/figures/28b_v3_external.png", MARGIN_X, 3.96, 8.95, 2.90,
                     frame=True, pad=0.06,
-                    caption="Đối chiếu V3 vs V5.9 trên lượt Colab T4 c91e31 (đợt 2 riêng: 88,57% nhận quen / 98,48% loại lạ)")
+                    caption='Đối chiếu V3 với mốc trước V3 (nhãn "Mốc 5.9" trên biểu đồ) — đợt 2 riêng: 88,57% nhận quen / 98,48% loại lạ')
 
     # Thẻ lưu ý nhỏ bên phải hình 28b
     nx, nw = MARGIN_X + 9.20, CONTENT_W - 9.20
@@ -1142,7 +1141,7 @@ def build_slide_10_ood(prs):
     ], size=9.1, bullet_color=TERRA, space_after=5.5, line_spacing=1.16)
 
     add_notes(slide, """[7:25 – 8:20 | 55 giây]
-- Bảng trên cho thấy từng bước nâng cấp cổng từ chối OOD: từ Max-Softmax (chỉ nhận 48,80% mèo quen ngoài Oxford), thêm ResNet 2 tín hiệu, rồi CLIP text-margin, rồi SigLIP2 cho nhánh mèo (V5.9), và cuối cùng là V3 kết hợp margin + vector ảnh.
+- Bảng trên cho thấy từng bước nâng cấp cổng từ chối OOD: từ Max-Softmax (chỉ nhận 48,80% mèo quen ngoài Oxford), thêm ResNet 2 tín hiệu, rồi CLIP text-margin, rồi SigLIP2 cho nhánh mèo (mốc trước V3), và cuối cùng là V3 kết hợp margin + vector ảnh.
 - Trên test 1.249 ảnh, V3 đạt đồng thời 93,64% nhận quen và 93,68% loại lạ, nâng tỷ lệ ảnh Oxford hiển thị đúng từ 77,25% (mốc T4 ban đầu) lên 90,72% (997/1.099), chỉ còn ẩn 51 dự đoán đúng. Đặc biệt 0/836 ảnh chó bị thay đổi quyết định.
 - Ta cũng tách bạch rõ: trên 166 mèo quen ngoài Oxford, nhận qua cổng là 144 ảnh (86,75%) nhưng trả đúng giống là 132 ảnh (79,52%).
 - [Chuyển ý]: Một câu hỏi phản biện quan trọng: 98,48% loại lạ ở đợt 2 có giữ được trên giống mèo hoàn toàn chưa từng thấy không? Ta xem slide 11.""")
@@ -1333,10 +1332,10 @@ def build_slide_14_post_demo(prs):
         add_kpi_card(slide, MARGIN_X + i * (cw + 0.12), 1.22, cw, 1.26, val, lbl, sub,
                      accent=acc, fill=TERRA_SOFT if i == 3 else CARD, value_size=21.5)
 
-    # Hình 22b_v3_errors.png (của lượt V3 c91e31 — khớp tuyệt đối báo cáo cuối kỳ)
+    # Hình 22b_v3_errors.png (của lượt V3 GPU gốc — khớp tuyệt đối báo cáo cuối kỳ)
     add_picture_fit(slide, "docs/figures/22b_v3_errors.png", MARGIN_X, 2.60, 8.85, 4.22,
                     frame=True, pad=0.06,
-                    caption="Bốn nhóm sai số của V3 (c91e31): sai giống sau lọc (n=39), từ chối nhầm (n=72), giống lạ lọt cổng (n=6) và chó lai (n=3)")
+                    caption="Bốn nhóm sai số của V3 (bản GPU gốc): sai giống sau lọc (n=39), từ chối nhầm (n=72), giống lạ lọt cổng (n=6) và chó lai (n=3)")
 
     # Cột phải: Đánh giá tính ổn định & ứng dụng
     rx, rw = MARGIN_X + 9.10, CONTENT_W - 9.10
@@ -1352,7 +1351,7 @@ def build_slide_14_post_demo(prs):
 
     add_notes(slide, """[14:00 – 14:35 | 35 giây]
 - Bảng trên tổng hợp đầy đủ 14 ca kiểm thử thật qua POST /predict của Flask CPU: 3 ca chuẩn, 2 ca kích hoạt trạng thái "Chưa đủ chắc", 4 ca từ chối đúng (bao gồm mèo Lykoi zero-shot và chó lai), cùng 5 ca phản ví dụ & kiểm thử biên.
-- Biểu đồ bên dưới minh họa đúng 4 nhóm sai số của bản V3 c91e31: sai giống sau lọc (n=39, ví dụ Abyssinian→Ragdoll, Bengal→Egyptian Mau), từ chối nhầm ảnh quen (n=72), giống lạ lọt cổng (n=6, ví dụ hai ảnh Great Dane→Boxer) và chó lai lọt cổng (n=3).
+- Biểu đồ bên dưới minh họa đúng 4 nhóm sai số của bản V3 GPU gốc: sai giống sau lọc (n=39, ví dụ Abyssinian→Ragdoll, Bengal→Egyptian Mau), từ chối nhầm ảnh quen (n=72), giống lạ lọt cổng (n=6, ví dụ hai ảnh Great Dane→Boxer) và chó lai lọt cổng (n=3).
 - Hệ thống chặn tốt các tệp lỗi, ảnh quá dung lượng và tự xoay đúng ảnh EXIF. Thời gian suy luận ổn định trên CPU thông thường.
 - [Chuyển ý]: Cuối cùng, em xin tổng kết kết quả, hạn chế và hướng phát triển.""")
 
@@ -1372,9 +1371,9 @@ def build_slide_15_conclusion(prs):
                      kicker="I · Đóng góp chính", accent=FOREST, title_size=13.5)
     add_rich_bullets(slide, MARGIN_X + 0.10, y1 + 0.08, cw - 0.20, 3.40, [
         ("Phân loại 37 giống: ", "Top-1 95,36%, Top-3 99,09%, Macro-F1 95,37% (3-seed GPU: 94,78% ± 0,71%)."),
-        ("Cổng OOD V3 (c91e31): ", "Test 1.249 đạt 93,64% / 93,68%; nâng Oxford hiển thị đúng 77,25% → 90,72%; 0/836 chó đổi."),
+        ("Cổng OOD V3 (xuất xưởng): ", "Test 1.249 đạt 93,64% / 93,68%; nâng Oxford hiển thị đúng 77,25% → 90,72%; 0/836 chó đổi."),
         ("Kiểm chứng mù & V3.1: ", "Duyệt đủ 407 nhãn (399 mù), sửa mảng trắng đúng sau lọc 36 → 44/57."),
-        ("Kỷ luật tái lập cao: ", "0 rò rỉ bắc cầu, bản nộp CSV khớp 100% c91e31, 3 chế độ Flask & 58/58 unit test."),
+        ("Kỷ luật tái lập cao: ", "0 rò rỉ bắc cầu, bản nộp CSV khớp 100% bản GPU gốc, 3 chế độ Flask & 58/58 unit test."),
     ], size=10.2, bullet_color=FOREST, space_after=10.0, line_spacing=1.22)
 
     # Cột 2: Hạn chế còn tồn tại
@@ -1414,7 +1413,7 @@ def build_slide_15_conclusion(prs):
              align=PP_ALIGN.CENTER, margin=(0, 0, 0, 0))
 
     add_notes(slide, """[14:35 – 15:00 | 25 giây]
-- Tóm lại, PetLens đạt độ chính xác cao trên Oxford (95,36% Top-1), đạt cả hai mục tiêu OOD ≥90% trên test 1.249 (93,64% / 93,68%), cải thiện rõ rệt nhánh mảng trắng thông qua kiểm chứng mù V3.1, và đảm bảo tính tái lập cao với bản nộp CSV khớp 100% c91e31 cùng 58/58 unit test.
+- Tóm lại, PetLens đạt độ chính xác cao trên Oxford (95,36% Top-1), đạt cả hai mục tiêu OOD ≥90% trên test 1.249 (93,64% / 93,68%), cải thiện rõ rệt nhánh mảng trắng thông qua kiểm chứng mù V3.1, và đảm bảo tính tái lập cao với bản nộp CSV khớp 100% lượt GPU gốc cùng 58/58 unit test.
 - Quan trọng hơn, đồ án trung thực chỉ rõ 3 hạn chế: giống mèo hoàn toàn chưa gặp (80,49%), đồng thuận mảng trắng (κ=0,381), và nhu cầu một tập test mù mới bằng ảnh điện thoại.
 - Em/nhóm xin trân trọng cảm ơn Thầy/Cô và Hội đồng đã lắng nghe, xin mời các câu hỏi phản biện ạ!""")
 
@@ -1488,11 +1487,11 @@ def build_slide_a2_math_integrity(prs):
                      title="Kiến trúc toàn vẹn & tái lập",
                      kicker="SHA-256 Locking & Tests", accent=FOREST, title_size=12.5)
     add_rich_bullets(slide, rx + 0.10, cy + 0.10, rw - 0.20, 3.30, [
-        ("petlens_features.csv (bản nộp): ", "186,3 MiB (8.430 ảnh × 3.608 cột) · SHA-256 ab9c649e…84b2500b · chạy CPU không cần ảnh/GPU."),
-        ("lock.json (c91e31 & CSV): ", "Khóa trọng số, selection.json và SHA-256 CSV trước khi mở tập test."),
-        ("Gói Colab V3 (petlens-colab-v3-c91e31.zip): ", "87,14 MiB (91.370.023 B) · khóa INPUT_HASH 11bc3305… (nguồn tái lập qua colab-input.json)."),
-        ("Nhánh CPU PetLens 37 (colab-37.json): ", "Khóa SHA-256 mã nguồn, trọng số & cấu hình hiệu chỉnh T = 0,8871."),
-        ("CI GitHub Actions & 58/58 unit test: ", "Tự kiểm tra đồng bộ mã nguồn, hash, chống rò rỉ và seed công bố khi push."),
+        ("petlens_features.csv (bản nộp): ", "186,3 MiB (8.430 ảnh × 3.608 cột) · tự kiểm tra toàn vẹn SHA-256 khi nạp · chạy CPU không cần ảnh/GPU."),
+        ("lock.json (lượt GPU gốc & bản CSV): ", "Khóa trọng số, selection.json và mã băm tệp CSV trước khi mở tập test."),
+        ("Gói dữ liệu Colab V3 gốc: ", "87,14 MiB (91.370.023 B) · khóa toàn vẹn trong colab-input.json."),
+        ("Nhánh CPU PetLens 37 (colab-37.json): ", "Khóa toàn vẹn mã nguồn, trọng số & cấu hình hiệu chỉnh T = 0,8871."),
+        ("CI GitHub Actions & 58/58 unit test: ", "Tự kiểm tra đồng bộ mã nguồn, mã băm, chống rò rỉ và seed công bố khi push."),
     ], size=9.6, bullet_color=FOREST, space_after=9.0, line_spacing=1.22)
 
     add_rect(slide, rx + 0.16, 5.82, rw - 0.32, 0.78, fill=SAND, border=RULE, border_pt=0.65)

@@ -1,6 +1,6 @@
 # Kịch bản demo và bảo vệ PetLens
 
-> Tài liệu đối chiếu 3 chế độ chạy trên cùng `app.py` và bộ trích ResNet-50 `c91e31`: đặt `$env:PETLENS_MODELS='models'` để trình diễn đúng **báo cáo cuối kỳ V3 / bản nộp CSV**; đặt `$env:PETLENS_MODELS='v3.1'` để bật thêm đối chiếu mảng trắng nhãn người V3.1; bỏ biến môi trường để chạy **PetLens 37** gọn nhẹ thuần CPU. Xem thêm [README](../README.md).
+> Tài liệu đối chiếu 3 chế độ chạy trên cùng `app.py` và bộ trích ResNet-50 đã tinh chỉnh ở lượt huấn luyện GPU gốc: đặt `$env:PETLENS_MODELS='models'` để trình diễn đúng **báo cáo cuối kỳ V3 / bản nộp CSV**; đặt `$env:PETLENS_MODELS='v3.1'` để bật thêm đối chiếu mảng trắng nhãn người V3.1; bỏ biến môi trường để chạy **PetLens 37** gọn nhẹ thuần CPU. Xem thêm [README](../README.md).
 
 Tài liệu trình bày kịch bản demo cho cả bản gọn nhẹ thuần CPU (**Phần A · PetLens 37**) và bản đầy đủ 3 bài toán con có cổng từ chối OOD (**Phần B · V3 với `PETLENS_MODELS=models` hoặc V3.1 với `PETLENS_MODELS=v3.1`**).
 
